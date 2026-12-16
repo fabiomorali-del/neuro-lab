@@ -7,3 +7,4 @@ __pycache__/
 # correcao de fetch e nao e' resultado -- foi versionado por engano.
 results/actives_cache*.json
 results/kicache_*.json
+band_*.json

@@ -1,0 +1,15 @@
+alvo      n_pares  AUC_mol_pareado  AUC_scaf_pareado
+A2A           628            0.869
+A1            186            0.957
+D2            230            0.789
+D3             99            0.851
+Mu            424            0.867
+Trombina      862            0.953
+VEGFR2         65            0.631
+EGFR      PULADO (so 20 pares MW)
+AChE          153            0.832
+CA II         978            0.824
+Nav1.7         54            0.810
+
+mediana AUC_mol_pareado (MW +-25 Da) = 0.841
+alvos com AUC>0.55: 10/10

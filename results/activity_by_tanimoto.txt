@@ -1,0 +1,96 @@
+P(ativo | maxT) -- 400 ativos vs 400 inativos por alvo
+base rate = 0.500 por construcao (n casado)
+
+  A2A       n= 400  AUC_mol=0.915  AUC_scaf=0.199  AUC_rand=0.462
+      maxT     <.20  n=  22  P(ativo)=0.045
+      maxT  .20-.30  n= 150  P(ativo)=0.067
+      maxT  .30-.40  n= 119  P(ativo)=0.118
+      maxT  .40-.50  n=  94  P(ativo)=0.287
+      maxT  .50-.60  n=  92  P(ativo)=0.620
+      maxT  .60-.70  n= 159  P(ativo)=0.836
+      maxT    >=.70  n= 164  P(ativo)=0.963
+
+  A1        n= 260  AUC_mol=0.978  AUC_scaf=0.381  AUC_rand=0.526
+      maxT     <.20  n=  22  P(ativo)=0.000
+      maxT  .20-.30  n= 121  P(ativo)=0.017
+      maxT  .30-.40  n=  61  P(ativo)=0.049
+      maxT  .40-.50  n=  28  P(ativo)=0.179
+      maxT  .50-.60  n=  24  P(ativo)=0.500
+      maxT  .60-.70  n=  48  P(ativo)=0.542
+      maxT    >=.70  n= 216  P(ativo)=0.981
+
+  D2        n= 232  AUC_mol=0.703  AUC_scaf=0.166  AUC_rand=0.470
+      maxT  .20-.30  n=  47  P(ativo)=0.149
+      maxT  .30-.40  n=  52  P(ativo)=0.308
+      maxT  .40-.50  n=  62  P(ativo)=0.435
+      maxT  .50-.60  n= 113  P(ativo)=0.513
+      maxT  .60-.70  n=  92  P(ativo)=0.630
+      maxT    >=.70  n=  90  P(ativo)=0.733
+
+  D3        n= 100  AUC_mol=0.913  AUC_scaf=0.235  AUC_rand=0.532
+      maxT     <.20  n=  40  P(ativo)=0.075
+      maxT  .20-.30  n=  53  P(ativo)=0.189
+      maxT  .30-.40  n=  22  P(ativo)=0.455
+      maxT  .50-.60  n=  22  P(ativo)=0.818
+      maxT    >=.70  n=  36  P(ativo)=1.000
+
+  Mu        n= 400  AUC_mol=0.840  AUC_scaf=0.200  AUC_rand=0.525
+      maxT  .20-.30  n= 181  P(ativo)=0.028
+      maxT  .30-.40  n=  88  P(ativo)=0.227
+      maxT  .40-.50  n=  73  P(ativo)=0.521
+      maxT  .50-.60  n= 101  P(ativo)=0.634
+      maxT  .60-.70  n=  93  P(ativo)=0.774
+      maxT    >=.70  n= 251  P(ativo)=0.793
+
+  Trombina  n= 400  AUC_mol=0.961  AUC_scaf=0.253  AUC_rand=0.513
+      maxT  .20-.30  n= 120  P(ativo)=0.025
+      maxT  .30-.40  n= 162  P(ativo)=0.031
+      maxT  .40-.50  n=  63  P(ativo)=0.254
+      maxT  .50-.60  n=  53  P(ativo)=0.415
+      maxT  .60-.70  n=  89  P(ativo)=0.753
+      maxT    >=.70  n= 298  P(ativo)=0.963
+
+  VEGFR2    n= 127  AUC_mol=0.861  AUC_scaf=0.224  AUC_rand=0.473
+      maxT     <.20  n=  34  P(ativo)=0.029
+      maxT  .20-.30  n=  40  P(ativo)=0.150
+      maxT  .40-.50  n=  22  P(ativo)=0.273
+      maxT  .50-.60  n=  31  P(ativo)=0.581
+      maxT  .60-.70  n=  41  P(ativo)=0.610
+      maxT    >=.70  n=  70  P(ativo)=0.900
+
+  EGFR      n=  71  AUC_mol=0.945  AUC_scaf=0.225  AUC_rand=0.587
+      maxT     <.20  n=  54  P(ativo)=0.037
+      maxT    >=.70  n=  38  P(ativo)=0.947
+
+  AChE      n= 269  AUC_mol=0.940  AUC_scaf=0.305  AUC_rand=0.401
+      maxT     <.20  n=  78  P(ativo)=0.051
+      maxT  .20-.30  n= 149  P(ativo)=0.087
+      maxT  .30-.40  n=  35  P(ativo)=0.229
+      maxT  .50-.60  n=  26  P(ativo)=0.692
+      maxT  .60-.70  n=  41  P(ativo)=0.780
+      maxT    >=.70  n= 195  P(ativo)=0.959
+
+  CA II     n= 400  AUC_mol=0.883  AUC_scaf=0.236  AUC_rand=0.493
+      maxT     <.20  n=  54  P(ativo)=0.019
+      maxT  .20-.30  n= 152  P(ativo)=0.059
+      maxT  .30-.40  n= 145  P(ativo)=0.297
+      maxT  .40-.50  n= 116  P(ativo)=0.638
+      maxT  .50-.60  n= 120  P(ativo)=0.692
+      maxT  .60-.70  n=  90  P(ativo)=0.822
+      maxT    >=.70  n= 123  P(ativo)=0.943
+
+  Nav1.7    n= 104  AUC_mol=0.942  AUC_scaf=0.327  AUC_rand=0.514
+      maxT     <.20  n=  51  P(ativo)=0.098
+      maxT  .20-.30  n=  45  P(ativo)=0.089
+      maxT    >=.70  n=  75  P(ativo)=0.987
+
+=== AGREGADO ===
+  AUC_mol  mediana 0.915  min 0.703  max 0.978
+  AUC_scaf mediana 0.235  min 0.166  max 0.381
+  AUC_rand mediana 0.513  (controle: deve ser ~0.5)
+  alvos com AUC_mol>0.55: 11/11
+  alvos com AUC_mol<0.45: 0/11
+
+  VEREDITO: maxT INFORMA atividade: compostos parecidos com ativos sao mais provavelmente ativos -> regiao esparsa e' onde estao os INATIVOS
+
+-> results/activity_by_tanimoto.json
