@@ -1,0 +1,26 @@
+alvo                        n_Ki<=100 total_atividades  frac<0,35
+Adenosina A2A                    1218            23465      0.74%
+Adenosina A1                      519             2779      0.39%
+Dopamina D2                      1887             8886      0.48%
+Dopamina D3                       343            10014      9.33%
+Mu opioide                       1343            31711      0.30%
+Trombina                         1333            14159      0.30%
+VEGFR2                            519            29582      5.01%
+EGFR                              218            58847      3.67%
+AChE                              311            20132      8.68%
+Anidrase carbonica II            1646            19691      0.85%
+Canal de sodio Nav1.7             114             8369      8.77%
+
+=== a cauda mede diversidade ou maturidade de exploracao? ===
+  Spearman(frac<0,35 , n (Ki<=100 nM)): rho = -0.697  p = 0.0171  (n=11)
+  Spearman(frac<0,35 , total de atividades ChEMBL): rho = -0.082  p = 0.8110  (n=11)
+
+  Spearman(cauda , n):               rho = -0.697  p = 0.0171
+  Spearman(cauda , total atividades): rho = -0.082  p = 0.8110
+
+  AVISO METODOLOGICO: a correlacao com n e' circular (max sobre n-1).
+  A medida independente de exploracao (total de atividades) NAO correlaciona.
+  => 'alvo pouco explorado' NAO explica a cauda. A hipotese de maturidade
+  fica REJEITADA. Vale o teste de n casado (5,9x o ruido).
+
+-> results/exploration_confound.json  [EXPLORACAO-REJEITADA]

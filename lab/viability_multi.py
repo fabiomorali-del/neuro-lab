@@ -42,7 +42,19 @@ TARGETS = [
 ]
 
 
-def fetch_actives(target, limit=1200):
+def fetch_actives(target, limit=4000):
+    """Cached, and scans the FULL activity set.
+
+    BUG CORRIGIDO: the first version used limit=1200, which stops after two pages
+    of 1000 activity records. That truncates the largest sets (CA II: 1180 actives
+    found vs 1646 in a full scan; D2: 1019 vs 1887) and, because maxTanimoto is a
+    maximum over n-1 comparisons, truncation biases maxT DOWN and the left tail UP.
+    Reuses results/kicache_<tid>_100.json written by lab/noise_control.py when present.
+    """
+    import os
+    cpath = f"results/kicache_{target}_100.json"
+    if os.path.exists(cpath):
+        return json.load(open(cpath))
     out, offset = [], 0
     while offset < limit:
         q = (f"{BASE}/activity.json?target_chembl_id={target}"
@@ -69,7 +81,9 @@ def fetch_actives(target, limit=1200):
         if not d.get("page_meta", {}).get("next"):
             break
         offset += 1000
-    return sorted(set(out))
+    out = sorted(set(out))
+    json.dump(out, open(cpath, "w"))
+    return out
 
 
 def loo_max(smiles):

@@ -1,10 +1,27 @@
 # 05 — Parecer da comissao de IAS
 
-Data: 2026-12-16. Painel: console-cantrustai/deepseek-v4-pro-0813 (75 linhas) e
-opencode/flint-v1.1-free (respondeu). opencode/mimo-v2.6-flash-free travou
-(2 linhas, so o header) — falha ja documentada na skill, nao e resposta.
-
+Data: 2026-12-16. Painel: console-cantrustai/deepseek-v4-pro-0813 (75 linhas),
+opencode/flint-v1.1-free (respondeu) e opencode/mimo-v2.6-flash-free (falhou).
 Prompt completo: `ias_prompt.txt`. Respostas integrais em `results/ias_*.txt`.
+
+## Falha do mimo, diagnosticada
+
+Nao foi stall de prompt longo: o mimo **disparou 3 buscas web** (Tinyfish) e morreu
+por timeout, `EXIT=124`. Log:
+
+```
+Web Search "A2A receptor antagonist non-purine chemotypes triazolotriazine Ki..."
+Web Search "caffeine A2A receptor occupancy PET percent occupancy typical dose..."
+Web Search "selective A2A receptor antagonist cognition healthy volunteers..."
+received SIGTERM again during shutdown; exiting.
+EXIT=124
+```
+
+Licao nova para a skill: o mimo tenta ferramentas de busca em vez de responder em
+prosa, apesar da instrucao "SO TEXTO: nao leia arquivos". O `timeout 480` cortou
+a busca em andamento. Nao e o mesmo padrao do glm (0 bytes) nem do flint antigo
+(header + 1 linha): e' **agente que insiste em usar ferramenta**. Nada a recuperar
+do output.
 
 ## Convergencia entre dois modelos independentes
 
@@ -23,8 +40,13 @@ confirmam, por argumento proprio, o que `lab/offmanifold.py` mediu.
 
 flint afirmou que "a regiao maxT < 0,35 e vazia no conjunto real: nela nao ha
 nenhum dos compostos medidos". **Falso.** O minimo medido e 0,188 e 0,7% dos
-1218 ativos reais estao abaixo de 0,35. A conclusao sobrevive, o numero absoluto
-nao. Regra confirmada: numero de modelo free e hipotese, nunca resultado.
+1218 ativos reais estao abaixo de 0,35 (9 compostos). A conclusao sobrevive, o
+numero absoluto nao. Regra confirmada: numero de modelo free e hipotese, nunca
+resultado.
+
+Segunda imprecisao de flint: disse que a troca de nucleo "baixou o maxTanimoto
+para 0,180-0,286" como se isso fosse vantagem. Era o **intermediario** de sintese,
+nao a serie ativa — o erro de direcao que `06-ROTA.md` documenta.
 
 ## O que a comissao acrescentou que eu nao tinha formulado
 

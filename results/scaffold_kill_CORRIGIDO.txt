@@ -1,0 +1,26 @@
+alvo            n  cauda<0,35  scaffolds unicos  singleton cauda & !singleton
+CHEMBL251    1218       0.74%            39.16%     25.53%              0.00%
+CHEMBL209     519       0.39%            28.13%     14.84%              0.00%
+CHEMBL273    1887       0.48%            42.77%     27.72%              0.00%
+CHEMBL1867    343       9.33%            51.90%     38.19%              1.17%
+CHEMBL233    1343       0.30%            43.63%     27.77%              0.00%
+CHEMBL204    1333       0.30%            45.16%     28.88%              0.08%
+CHEMBL279     519       5.01%            50.67%     35.07%              0.00%
+CHEMBL203     218       3.67%            56.88%     44.04%              0.00%
+CHEMBL220     311       8.68%            54.34%     41.48%              2.25%
+CHEMBL205    1646       0.85%            28.92%     17.86%              0.43%
+CHEMBL1914    114       8.77%            55.26%     38.60%              0.88%
+
+Spearman(cauda, singleton):   rho = +0.618  p = 0.0426
+Spearman(cauda, scaffolds unicos): rho = +0.627  p = 0.0388
+
+fraacao da cauda que NAO e' singleton de scaffold: 11.2%
+
+  cobertura nao-singleton da cauda: 11.2%
+  correlacao com singletons: rho = +0.618 (p = 0.043)
+
+  VEREDITO HONESTO: a cauda e' ~88% re-descricao de 'scaffold que so
+  aparece uma vez'. E' estatistica de amostragem do conjunto, nao uma
+  propriedade quimica do alvo. NAO usar como 'o alvo X e' mais diverso'.
+
+-> results/scaffold_kill_test.json

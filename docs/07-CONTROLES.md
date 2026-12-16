@@ -23,20 +23,27 @@ Ki <= 100 nM do ChEMBL.
 
 | Alvo | Familia | n | maxT mediano | frac < 0,35 |
 |---|---|---|---|---|
-| Adenosina A2A | GPCR | 486 | 0,815 | 1,03% |
+| Adenosina A2A | GPCR | 1218 | 0,805 | 0,74% |
 | Adenosina A1 | GPCR | 519 | 0,845 | 0,39% |
-| Dopamina D2 | GPCR | 1019 | 0,796 | 0,79% |
-| Dopamina D3 | GPCR | 342 | 0,746 | 9,06% |
-| Mu opioide | GPCR | 925 | 0,848 | 0,32% |
-| Trombina | protease | 721 | 0,831 | 0,42% |
+| Dopamina D2 | GPCR | 1887 | 0,820 | 0,48% |
+| Dopamina D3 | GPCR | 343 | 0,745 | 9,33% |
+| Mu opioide | GPCR | 1343 | 0,847 | 0,30% |
+| Trombina | protease | 1333 | 0,838 | 0,30% |
 | VEGFR2 | quinase | 519 | 0,796 | 5,01% |
-| EGFR | quinase | 170 | 0,766 | 4,12% |
+| EGFR | quinase | 218 | 0,773 | 3,67% |
 | AChE | enzima | 311 | 0,775 | 8,68% |
-| Anidrase carbonica II | metalbenzima | 1180 | 0,800 | 0,51% |
+| Anidrase carbonica II | metalbenzima | 1646 | 0,793 | 0,85% |
 | Nav1.7 | canal ionico | 114 | 0,782 | 8,77% |
 
-**A mediana e' notavelmente estavel: 0,746 a 0,848 em 6 familias.** Nenhum alvo
-chega perto de 0,35. A **cauda** esquerda, porem, varia de 0,30% a 9,06% — 30x.
+Tabela gerada por `lab/viability_multi.py` APOS correcao de bug (ver nota abaixo).
+A primeira execucao usou `limit=1200` e truncava os conjuntos grandes: CA II
+aparecia com 1180 ativos em vez de 1646, D2 com 1019 em vez de 1887. Como maxT e'
+um maximo sobre n-1, o truncamento empurrava maxT para baixo e a cauda para cima.
+Numeros corrigidos: mediana 0,745-0,847; cauda 0,30%-9,33% (media 3,50%). A
+conclusao nao muda; a magnitude de CA II e D2 sim.
+
+**A mediana e' notavelmente estavel: 0,745 a 0,847 em 6 familias.** Nenhum alvo
+chega perto de 0,35. A **cauda** esquerda, porem, varia de 0,30% a 9,33% — 31x.
 
 Conclusao 2: a mediana maxT ~0,8 e' propriedade do metodo (Morgan r=2 sobre
 conjuntos de ligantes reais), nao do alvo. E' um piso empirico do descritor.
@@ -47,24 +54,26 @@ maxT e' um MAXIMO sobre n-1 comparacoes. Conjuntos maiores mecanicamente tem
 maxT maior. Comparar caudas entre n=114 e n=1180 e' invalido.
 
 `lab/matched_n.py`: reamostragem de TODOS os alvos para n=114 (o menor), 30
-replicas.
+replicas. Numeros APOS a correcao do cache (a primeira execucao usou o conjunto
+truncado e dava ranking diferente; o sinal sobrevive, a magnitude cai):
 
-| Alvo | frac < 0,35 (n=114) | sd |
-|---|---|---|
-| Dopamina D3 | 18,04% | 2,81 |
-| AChE | 15,09% | 2,40 |
-| VEGFR2 | 12,05% | 2,94 |
-| Nav1.7 | 8,77% | 0,00 |
-| Dopamina D2 | 7,19% | 2,17 |
-| CA II | 6,96% | 2,52 |
-| Adenosina A2A | 6,61% | 1,79 |
-| Mu opioide | 6,49% | 1,81 |
-| EGFR | 6,37% | 1,45 |
-| Adenosina A1 | 5,53% | 2,14 |
-| Trombina | 5,50% | 1,84 |
+| Alvo | frac < 0,35 (n=114) |
+|---|---|
+| Dopamina D3 | 16,90% |
+| AChE | 15,44% |
+| VEGFR2 | 12,69% |
+| Mu opioide | 11,32% |
+| Dopamina D2 | 10,32% |
+| Adenosina A2A | 9,97% |
+| CA II | 8,89% |
+| Nav1.7 | 8,77% |
+| Trombina | 8,33% |
+| EGFR | 7,40% |
+| Adenosina A1 | 5,85% |
 
-Amplitude 12,54 pontos percentuais; desvio-padrao combinado 2,13 pp.
-**Amplitude / ruido = 5,9x.** A cauda e' sinal real, nao artefato de tamanho.
+Amplitude 11,05 pontos percentuais; desvio-padrao combinado 2,31 pp.
+**Amplitude / ruido = 4,8x** (era 5,9x com o cache truncado). O sinal sobrevive
+com folga menor, mas sobrevive.
 
 Teste pareado adicional: A1 e VEGFR2 tem ambos n=519 (identico).
 n=100: 6,30% vs 14,75% (2,3x) | n=200: 2,78% vs 9,05% (3,3x) | n=300: 1,73% vs
@@ -75,9 +84,10 @@ n=100: 6,30% vs 14,75% (2,3x) | n=200: 2,78% vs 9,05% (3,3x) | n=300: 1,73% vs
 Hipotese: alvo pouco estudado parece esparso porque nao conhecemos seus ligantes.
 
 `lab/confound.py`: correlacionei a cauda com o total de atividades ChEMBL por
-alvo (medida independente de exploracao): **rho = -0,055, p = 0,873**.
+alvo (medida independente de exploracao): **rho = -0,082, p = 0,811** (era
+-0,055 com o cache truncado; a conclusao nao muda).
 
-A correlacao com `n` (rho = -0,720, p = 0,013) e' **circular** e descartada — o
+A correlacao com `n` (rho = -0,697, p = 0,017) e' **circular** e descartada — o
 proprio script imprimiu um veredito errado ("MATURIDADE") antes de eu perceber
 que correlacionar a cauda com n usa a mesma variavel por construcao. Corrigido
 no codigo.
@@ -130,7 +140,9 @@ Hipotese: a cauda e' so "fracao de scaffolds de Murcko que aparecem uma vez".
 | CA II | 0,85% | 0,43% |
 
 **88,8% da cauda e' composta de scaffolds unicos.** Correlacao cauda vs fracao de
-singletons: rho = +0,618 (p = 0,043).
+singletons: rho = +0,618 (p = 0,043); com scaffolds unicos totais rho = +0,627
+(p = 0,039). Numeros identicos antes e depois da correcao do cache — o teste ja
+usava os conjuntos completos via `kicache`.
 
 Conclusao 5 (o resultado desconfortavel): **a cauda e' essencialmente uma
 re-descricao de "este composto e' o unico da sua familia de scaffold".** E'
@@ -143,11 +155,11 @@ o quanto o conjunto e' fragmentado em familias.
 **Solido, medido, com controles:**
 
 1. maxT leave-one-out de ligantes reais tem mediana ~0,80 e essa mediana e'
-   estavel entre familias proteicas (0,746-0,848; 11 alvos, 6 familias). E' um
+   estavel entre familias proteicas (0,745-0,847; 11 alvos, 6 familias). E' um
    piso empirico do descritor Morgan r=2, nao do alvo.
-2. A **cauda** (< 0,35) varia 30x entre alvos. Sobrevive a n casado (5,9x ruido),
-   a corte de Ki 10 nM (rho = +0,909) e nao correlaciona com exploracao
-   (rho = -0,055).
+2. A **cauda** (< 0,35) varia 31x entre alvos. Sobrevive a n casado (4,8x ruido;
+   era 5,9x com o cache truncado), a corte de Ki 10 nM (rho = +0,909) e nao
+   correlaciona com exploracao (rho = -0,082, p = 0,81).
 3. Essa cauda e' 88,8% re-descricao de unicidade de scaffold. **Nao e'**
    "diversidade quimica do alvo".
 
@@ -167,6 +179,29 @@ codigo; o veredito honesto esta acima.
 Tambem registrado: `lab/offmanifold.py` e o parecer da comissao (`05-COMISSAO.md`)
 sustentam-se — o que caiu foi a tentativa de transformar o numero numa metrica
 de viabilidade por alvo.
+
+### Bug de truncamento (3a correcao desta sessao)
+
+`lab/viability_multi.py` tinha `limit=1200` no fetch, que para depois de duas
+paginas de 1000 atividades. Isso truncava os conjuntos maiores: CA II 1180 em vez
+de 1646, D2 1019 em vez de 1887, A2A 486 em vez de 1218. Como maxT e' um MAXIMO
+sobre n-1 comparacoes, truncar empurra maxT para baixo e a cauda para cima —
+exatamente na direcao que sustentava a hipotese. Corrigido (`limit=4000`, com
+cache compartilhado com `noise_control.py`).
+
+Todos os testes que dependiam desse cache foram RE-RODADOS com os conjuntos
+completos:
+
+| teste | antes | depois | sobrevive? |
+|---|---|---|---|
+| mediana entre alvos | 0,746-0,848 | 0,745-0,847 | sim |
+| cauda entre alvos | 0,32%-9,06% | 0,30%-9,33% | sim |
+| matched-n amplitude/ruido | 5,9x | 4,8x | sim (menor) |
+| confound vs exploracao | rho=-0,055 | rho=-0,082 | sim |
+| cauda nao-singleton | 11,2% | 11,2% | identico |
+
+O sinal sobrevive em todos, com folga menor no teste principal. Registrado para
+que nenhuma conclusao deste documento dependa do conjunto truncado.
 
 ## Fronteira
 
