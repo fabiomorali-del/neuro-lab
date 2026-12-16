@@ -1,0 +1,11 @@
+par                    familia  AUC_self AUC_cross AUC_rand
+A2A/A1                 GPCR        0.923     0.512    0.463
+D2/D3                  GPCR        0.784     0.570    0.507
+VEGFR2/EGFR            quinase     0.862     0.523    0.437
+
+mediana AUC_self  0.862
+mediana AUC_cross 0.523
+
+  VEREDITO: ESPECIFICO: com ativos de outro alvo o AUC cai para ~0,5-0,6 -> o descritor carrega informacao DO ALVO, nao 'parece farmaco'.
+
+-> results/specificity.json

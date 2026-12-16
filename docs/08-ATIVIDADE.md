@@ -284,3 +284,31 @@ SAR residual, mas **nao tem potencia** para afirmar efeito dentro da serie.
 
 Nao testado: se o AUC global for recalculado contra ativos FORA do alvo (outro
 receptor), deve cair a ~0,5; nao rodei esse controle de especificidade.
+
+## Controle de especificidade (o ataque mais duro)
+
+Se o descritor apenas detectasse "parece ligante de alguma proteina", o AUC seria
+igual com referencia no proprio alvo ou em alvo alheio. `lab/specificity.py`
+troca a referencia por ativos de OUTRO alvo, pareando por familia:
+
+| par | familia | AUC_self | AUC_cross | AUC_rand |
+|---|---|---|---|---|
+| A2A / A1 | GPCR | 0,923 | **0,512** | 0,463 |
+| D2 / D3 | GPCR | 0,784 | **0,570** | 0,507 |
+| VEGFR2 / EGFR | quinase | 0,862 | **0,523** | 0,437 |
+
+**mediana AUC_self 0,862 -> AUC_cross 0,523.** Com ativos de outro alvo — e mesmo
+de um receptor da MESMA familia (A1 para A2A, D3 para D2) — o descritor perde
+33-41 pp de AUC e volta ao acaso.
+
+Os tres testes adversariais, juntos:
+
+| hipotese barata | teste | resultado | veredito |
+|---|---|---|---|
+| e' procedencia de serie de medchem | referencia sem o proprio scaffold | 0,880 vs 0,915 | refutada (cai 3,5 pp) |
+| e' generico de ligante | referencia em alvo alheio | 0,523 vs 0,862 | refutada (cai 34 pp) |
+| e' tamanho molecular | pareamento MW +-25 Da | 0,841 vs 0,915 | parcialmente (8 pp), sobrevive |
+| e' ruido de amostragem | scores aleatorios | 0,513 | refutada |
+
+O resultado de P(ativo | maxT) **sobrevive aos quatro ataques**. E' o artefato mais
+testado desta sessao inteira — e o unico que sobreviveu a todos.

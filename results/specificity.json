@@ -1,0 +1,31 @@
+{
+ "rows": [
+  {
+   "pair": "A2A/A1",
+   "family": "GPCR",
+   "auc_self": 0.9226777777777778,
+   "auc_cross": 0.5120722222222223,
+   "auc_rand": 0.4629666666666667,
+   "n": 300
+  },
+  {
+   "pair": "D2/D3",
+   "family": "GPCR",
+   "auc_self": 0.7843619946492271,
+   "auc_cross": 0.5702010255648038,
+   "auc_rand": 0.5069299940546967,
+   "n": 232
+  },
+  {
+   "pair": "VEGFR2/EGFR",
+   "family": "quinase",
+   "auc_self": 0.8623907247814495,
+   "auc_cross": 0.5229710459420919,
+   "auc_rand": 0.43660487320974645,
+   "n": 127
+  }
+ ],
+ "auc_self_median": 0.8623907247814495,
+ "auc_cross_median": 0.5229710459420919,
+ "verdict": "ESPECIFICO: com ativos de outro alvo o AUC cai para ~0,5-0,6 -> o descritor carrega informacao DO ALVO, nao 'parece farmaco'."
+}
