@@ -1,0 +1,1020 @@
+[
+ {
+  "c2": "4-CN-fenil",
+  "amine": "morfolina",
+  "smi": "N#Cc1cccc(-c2nc(N3CCOCC3)c3ccsc3n2)c1",
+  "mw": 322.39300000000003,
+  "clogp": 3.066580000000001,
+  "tpsa": 62.04,
+  "densidade": 0.53125,
+  "scaffold_novo": 0.5892857142857143,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-CN-fenil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cccc(C#N)c3)nc3sccc23)CC1",
+  "mw": 335.43600000000004,
+  "clogp": 2.9817800000000014,
+  "tpsa": 56.050000000000004,
+  "densidade": 0.44776119402985076,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-CN-fenil",
+  "amine": "azetidina",
+  "smi": "N#Cc1cccc(-c2nc(N3CCC3)c3ccsc3n2)c1",
+  "mw": 292.367,
+  "clogp": 3.440080000000002,
+  "tpsa": 52.81,
+  "densidade": 0.4393939393939394,
+  "scaffold_novo": 0.6458333333333333,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-CN-fenil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "N#Cc1cccc(-c2nc(C3COCCN3)c3ccsc3n2)c1",
+  "mw": 322.3930000000001,
+  "clogp": 2.89088,
+  "tpsa": 70.83,
+  "densidade": 0.4225352112676056,
+  "scaffold_novo": 0.703125,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-CN-fenil",
+  "amine": "3-Me-morfolina",
+  "smi": "N#Cc1cccc(-c2nc(CC3COCCN3)c3ccsc3n2)c1",
+  "mw": 336.4200000000001,
+  "clogp": 2.7608800000000002,
+  "tpsa": 70.83,
+  "densidade": 0.4189189189189189,
+  "scaffold_novo": 0.7014925373134329,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-CN-fenil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cccc(C#N)c3)nc3sccc23)CC1",
+  "mw": 363.446,
+  "clogp": 2.898480000000001,
+  "tpsa": 73.12,
+  "densidade": 0.3918918918918919,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cccc(F)c3)nc3sccc23)CC1",
+  "mw": 328.416,
+  "clogp": 3.249200000000002,
+  "tpsa": 32.260000000000005,
+  "densidade": 0.3870967741935484,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "morfolina",
+  "smi": "Fc1cccc(-c2nc(N3CCOCC3)c3ccsc3n2)c1",
+  "mw": 315.373,
+  "clogp": 3.3340000000000014,
+  "tpsa": 38.25,
+  "densidade": 0.38095238095238093,
+  "scaffold_novo": 0.5892857142857143,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "azetidina",
+  "smi": "Fc1cccc(-c2nc(N3CCC3)c3ccsc3n2)c1",
+  "mw": 285.347,
+  "clogp": 3.7075000000000022,
+  "tpsa": 29.020000000000003,
+  "densidade": 0.3770491803278688,
+  "scaffold_novo": 0.6458333333333333,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccccn3)nc3sccc23)CC1",
+  "mw": 311.414,
+  "clogp": 2.5051000000000005,
+  "tpsa": 45.150000000000006,
+  "densidade": 0.375,
+  "scaffold_novo": 0.6226415094339622,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cnco3)nc3sccc23)CC1",
+  "mw": 301.375,
+  "clogp": 2.0981,
+  "tpsa": 58.290000000000006,
+  "densidade": 0.3709677419354839,
+  "scaffold_novo": 0.6825396825396826,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccoc3)nc3sccc23)CC1",
+  "mw": 328.397,
+  "clogp": 2.6198000000000006,
+  "tpsa": 62.470000000000006,
+  "densidade": 0.36666666666666664,
+  "scaffold_novo": 0.6799999999999999,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "azetidina",
+  "smi": "c1ncc(-c2nc(N3CCC3)c3ccsc3n2)o1",
+  "mw": 258.306,
+  "clogp": 2.556400000000001,
+  "tpsa": 55.050000000000004,
+  "densidade": 0.36065573770491804,
+  "scaffold_novo": 0.6666666666666667,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "Fc1cccc(-c2nc(C3COCCN3)c3ccsc3n2)c1",
+  "mw": 315.37300000000005,
+  "clogp": 3.1583000000000006,
+  "tpsa": 47.04,
+  "densidade": 0.3582089552238806,
+  "scaffold_novo": 0.703125,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "3-Me-morfolina",
+  "smi": "Fc1cccc(-c2nc(CC3COCCN3)c3ccsc3n2)c1",
+  "mw": 329.40000000000003,
+  "clogp": 3.0283000000000007,
+  "tpsa": 47.04,
+  "densidade": 0.35714285714285715,
+  "scaffold_novo": 0.7014925373134329,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "morfolina",
+  "smi": "c1ncc(-c2nc(N3CCOCC3)c3ccsc3n2)o1",
+  "mw": 288.332,
+  "clogp": 2.1829,
+  "tpsa": 64.28,
+  "densidade": 0.3492063492063492,
+  "scaffold_novo": 0.6774193548387097,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "azetidina",
+  "smi": "c1ccc(-c2nc(N3CCC3)c3ccsc3n2)nc1",
+  "mw": 268.34499999999997,
+  "clogp": 2.963400000000001,
+  "tpsa": 41.910000000000004,
+  "densidade": 0.3392857142857143,
+  "scaffold_novo": 0.5416666666666667,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-F-fenil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cccc(F)c3)nc3sccc23)CC1",
+  "mw": 356.426,
+  "clogp": 3.1659000000000015,
+  "tpsa": 49.330000000000005,
+  "densidade": 0.3333333333333333,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccccn3)nc3sccc23)CC1",
+  "mw": 339.424,
+  "clogp": 2.4218,
+  "tpsa": 62.220000000000006,
+  "densidade": 0.3333333333333333,
+  "scaffold_novo": 0.6226415094339622,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "morfolina",
+  "smi": "CS(=O)(=O)c1cccc(-c2nc(N3CCOCC3)c3ccsc3n2)c1",
+  "mw": 375.4750000000001,
+  "clogp": 2.5984,
+  "tpsa": 72.39,
+  "densidade": 0.3333333333333333,
+  "scaffold_novo": 0.5892857142857143,
+  "flags": [
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1ncc(-c2nc(CC3COCCN3)c3ccsc3n2)o1",
+  "mw": 302.35900000000004,
+  "clogp": 1.8772,
+  "tpsa": 73.07000000000001,
+  "densidade": 0.32857142857142857,
+  "scaffold_novo": 0.6956521739130435,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "morfolina",
+  "smi": "c1ccc(-c2nc(N3CCOCC3)c3ccsc3n2)cc1",
+  "mw": 297.383,
+  "clogp": 3.1949000000000014,
+  "tpsa": 38.25,
+  "densidade": 0.3283582089552239,
+  "scaffold_novo": 0.5892857142857143,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccccc3)nc3sccc23)CC1",
+  "mw": 310.426,
+  "clogp": 3.110100000000002,
+  "tpsa": 32.260000000000005,
+  "densidade": 0.32727272727272727,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1ncc(-c2nc(C3COCCN3)c3ccsc3n2)o1",
+  "mw": 288.33200000000005,
+  "clogp": 2.0072,
+  "tpsa": 73.07000000000001,
+  "densidade": 0.3235294117647059,
+  "scaffold_novo": 0.7014925373134329,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "morfolina",
+  "smi": "c1ccc(-c2nc(N3CCOCC3)c3ccsc3n2)nc1",
+  "mw": 298.371,
+  "clogp": 2.5899,
+  "tpsa": 51.14,
+  "densidade": 0.3220338983050847,
+  "scaffold_novo": 0.6226415094339622,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "oxazol-2-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cnco3)nc3sccc23)CC1",
+  "mw": 329.385,
+  "clogp": 2.0148,
+  "tpsa": 75.36000000000001,
+  "densidade": 0.3188405797101449,
+  "scaffold_novo": 0.6825396825396826,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "azetidina",
+  "smi": "c1ccc(-c2nc(N3CCC3)c3ccsc3n2)cc1",
+  "mw": 267.35699999999997,
+  "clogp": 3.5684000000000022,
+  "tpsa": 29.020000000000003,
+  "densidade": 0.3148148148148148,
+  "scaffold_novo": 0.6458333333333333,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "morfolina",
+  "smi": "c1cc(-c2nc(N3CCOCC3)c3ccsc3n2)on1",
+  "mw": 288.332,
+  "clogp": 2.1829,
+  "tpsa": 64.28,
+  "densidade": 0.31343283582089554,
+  "scaffold_novo": 0.7313432835820896,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccoc3)nc3sccc23)CC1",
+  "mw": 300.387,
+  "clogp": 2.703100000000001,
+  "tpsa": 45.400000000000006,
+  "densidade": 0.3103448275862069,
+  "scaffold_novo": 0.6799999999999999,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)",
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cccc(S(C)(=O)=O)c3)nc3sccc23)CC1",
+  "mw": 416.5280000000001,
+  "clogp": 2.430300000000001,
+  "tpsa": 83.47,
+  "densidade": 0.30666666666666664,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "morfolina",
+  "smi": "c1cncc(-c2nc(N3CCOCC3)c3ccsc3n2)c1",
+  "mw": 298.371,
+  "clogp": 2.5899,
+  "tpsa": 51.14,
+  "densidade": 0.3055555555555556,
+  "scaffold_novo": 0.6666666666666667,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cccc(S(C)(=O)=O)c3)nc3sccc23)CC1",
+  "mw": 388.5180000000001,
+  "clogp": 2.5136000000000003,
+  "tpsa": 66.4,
+  "densidade": 0.3055555555555556,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)",
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccccc3)nc3sccc23)CC1",
+  "mw": 338.436,
+  "clogp": 3.0268000000000015,
+  "tpsa": 49.330000000000005,
+  "densidade": 0.30434782608695654,
+  "scaffold_novo": 0.6551724137931034,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "3-Me-morfolina",
+  "smi": "c1ccc(-c2nc(CC3COCCN3)c3ccsc3n2)cc1",
+  "mw": 311.41,
+  "clogp": 2.8892000000000007,
+  "tpsa": 47.04,
+  "densidade": 0.30158730158730157,
+  "scaffold_novo": 0.7014925373134329,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "fenil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1ccc(-c2nc(C3COCCN3)c3ccsc3n2)cc1",
+  "mw": 297.38300000000004,
+  "clogp": 3.0192000000000005,
+  "tpsa": 47.04,
+  "densidade": 0.3,
+  "scaffold_novo": 0.703125,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "azetidina",
+  "smi": "c1cc(-c2nc(N3CCC3)c3ccsc3n2)co1",
+  "mw": 257.31800000000004,
+  "clogp": 3.1614000000000013,
+  "tpsa": 42.160000000000004,
+  "densidade": 0.2982456140350877,
+  "scaffold_novo": 0.6595744680851063,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)",
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1ccc(-c2nc(C3COCCN3)c3ccsc3n2)nc1",
+  "mw": 298.37100000000004,
+  "clogp": 2.4142,
+  "tpsa": 59.93,
+  "densidade": 0.296875,
+  "scaffold_novo": 0.6923076923076923,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "morfolina",
+  "smi": "c1cc(-c2nc(N3CCOCC3)c3ccsc3n2)co1",
+  "mw": 287.344,
+  "clogp": 2.7879000000000014,
+  "tpsa": 51.39,
+  "densidade": 0.288135593220339,
+  "scaffold_novo": 0.6734693877551021,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "2-piridil",
+  "amine": "3-Me-morfolina",
+  "smi": "c1ccc(-c2nc(CC3COCCN3)c3ccsc3n2)nc1",
+  "mw": 312.398,
+  "clogp": 2.2842000000000002,
+  "tpsa": 59.93,
+  "densidade": 0.2835820895522388,
+  "scaffold_novo": 0.6865671641791045,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "morfolina",
+  "smi": "c1cc(-c2nc(N3CCOCC3)c3ccsc3n2)cs1",
+  "mw": 303.412,
+  "clogp": 3.256400000000002,
+  "tpsa": 38.25,
+  "densidade": 0.28169014084507044,
+  "scaffold_novo": 0.7142857142857143,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "morfolina",
+  "smi": "c1cc(-c2nc(N3CCOCC3)c3ccsc3n2)cs1",
+  "mw": 303.412,
+  "clogp": 3.256400000000002,
+  "tpsa": 38.25,
+  "densidade": 0.28169014084507044,
+  "scaffold_novo": 0.7142857142857143,
+  "flags": [
+   "tiofeno: oxidacao possivel"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccno3)nc3sccc23)CC1",
+  "mw": 301.375,
+  "clogp": 2.0980999999999996,
+  "tpsa": 58.290000000000006,
+  "densidade": 0.27631578947368424,
+  "scaffold_novo": 0.7142857142857143,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "morfolina",
+  "smi": "c1ncc(-c2nc(N3CCOCC3)c3ccsc3n2)s1",
+  "mw": 304.4,
+  "clogp": 2.6514000000000006,
+  "tpsa": 51.14,
+  "densidade": 0.2753623188405797,
+  "scaffold_novo": 0.6984126984126984,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "3-Me-morfolina",
+  "smi": "CS(=O)(=O)c1cccc(-c2nc(CC3COCCN3)c3ccsc3n2)c1",
+  "mw": 389.5020000000001,
+  "clogp": 2.2927,
+  "tpsa": 81.18,
+  "densidade": 0.27058823529411763,
+  "scaffold_novo": 0.7014925373134329,
+  "flags": [
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "azetidina",
+  "smi": "CS(=O)(=O)c1cccc(-c2nc(N3CCC3)c3ccsc3n2)c1",
+  "mw": 345.44900000000007,
+  "clogp": 2.9719000000000015,
+  "tpsa": 63.160000000000004,
+  "densidade": 0.2702702702702703,
+  "scaffold_novo": 0.6458333333333333,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)",
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1cc(-c2nc(C3COCCN3)c3ccsc3n2)co1",
+  "mw": 287.344,
+  "clogp": 2.6122000000000005,
+  "tpsa": 60.18,
+  "densidade": 0.2698412698412698,
+  "scaffold_novo": 0.6981132075471699,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "4-SO2Me-fenil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "CS(=O)(=O)c1cccc(-c2nc(C3COCCN3)c3ccsc3n2)c1",
+  "mw": 375.47500000000014,
+  "clogp": 2.4227,
+  "tpsa": 81.18,
+  "densidade": 0.2682926829268293,
+  "scaffold_novo": 0.703125,
+  "flags": [
+   "sulfona: logP baixo"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "morfolina",
+  "smi": "c1nc(-c2nc(N3CCOCC3)c3ccsc3n2)no1",
+  "mw": 289.32,
+  "clogp": 1.5779,
+  "tpsa": 77.17,
+  "densidade": 0.2676056338028169,
+  "scaffold_novo": 0.71875,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cccnc3)nc3sccc23)CC1",
+  "mw": 339.424,
+  "clogp": 2.4218,
+  "tpsa": 62.220000000000006,
+  "densidade": 0.26666666666666666,
+  "scaffold_novo": 0.7377049180327868,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cccnc3)nc3sccc23)CC1",
+  "mw": 311.414,
+  "clogp": 2.5051000000000005,
+  "tpsa": 45.150000000000006,
+  "densidade": 0.2608695652173913,
+  "scaffold_novo": 0.7377049180327868,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "azetidina",
+  "smi": "c1cc(-c2nc(N3CCC3)c3ccsc3n2)on1",
+  "mw": 258.306,
+  "clogp": 2.556400000000001,
+  "tpsa": 55.050000000000004,
+  "densidade": 0.25757575757575757,
+  "scaffold_novo": 0.6851851851851851,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccno3)nc3sccc23)CC1",
+  "mw": 329.385,
+  "clogp": 2.0148,
+  "tpsa": 75.36000000000001,
+  "densidade": 0.25609756097560976,
+  "scaffold_novo": 0.7142857142857143,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccsc3)nc3sccc23)CC1",
+  "mw": 344.46500000000003,
+  "clogp": 3.088300000000002,
+  "tpsa": 49.330000000000005,
+  "densidade": 0.2537313432835821,
+  "scaffold_novo": 0.7575757575757576,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ccsc3)nc3sccc23)CC1",
+  "mw": 344.465,
+  "clogp": 3.088300000000001,
+  "tpsa": 49.330000000000005,
+  "densidade": 0.2537313432835821,
+  "scaffold_novo": 0.7575757575757576,
+  "flags": [
+   "tiofeno: oxidacao possivel"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "furan-2-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)co1",
+  "mw": 301.37100000000004,
+  "clogp": 2.4822000000000006,
+  "tpsa": 60.18,
+  "densidade": 0.2537313432835821,
+  "scaffold_novo": 0.7192982456140351,
+  "flags": [
+   "furan: labilidade metabolica (ref.1)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "azetidina",
+  "smi": "c1cncc(-c2nc(N3CCC3)c3ccsc3n2)c1",
+  "mw": 268.345,
+  "clogp": 2.963400000000001,
+  "tpsa": 41.910000000000004,
+  "densidade": 0.25,
+  "scaffold_novo": 0.6909090909090909,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "3-Me-morfolina",
+  "smi": "c1cncc(-c2nc(CC3COCCN3)c3ccsc3n2)c1",
+  "mw": 312.398,
+  "clogp": 2.2842000000000002,
+  "tpsa": 59.93,
+  "densidade": 0.24390243902439024,
+  "scaffold_novo": 0.7567567567567568,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ncon3)nc3sccc23)CC1",
+  "mw": 302.363,
+  "clogp": 1.4930999999999999,
+  "tpsa": 71.18,
+  "densidade": 0.24358974358974358,
+  "scaffold_novo": 0.7272727272727273,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "3-piridil",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1cncc(-c2nc(C3COCCN3)c3ccsc3n2)c1",
+  "mw": 298.371,
+  "clogp": 2.4142,
+  "tpsa": 59.93,
+  "densidade": 0.24050632911392406,
+  "scaffold_novo": 0.7605633802816901,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccsc3)nc3sccc23)CC1",
+  "mw": 316.455,
+  "clogp": 3.1716000000000015,
+  "tpsa": 32.260000000000005,
+  "densidade": 0.23809523809523808,
+  "scaffold_novo": 0.7575757575757576,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3ccsc3)nc3sccc23)CC1",
+  "mw": 316.455,
+  "clogp": 3.1716000000000015,
+  "tpsa": 32.260000000000005,
+  "densidade": 0.23809523809523808,
+  "scaffold_novo": 0.7575757575757576,
+  "flags": [
+   "tiofeno: oxidacao possivel",
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3cncs3)nc3sccc23)CC1",
+  "mw": 345.453,
+  "clogp": 2.4833000000000007,
+  "tpsa": 62.220000000000006,
+  "densidade": 0.2328767123287671,
+  "scaffold_novo": 0.7611940298507462,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)on1",
+  "mw": 302.35900000000004,
+  "clogp": 1.8772,
+  "tpsa": 73.07,
+  "densidade": 0.23076923076923078,
+  "scaffold_novo": 0.7816091954022988,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "N-acetilpiperaz",
+  "smi": "CC(=O)N1CCN(c2nc(-c3ncon3)nc3sccc23)CC1",
+  "mw": 330.373,
+  "clogp": 1.4098,
+  "tpsa": 88.25000000000001,
+  "densidade": 0.22972972972972974,
+  "scaffold_novo": 0.7272727272727273,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "azetidina",
+  "smi": "c1cc(-c2nc(N3CCC3)c3ccsc3n2)cs1",
+  "mw": 273.386,
+  "clogp": 3.629900000000003,
+  "tpsa": 29.020000000000003,
+  "densidade": 0.22580645161290322,
+  "scaffold_novo": 0.6981132075471699,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "azetidina",
+  "smi": "c1cc(-c2nc(N3CCC3)c3ccsc3n2)cs1",
+  "mw": 273.386,
+  "clogp": 3.629900000000002,
+  "tpsa": 29.020000000000003,
+  "densidade": 0.22580645161290322,
+  "scaffold_novo": 0.6981132075471699,
+  "flags": [
+   "tiofeno: oxidacao possivel",
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "azetidina",
+  "smi": "c1ncc(-c2nc(N3CCC3)c3ccsc3n2)s1",
+  "mw": 274.37399999999997,
+  "clogp": 3.0249000000000015,
+  "tpsa": 41.910000000000004,
+  "densidade": 0.22388059701492538,
+  "scaffold_novo": 0.7037037037037037,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "isoxazol-5-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1cc(-c2nc(C3COCCN3)c3ccsc3n2)on1",
+  "mw": 288.332,
+  "clogp": 2.0071999999999997,
+  "tpsa": 73.07,
+  "densidade": 0.2236842105263158,
+  "scaffold_novo": 0.8023255813953488,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)cs1",
+  "mw": 317.439,
+  "clogp": 2.950700000000001,
+  "tpsa": 47.04,
+  "densidade": 0.2222222222222222,
+  "scaffold_novo": 0.7971014492753623,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)cs1",
+  "mw": 317.439,
+  "clogp": 2.950700000000001,
+  "tpsa": 47.04,
+  "densidade": 0.2222222222222222,
+  "scaffold_novo": 0.7971014492753623,
+  "flags": [
+   "tiofeno: oxidacao possivel"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "azetidina",
+  "smi": "c1nc(-c2nc(N3CCC3)c3ccsc3n2)no1",
+  "mw": 259.29400000000004,
+  "clogp": 1.9514,
+  "tpsa": 67.94,
+  "densidade": 0.22058823529411764,
+  "scaffold_novo": 0.6851851851851851,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "N-Me-piperazina",
+  "smi": "CN1CCN(c2nc(-c3cncs3)nc3sccc23)CC1",
+  "mw": 317.443,
+  "clogp": 2.566600000000001,
+  "tpsa": 45.150000000000006,
+  "densidade": 0.2191780821917808,
+  "scaffold_novo": 0.7611940298507462,
+  "flags": [
+   "amina basica terciaria: risco hERG (ref.2)"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-5-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1cc(-c2nc(C3COCCN3)c3ccsc3n2)cs1",
+  "mw": 303.41200000000003,
+  "clogp": 3.080700000000001,
+  "tpsa": 47.04,
+  "densidade": 0.21794871794871795,
+  "scaffold_novo": 0.8,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiofen-2-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1cc(-c2nc(C3COCCN3)c3ccsc3n2)cs1",
+  "mw": 303.412,
+  "clogp": 3.080700000000001,
+  "tpsa": 47.04,
+  "densidade": 0.21794871794871795,
+  "scaffold_novo": 0.8,
+  "flags": [
+   "tiofeno: oxidacao possivel"
+  ],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "3-Me-morfolina",
+  "smi": "c1ncc(-c2nc(CC3COCCN3)c3ccsc3n2)s1",
+  "mw": 318.427,
+  "clogp": 2.345700000000001,
+  "tpsa": 59.93000000000001,
+  "densidade": 0.21518987341772153,
+  "scaffold_novo": 0.7763157894736842,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "tiazol-2-il",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1ncc(-c2nc(C3COCCN3)c3ccsc3n2)s1",
+  "mw": 304.40000000000003,
+  "clogp": 2.4757,
+  "tpsa": 59.93000000000001,
+  "densidade": 0.2125,
+  "scaffold_novo": 0.7746478873239436,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "3-Me-morfolina",
+  "smi": "c1nc(-c2nc(CC3COCCN3)c3ccsc3n2)no1",
+  "mw": 303.34700000000004,
+  "clogp": 1.2721999999999998,
+  "tpsa": 85.96000000000001,
+  "densidade": 0.2,
+  "scaffold_novo": 0.782051282051282,
+  "flags": [],
+  "gate": true
+ },
+ {
+  "c2": "1,2,4-oxadiazol",
+  "amine": "3-oxa-8-azabici",
+  "smi": "c1nc(-c2nc(C3COCCN3)c3ccsc3n2)no1",
+  "mw": 289.32,
+  "clogp": 1.4022,
+  "tpsa": 85.96000000000001,
+  "densidade": 0.19753086419753085,
+  "scaffold_novo": 0.7733333333333333,
+  "flags": [],
+  "gate": true
+ }
+]

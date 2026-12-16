@@ -171,3 +171,55 @@ use dissimilaridade como proxy de novidade.
 - Nenhuma sintese. Nenhuma predicao de afinidade. Nenhuma afirmacao de novidade.
 - 4o finalista (tiazol-5-il / 3-Me-morfolina, maxT 0,192) nao entrou na tabela
   por estar abaixo da faixa medida com amostra; o SMILES esta em docs/04.
+
+## Retomada: o criterio correto aplicado a serie de 78
+
+Se dissimilaridade e' o eixo errado, o criterio certo e' **densidade + substituicao
+nova**. Aplicado aos 78 compostos de `lab/design.py`:
+
+| metrica | p10 | p25 | p50 | p75 | p90 | max |
+|---|---|---|---|---|---|---|
+| densidade (maxT a 1500 ativos) | 0,222 | 0,241 | 0,283 | 0,332 | 0,378 | **0,531** |
+
+**1 de 78** cai em densidade >= 0,50 (faixa com P(ativo) 0,62):
+
+| C2 | amina | dens | MW | clogP | TPSA | flags |
+|---|---|---|---|---|---|---|
+| 4-CN-fenil | morfolina | 0,531 | 322,4 | 3,07 | 62,0 | nenhuma |
+
+`N#Cc1cccc(-c2nc(N3CCOCC3)c3ccsc3n2)c1` — C17H14N4OS,
+InChIKey `UDZAVZMXBFHFAE-UHFFFAOYSA-N`.
+
+- **0 registros no ChEMBL** por InChIKey (ausencia de registro != novidade quimica;
+  so' significa que nao esta naquele banco).
+- Vizinho mais proximo entre os ativos A2A: sim 0,531 —
+  `N#Cc1cccc(-c2nc(N)c3cc(CN4CCOCC4)sc3n2)c1`, com o **mesmo grupo 3-cianofenil**.
+  Ou seja: o sinal de densidade vem de um farmacoforo que ja' existe na serie
+  ativa, nao de uma invencao.
+
+Honestamente: isto nao e' um achado novo, e' a **redescoberta do farmacoforo
+correto** por um criterio melhor. O merito e' do criterio, nao da molecula.
+
+## O teste de ilhas — INCONCLUSIVO (falta de potencia)
+
+Pergunta natural: os ~5% de ativos que vivem na cauda formam quimiotipos coerentes
+(ilhas) ou sao dispersao? Se formassem ilhas, a cauda nao seria deserto e sim
+arquipelago, e haveria rota.
+
+Medido em `lab/sparse_islands.py` com 1500 ativos A2A (maxT leave-one-out
+p10 0,605, mediana 0,763, p90 0,873):
+
+- cauda maxT < 0,30: **5 moleculas**, 5 scaffolds distintos, 0 clusters >= 3
+- amostra densa de 5: mesmos 5 scaffolds distintos, 0 clusters
+
+**Isto nao prova nada**: com n=5 nao ha potencia para detectar cluster algum. O
+teste esta subdimensionado e o veredito "cauda dispersa" que o script imprime deve
+ser lido como **inconclusivo**, nao como confirmacao.
+
+O que ele *mede* de solido: **5 de 1500 ativos (0,33%) vivem abaixo de maxT 0,30**.
+Contra 6,7% de uma amostra balanceada naquela faixa, e' ~20x deplecao. A cauda nao
+e' "pouco explorada" — e' quase vazia de ativos.
+
+Para responder a pergunta de ilhas de verdade seria preciso juntar ativos de
+multiplos alvos e aceitar maxT < 0,40-0,45 (onde ha algumas centenas), ou usar
+descritor 3D. Nao feito.

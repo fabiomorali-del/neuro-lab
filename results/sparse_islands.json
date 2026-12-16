@@ -1,0 +1,34 @@
+{
+ "tail": {
+  "n": 5,
+  "n_scaf": 5,
+  "top": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_multi": 0,
+  "frac_multi": 0.0,
+  "multi": {}
+ },
+ "dense": {
+  "n": 5,
+  "n_scaf": 5,
+  "top": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "n_multi": 0,
+  "frac_multi": 0.0,
+  "multi": {}
+ },
+ "verdict": "CAUDA DISPERSA: sem estrutura de cluster; a cauda e' ruido de amostragem",
+ "n_tail": 5,
+ "n_dense": 1366,
+ "maxT_p10": 0.6052019583843329
+}
