@@ -16,14 +16,20 @@ This decides whether 'chemical space density differs by target' is a measurement
 a bookkeeping artifact. Nothing is claimed until it passes.
 """
 import json
+import sys
 
 import numpy as np
 from rdkit import Chem, RDLogger
 from rdkit.Chem import DataStructs, rdFingerprintGenerator
 
+sys.path.insert(0, "lab")
+from chembl_cache import fetch_cached  # noqa: E402
+
 RDLogger.DisableLog("rdApp.*")
 GEN = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048)
-CACHE = "results/actives_cache.json"
+CACHE_TARGETS = ["CHEMBL251", "CHEMBL209", "CHEMBL273", "CHEMBL1867", "CHEMBL233",
+                 "CHEMBL204", "CHEMBL279", "CHEMBL203", "CHEMBL220", "CHEMBL205",
+                 "CHEMBL1914"]
 THR = 0.35
 
 
@@ -42,13 +48,17 @@ def loo(fps):
 
 
 def main():
-    cache = json.load(open(CACHE))
     data = {}
-    for tid, smis in cache.items():
+    for tid in CACHE_TARGETS:
+        smis = fetch_cached(tid, cut=100)
         if len(smis) >= 100:
             f = fps_of(smis)
             if len(f) >= 100:
                 data[tid] = f
+    if len(data) < len(CACHE_TARGETS):
+        raise SystemExit(
+            f"ABORTADO: {len(data)}/{len(CACHE_TARGETS)} alvos utilizaveis. "
+            "O teste de n casado depende do conjunto completo; subset muda a comparacao.")
     ns = {k: len(v) for k, v in data.items()}
     print("alvos utilizaveis e tamanhos:")
     for k, v in sorted(ns.items(), key=lambda x: x[1]):

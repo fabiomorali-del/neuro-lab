@@ -9,12 +9,16 @@ If instead the tail has signal beyond singleton counts, it survives as a separat
 quantity. This test is run before any claim of novelty is written down.
 """
 import json
+import sys
 
 import numpy as np
 from rdkit import Chem, RDLogger
 from rdkit.Chem import DataStructs, rdFingerprintGenerator
 from rdkit.Chem.Scaffolds import MurckoScaffold
 from scipy import stats
+
+sys.path.insert(0, "lab")
+from chembl_cache import fetch_cached  # noqa: E402
 
 RDLogger.DisableLog("rdApp.*")
 GEN = rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048)
@@ -26,11 +30,12 @@ TARGETS = ["CHEMBL251", "CHEMBL209", "CHEMBL273", "CHEMBL1867", "CHEMBL233",
 
 
 def fetch(tid, cut=100):
-    import os
-    p = f"results/kicache_{tid}_{cut}.json"
-    if os.path.exists(p):
-        return json.load(open(p))
-    return None
+    """Fetch on demand. The old version returned None when the cache was cold,
+    and main() then skipped the target with a one-line note -- so a fresh clone
+    silently produced a correlation over a subset of the targets. Silent subsetting
+    is worse than crashing: the number still looks like a result.
+    """
+    return fetch_cached(tid, cut=cut)
 
 
 def stats_of(smis):
@@ -61,8 +66,10 @@ def main():
     for tid in TARGETS:
         smis = fetch(tid)
         if not smis or len(smis) < 40:
-            print(f"{tid:10s} (sem cache / pequeno)")
-            continue
+            # A skip here would silently shrink the correlation. Fail loudly.
+            raise SystemExit(
+                f"ABORTADO: {tid} retornou {0 if not smis else len(smis)} compostos. "
+                "Um alvo faltando muda a correlacao sem avisar; nao sigo com subset.")
         r = stats_of(smis)
         rows.append(dict(target=tid, **r))
         print(f"{tid:10s} {r['n']:6d} {r['tail']*100:10.2f}% {r['uniq_scaf']*100:16.2f}% "

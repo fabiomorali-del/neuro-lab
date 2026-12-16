@@ -210,3 +210,31 @@ Nao medido:
 - nenhuma prova de que a fragmentacao de scaffold se traduza em oportunidade de
   design;
 - 11 alvos e' pouco para generalizar por familia (2 GPCRs densos, 2 quinases).
+
+### Correcao 4: cache a frio falhava em silencio
+
+Ao desversionar os caches (1,9 MB de JSON regeneravel), testei um clone limpo.
+Dois scripts quebravam:
+
+- `lab/matched_n.py`: `FileNotFoundError` em `results/actives_cache.json`. Ruidoso,
+  mas fatal.
+- `lab/scaffold_kill.py`: **pior** — `fetch()` devolvia `None` quando o cache
+  faltava, e `main()` pulava o alvo com uma linha discreta. A correlacao era
+  calculada sobre um SUBCONJUNTO e impressa como resultado. Um numero que parece
+  resultado mas foi medido em 10 de 11 alvos e' a pior classe de falha.
+
+Corrigido com `lab/chembl_cache.py`: um unico fetcher cacheado, download sob
+demanda, e os dois scripts agora ABORTAM se faltar alvo em vez de seguir.
+
+Validacao a frio (caches apagados, refeitos pela rede):
+
+| metrica | run quente (doc acima) | cold start | igual? |
+|---|---|---|---|
+| rho_singleton | +0,618 | +0,618 | sim |
+| rho_uniq | +0,627 | +0,627 | sim |
+| cover nao-singleton | 11,2% | 11,2% | sim |
+| alvos medidos | 10 | **11** | melhor |
+
+A diferenca de alvos e' a prova do bug: o run quente pulava Nav1.7 porque o cache
+dele ainda nao existia quando o script rodou. O veredito (COLAPSO-PARCIAL) e' o
+mesmo — e agora esta medido em todos os alvos.
