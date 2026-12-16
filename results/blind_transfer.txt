@@ -1,0 +1,66 @@
+resolucao de alvos pelo ChEMBL (nao por memoria):
+  '5-hydroxytryptamine receptor 2A'
+     -> CHEMBL224  5-hydroxytryptamine receptor 2A [Homo sapiens]
+     AUC=0.907  rand=0.462  n=400
+  '5-hydroxytryptamine receptor 1A'
+     -> CHEMBL214  5-hydroxytryptamine receptor 1A [Homo sapiens]
+     AUC=0.924  rand=0.481  n=285
+  'Histamine H1 receptor'
+     -> CHEMBL231  Histamine H1 receptor [Homo sapiens]
+     AUC=0.938  rand=0.474  n=268
+  'Beta-2 adrenergic receptor'
+     -> CHEMBL210  Beta-2 adrenergic receptor [Homo sapiens]
+     AUC=0.857  rand=0.504  n=187
+  'Muscarinic acetylcholine receptor M1'
+     -> CHEMBL216  Muscarinic acetylcholine receptor M1 [Homo sapiens]
+     AUC=0.876  rand=0.457  n=327
+
+=== TRANSFERENCIA (alvos nunca usados) ===
+  5-hydroxytryptamine receptor 2A [Homo sapien AUC 0.907
+          <.20 n=  43 P(ativo)=0.023
+       .20-.30 n= 194 P(ativo)=0.062
+       .30-.40 n= 106 P(ativo)=0.208
+       .40-.50 n=  79 P(ativo)=0.456
+       .50-.60 n=  68 P(ativo)=0.750
+       .60-.70 n=  86 P(ativo)=0.872
+         >=.70 n= 224 P(ativo)=0.906
+  5-hydroxytryptamine receptor 1A [Homo sapien AUC 0.924
+          <.20 n=  26 P(ativo)=0.000
+       .20-.30 n= 117 P(ativo)=0.077
+       .30-.40 n=  98 P(ativo)=0.143
+       .40-.50 n=  68 P(ativo)=0.441
+       .50-.60 n=  70 P(ativo)=0.757
+       .60-.70 n=  92 P(ativo)=0.924
+         >=.70 n=  99 P(ativo)=0.949
+  Histamine H1 receptor [Homo sapiens]         AUC 0.938
+          <.20 n=  33 P(ativo)=0.030
+       .20-.30 n= 126 P(ativo)=0.063
+       .30-.40 n=  86 P(ativo)=0.140
+       .40-.50 n=  29 P(ativo)=0.448
+       .50-.60 n=  31 P(ativo)=0.742
+       .60-.70 n=  64 P(ativo)=0.828
+         >=.70 n= 167 P(ativo)=0.946
+  Beta-2 adrenergic receptor [Homo sapiens]    AUC 0.857
+          <.20 n=  33 P(ativo)=0.091
+       .20-.30 n=  45 P(ativo)=0.067
+       .30-.40 n=  33 P(ativo)=0.121
+       .40-.50 n=  39 P(ativo)=0.359
+       .50-.60 n=  30 P(ativo)=0.333
+       .60-.70 n=  39 P(ativo)=0.513
+         >=.70 n= 155 P(ativo)=0.858
+  Muscarinic acetylcholine receptor M1 [Homo s AUC 0.876
+          <.20 n=  21 P(ativo)=0.286
+       .20-.30 n= 116 P(ativo)=0.103
+       .30-.40 n=  70 P(ativo)=0.129
+       .40-.50 n=  80 P(ativo)=0.212
+       .50-.60 n=  57 P(ativo)=0.421
+       .60-.70 n=  70 P(ativo)=0.586
+         >=.70 n= 240 P(ativo)=0.908
+
+  mediana AUC 0.907   min 0.857  max 0.938
+  alvos com AUC>=0,75: 5/5
+  rand mediana 0.474
+
+  VEREDITO: TRANSFERE: criterio declarado antes (>=3 de 5 com AUC>=0,75, rand ok) foi satisfeito em todos os alvos novos. A curva vale fora da amostra.
+
+-> results/blind_transfer.json

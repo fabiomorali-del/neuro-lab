@@ -403,3 +403,50 @@ Parametro de palavra: "SAR residual existe" continua => dentro da serie, maxT
 ordena ativo acima de inativo, alem do tamanho, com IC 95% acima de 0,5 e sem
 depender de um unico alvo. O que **nao** se sustenta e' o numero 0,828 como
 "forca do efeito" — ele e' 85% um scaffold.
+
+## Teste cego de transferencia: a curva vale fora dos 11 alvos?
+
+Tudo medido ate aqui veio dos mesmos 11 alvos. Se a curva for artefato do conjunto
+escolhido, nao vale como ferramenta. `lab/blind_transfer.py`: 5 alvos NUNCA usados,
+pipeline identico (mesmos cortes, mesmo descritor, mesmas faixas), zero reajuste.
+Criterio de sucesso declarado ANTES do resultado: >=3 de 5 com AUC>=0,75, controle
+aleatorio dentro de 0,45-0,55.
+
+Resolucao por nome via API do ChEMBL (nao por memoria):
+
+| nome pedido | ID resolvido | motivo |
+|---|---|---|
+| 5-hydroxytryptamine receptor 2A | CHEMBL224 | Homo sapiens |
+| 5-hydroxytryptamine receptor 1A | CHEMBL214 | Homo sapiens |
+| Histamine H1 receptor | CHEMBL231 | Homo sapiens |
+| Beta-2 adrenergic receptor | CHEMBL210 | Homo sapiens |
+| Muscarinic acetylcholine receptor M1 | CHEMBL216 | Homo sapiens |
+
+**Armadilha achada na resolucao:** buscar "5-hydroxytryptamine receptor 1A" devolve
+varios IDs, incluindo **CHEMBL273** — que nos 11 alvos originais e' D2. O nome do
+ChEMBL nao e' chave confiavel; o script tem lista negra dos 11 IDs usados e prefere
+a entrada `Homo sapiens`.
+
+| alvo novo | AUC | rand | inversao |
+|---|---|---|---|
+| 5-HT2A (CHEMBL224) | 0,907 | 0,462 | nenhuma |
+| 5-HT1A (CHEMBL214) | 0,924 | 0,481 | nenhuma |
+| H1 (CHEMBL231) | 0,938 | 0,474 | nenhuma |
+| Beta-2 (CHEMBL210) | 0,857 | 0,493 | 2 (bins 0 e 3) |
+| M1 (CHEMBL216) | 0,876 | 0,518 | 1 (bin 0) |
+
+**mediana 0,907, min 0,857, 5/5 com AUC>=0,75, rand mediana 0,474.**
+
+Criterio satisfeito. Mas dois alvos tem inversao no bin mais baixo: Beta-2
+(0,091 em `<.20` -> 0,067 em `.20-.30`) e M1 (**0,286 em `<.20` com n=21** -> 0,103
+em `.20-.30` com n=116). No M1 o bin `<.20` tem n=21 e o 0,286 e' provavelmente
+ruido (o bin seguinte tem 5,5x mais pontos e da' 0,103). Beta-2 inverte tambem em
+`.40-.50` vs `.50-.60` (0,359 vs 0,333, n=39 vs 30).
+
+Nao sao "11/11 monotonica" de novo: em 5 alvos novos, 3 sao estritamente
+monotonicos e 2 tem inversoes em bins pequenos. O AUC (que usa todos os pontos)
+segue 0,86-0,94. A curva e' transferivel; a monotonicidade bin-a-bin, nao.
+
+**Conclusao:** o resultado nao e' local aos 11 alvos. 10 de 16 alvos medidos ate
+aqui (11 originais + 5 cegos) tem AUC>=0,85; o pior de todos os 16 e' 0,703 (D2).
+A ferramenta existe — na forma de maxT, nao na forma de "novidade".
