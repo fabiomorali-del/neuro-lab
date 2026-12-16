@@ -1,0 +1,21 @@
+{
+  "gate_p90": {
+    "MW": 436.32,
+    "logP": 4.41,
+    "TPSA": 93.67,
+    "HBD": 1.6,
+    "rot": 6.0
+  },
+  "passing": [
+    "Cn1c(=O)c2[nH]c(-c3ccc4n3CCN(Cc3ccccc3)CCC=C4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3C4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=c4ccc5nc6ccccc6n5cccc4C=C3)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CC4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCC4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(-c3ccc4n3CCN(Cc3ccccc3)CCC=C4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3C4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=c4ccc5nc6ccccc6n5cccc4C=C3)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CC4)nc2n(C)c1=O",
+    "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCC4)nc2n(C)c1=O"
+  ]
+}

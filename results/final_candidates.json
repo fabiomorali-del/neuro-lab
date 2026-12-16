@@ -1,0 +1,93 @@
+{
+  "C0 tieno-pirimidina-diona (nucleo base)": {
+    "smi": "O=c1[nH]c(=O)c2ccsc2[nH]1",
+    "formula": "C6H4N2O2S",
+    "mw": 168.2,
+    "clogp": 0.28,
+    "tpsa": 65.7,
+    "hbd": 2,
+    "hba": 3,
+    "rot": 0,
+    "rings": 2,
+    "arom": 2,
+    "fsp3": 0.0
+  },
+  "C1 + N-metil x2 (mimetiza cafeina)": {
+    "smi": "Cn1c(=O)c2ccsc2c(=O)n1C",
+    "formula": "C8H8N2O2S",
+    "mw": 196.2,
+    "clogp": 0.3,
+    "tpsa": 44.0,
+    "hbd": 0,
+    "hba": 3,
+    "rot": 0,
+    "rings": 2,
+    "arom": 2,
+    "fsp3": 0.25
+  },
+  "C2 + amina peri (3o farmacoforo)": {
+    "smi": "Cn1c(=O)c2sccc2c(=O)n1CCN1CCOCC1",
+    "formula": "C13H17N3O3S",
+    "mw": 295.4,
+    "clogp": 0.09,
+    "tpsa": 56.5,
+    "hbd": 0,
+    "hba": 5,
+    "rot": 3,
+    "rings": 3,
+    "arom": 2,
+    "fsp3": 0.54
+  },
+  "C3 + amina peri sem ligante longo": {
+    "smi": "Cn1c(=O)c2sccc2c(=O)n1CN1CCOCC1",
+    "formula": "C12H15N3O3S",
+    "mw": 281.3,
+    "clogp": 0.05,
+    "tpsa": 56.5,
+    "hbd": 0,
+    "hba": 5,
+    "rot": 2,
+    "rings": 3,
+    "arom": 2,
+    "fsp3": 0.5
+  },
+  "C4 + piperidina peri curta": {
+    "smi": "Cn1c(=O)c2sccc2c(=O)n1CN1CCCCC1",
+    "formula": "C13H17N3O2S",
+    "mw": 279.4,
+    "clogp": 1.21,
+    "tpsa": 47.2,
+    "hbd": 0,
+    "hba": 4,
+    "rot": 2,
+    "rings": 3,
+    "arom": 2,
+    "fsp3": 0.54
+  },
+  "C5 pteridina + morfolina (3o alvo N-hetero)": {
+    "smi": "Cn1c(=O)c2nccnc2c(=O)n1CN1CCOCC1",
+    "formula": "C12H15N5O3",
+    "mw": 277.3,
+    "clogp": -1.22,
+    "tpsa": 82.2,
+    "hbd": 0,
+    "hba": 6,
+    "rot": 2,
+    "rings": 3,
+    "arom": 2,
+    "fsp3": 0.5
+  },
+  "C6 tieno + aminometil (HBD baixo)": {
+    "smi": "Cn1c(=O)c2sccc2c(=O)n1CC1CCNCC1",
+    "formula": "C13H17N3O2S",
+    "mw": 279.4,
+    "clogp": 0.76,
+    "tpsa": 56.0,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 2,
+    "rings": 3,
+    "arom": 2,
+    "fsp3": 0.54
+  }
+}

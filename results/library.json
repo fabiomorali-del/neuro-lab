@@ -1,0 +1,2902 @@
+[
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC43)nc2n(C)c1=O",
+    "formula": "C18H21N5O2",
+    "mw": 339.4,
+    "clogp": 0.84,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.5,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(-c3ccc4n3CCN(Cc3ccccc3)CCC=C4)nc2n(C)c1=O",
+    "formula": "C24H26N6O2",
+    "mw": 430.5,
+    "clogp": 2.35,
+    "tpsa": 80.9,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 3,
+    "mpo": 3.33,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.5,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3C4)nc2n(C)c1=O",
+    "formula": "C18H21N5O3",
+    "mw": 355.4,
+    "clogp": 0.52,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CN4)nc2n(C)c1=O",
+    "formula": "C20H19N5O2",
+    "mw": 361.4,
+    "clogp": 1.44,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.49,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.99,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C4=O)nc2n(C)c1=O",
+    "formula": "C22H17N5O4",
+    "mw": 415.4,
+    "clogp": 0.68,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.14,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.6,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=c4ccc5nc6ccccc6n5cccc4C=C3)nc2n(C)c1=O",
+    "formula": "C24H18N6O2",
+    "mw": 422.4,
+    "clogp": 1.83,
+    "tpsa": 90.0,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.55,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)N4)nc2n(C)c1=O",
+    "formula": "C20H16FN5O3",
+    "mw": 393.4,
+    "clogp": 1.26,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.87,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.76,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)c1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C17H18N4O4",
+    "mw": 342.4,
+    "clogp": 0.58,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 4,
+    "mpo": 2.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3C4)nc2n(C)c1=O",
+    "formula": "C20H18N4O3",
+    "mw": 362.4,
+    "clogp": 2.17,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.98,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "none",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=Cn1c(ccc1-c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C20H18N8O4",
+    "mw": 434.4,
+    "clogp": -0.48,
+    "tpsa": 134.0,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 2.3,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.47,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3C4)nc2n(C)c1=O",
+    "formula": "C19H23N5O2",
+    "mw": 353.4,
+    "clogp": 1.23,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.5,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3C4)nc2n(C)c1=O",
+    "formula": "C25H28N6O2",
+    "mw": 444.5,
+    "clogp": 2.01,
+    "tpsa": 79.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 3,
+    "mpo": 3.23,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.4,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": true,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CC4)nc2n(C)c1=O",
+    "formula": "C19H23N5O3",
+    "mw": 369.4,
+    "clogp": 0.91,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.77,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNC4)nc2n(C)c1=O",
+    "formula": "C21H21N5O2",
+    "mw": 375.4,
+    "clogp": 1.48,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.89,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)C4)nc2n(C)c1=O",
+    "formula": "C23H19N5O4",
+    "mw": 429.4,
+    "clogp": 1.07,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.04,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.5,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)C4)nc2n(C)c1=O",
+    "formula": "C25H20N6O2",
+    "mw": 436.5,
+    "clogp": 3.15,
+    "tpsa": 90.5,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.2,
+    "mpo_terms": {
+      "ClogP": 0.93,
+      "MW": 0.45,
+      "TPSA": 0.98,
+      "HBD": 0.83
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": false,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NC4)nc2n(C)c1=O",
+    "formula": "C21H18FN5O3",
+    "mw": 407.4,
+    "clogp": 1.31,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.77,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.66,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)Cc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H20N4O4",
+    "mw": 356.4,
+    "clogp": 0.51,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 5,
+    "mpo": 2.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CC4)nc2n(C)c1=O",
+    "formula": "C21H20N4O3",
+    "mw": 376.4,
+    "clogp": 2.56,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.29,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.88,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1CC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H20N8O4",
+    "mw": 448.4,
+    "clogp": -0.67,
+    "tpsa": 132.3,
+    "hbd": 1,
+    "hba": 7,
+    "rot": 1,
+    "mpo": 2.2,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.37,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3CO4)nc2n(C)c1=O",
+    "formula": "C19H23N5O3",
+    "mw": 369.4,
+    "clogp": 0.81,
+    "tpsa": 93.9,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.3,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 0.87,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3CO4)nc2n(C)c1=O",
+    "formula": "C25H28N6O3",
+    "mw": 460.5,
+    "clogp": 1.94,
+    "tpsa": 88.4,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 3,
+    "mpo": 3.12,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.28,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCO4)nc2n(C)c1=O",
+    "formula": "C19H23N5O4",
+    "mw": 385.4,
+    "clogp": 0.49,
+    "tpsa": 94.4,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 3.51,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.82,
+      "TPSA": 0.85,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNCO4)nc2n(C)c1=O",
+    "formula": "C21H21N5O3",
+    "mw": 391.4,
+    "clogp": 1.41,
+    "tpsa": 93.9,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.14,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.78,
+      "TPSA": 0.87,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)CO4)nc2n(C)c1=O",
+    "formula": "C23H19N5O5",
+    "mw": 445.4,
+    "clogp": 0.65,
+    "tpsa": 128.1,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 1.89,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.39,
+      "TPSA": 0.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)OC4)nc2n(C)c1=O",
+    "formula": "C25H20N6O3",
+    "mw": 452.5,
+    "clogp": 2.73,
+    "tpsa": 99.7,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.85,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.34,
+      "TPSA": 0.68,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NCO4)nc2n(C)c1=O",
+    "formula": "C21H18FN5O4",
+    "mw": 423.4,
+    "clogp": 1.24,
+    "tpsa": 111.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.35,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.55,
+      "TPSA": 0.3,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)COc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H20N4O5",
+    "mw": 372.4,
+    "clogp": 0.35,
+    "tpsa": 119.2,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 6,
+    "mpo": 2.44,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.91,
+      "TPSA": 0.03,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CCO4)nc2n(C)c1=O",
+    "formula": "C21H20N4O4",
+    "mw": 392.4,
+    "clogp": 2.14,
+    "tpsa": 102.1,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.86,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.77,
+      "TPSA": 0.6,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "OCH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1COC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H20N8O5",
+    "mw": 464.4,
+    "clogp": -0.74,
+    "tpsa": 141.5,
+    "hbd": 1,
+    "hba": 8,
+    "rot": 1,
+    "mpo": 2.09,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.25,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3NC4=O)nc2n(C)c1=O",
+    "formula": "C19H22N6O3",
+    "mw": 382.4,
+    "clogp": -0.29,
+    "tpsa": 113.8,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.21,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.84,
+      "TPSA": 0.21,
+      "HBD": 0.17
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3NC4=O)nc2n(C)c1=O",
+    "formula": "C25H27N7O3",
+    "mw": 473.5,
+    "clogp": 1.04,
+    "tpsa": 108.3,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 3,
+    "mpo": 2.08,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.19,
+      "TPSA": 0.39,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CNC4=O)nc2n(C)c1=O",
+    "formula": "C19H22N6O4",
+    "mw": 398.4,
+    "clogp": -0.41,
+    "tpsa": 114.2,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 2.42,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.73,
+      "TPSA": 0.19,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNNC4=O)nc2n(C)c1=O",
+    "formula": "C21H20N6O3",
+    "mw": 404.4,
+    "clogp": 0.51,
+    "tpsa": 113.8,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.06,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.68,
+      "TPSA": 0.21,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)NC4=O)nc2n(C)c1=O",
+    "formula": "C23H18N6O5",
+    "mw": 458.4,
+    "clogp": -0.25,
+    "tpsa": 147.9,
+    "hbd": 3,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 1.46,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.3,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)C(=O)N4)nc2n(C)c1=O",
+    "formula": "C25H19N7O3",
+    "mw": 465.5,
+    "clogp": 1.83,
+    "tpsa": 119.6,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.76,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.25,
+      "TPSA": 0.01,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NNC4=O)nc2n(C)c1=O",
+    "formula": "C21H17FN6O4",
+    "mw": 436.4,
+    "clogp": 0.34,
+    "tpsa": 130.9,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.62,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.45,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)NC(=O)c1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H19N5O5",
+    "mw": 385.4,
+    "clogp": -0.35,
+    "tpsa": 139.1,
+    "hbd": 3,
+    "hba": 6,
+    "rot": 4,
+    "mpo": 1.99,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.82,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CNC4=O)nc2n(C)c1=O",
+    "formula": "C21H19N5O4",
+    "mw": 405.4,
+    "clogp": 0.89,
+    "tpsa": 122.0,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.84,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.68,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CONH",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1NC(=O)C(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H19N9O5",
+    "mw": 477.4,
+    "clogp": -1.64,
+    "tpsa": 161.4,
+    "hbd": 2,
+    "hba": 8,
+    "rot": 1,
+    "mpo": 1.66,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.16,
+      "TPSA": 0.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3CC4)nc2n(C)c1=O",
+    "formula": "C20H25N5O2",
+    "mw": 367.5,
+    "clogp": 1.62,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.45,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.95,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3CC4)nc2n(C)c1=O",
+    "formula": "C26H30N6O2",
+    "mw": 458.6,
+    "clogp": 2.4,
+    "tpsa": 79.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 3,
+    "mpo": 3.13,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.3,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": true,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCC4)nc2n(C)c1=O",
+    "formula": "C20H25N5O3",
+    "mw": 383.5,
+    "clogp": 1.3,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.67,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.83,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNCC4)nc2n(C)c1=O",
+    "formula": "C22H23N5O2",
+    "mw": 389.5,
+    "clogp": 1.87,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.29,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.79,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)CC4)nc2n(C)c1=O",
+    "formula": "C24H21N5O4",
+    "mw": 443.5,
+    "clogp": 1.46,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.94,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.4,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)CC4)nc2n(C)c1=O",
+    "formula": "C26H22N6O2",
+    "mw": 450.5,
+    "clogp": 3.54,
+    "tpsa": 90.5,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.9,
+    "mpo_terms": {
+      "ClogP": 0.73,
+      "MW": 0.35,
+      "TPSA": 0.98,
+      "HBD": 0.83
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": false,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NCC4)nc2n(C)c1=O",
+    "formula": "C22H20FN5O3",
+    "mw": 421.4,
+    "clogp": 1.7,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.67,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.56,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)CCc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C19H22N4O4",
+    "mw": 370.4,
+    "clogp": 0.9,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 6,
+    "mpo": 2.76,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CCC4)nc2n(C)c1=O",
+    "formula": "C22H22N4O3",
+    "mw": 390.4,
+    "clogp": 2.95,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.19,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.78,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "cafeina-C8",
+    "linker": "CH2CH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1CCC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C22H22N8O4",
+    "mw": 462.5,
+    "clogp": -0.28,
+    "tpsa": 132.3,
+    "hbd": 1,
+    "hba": 7,
+    "rot": 1,
+    "mpo": 2.1,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.27,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC43)nc2n(C)c1=O",
+    "formula": "C18H21N5O2",
+    "mw": 339.4,
+    "clogp": 0.84,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.5,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(-c3ccc4n3CCN(Cc3ccccc3)CCC=C4)nc2n(C)c1=O",
+    "formula": "C24H26N6O2",
+    "mw": 430.5,
+    "clogp": 2.35,
+    "tpsa": 80.9,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 3,
+    "mpo": 3.33,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.5,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3C4)nc2n(C)c1=O",
+    "formula": "C18H21N5O3",
+    "mw": 355.4,
+    "clogp": 0.52,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CN4)nc2n(C)c1=O",
+    "formula": "C20H19N5O2",
+    "mw": 361.4,
+    "clogp": 1.44,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.49,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.99,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C4=O)nc2n(C)c1=O",
+    "formula": "C22H17N5O4",
+    "mw": 415.4,
+    "clogp": 0.68,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.14,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.6,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=c4ccc5nc6ccccc6n5cccc4C=C3)nc2n(C)c1=O",
+    "formula": "C24H18N6O2",
+    "mw": 422.4,
+    "clogp": 1.83,
+    "tpsa": 90.0,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.55,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)N4)nc2n(C)c1=O",
+    "formula": "C20H16FN5O3",
+    "mw": 393.4,
+    "clogp": 1.26,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.87,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.76,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)c1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C17H18N4O4",
+    "mw": 342.4,
+    "clogp": 0.58,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 4,
+    "mpo": 2.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3C4)nc2n(C)c1=O",
+    "formula": "C20H18N4O3",
+    "mw": 362.4,
+    "clogp": 2.17,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.98,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "none",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=Cn1c(ccc1-c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C20H18N8O4",
+    "mw": 434.4,
+    "clogp": -0.48,
+    "tpsa": 134.0,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 2.3,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.47,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3C4)nc2n(C)c1=O",
+    "formula": "C19H23N5O2",
+    "mw": 353.4,
+    "clogp": 1.23,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.5,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3C4)nc2n(C)c1=O",
+    "formula": "C25H28N6O2",
+    "mw": 444.5,
+    "clogp": 2.01,
+    "tpsa": 79.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 3,
+    "mpo": 3.23,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.4,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": true,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CC4)nc2n(C)c1=O",
+    "formula": "C19H23N5O3",
+    "mw": 369.4,
+    "clogp": 0.91,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.77,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNC4)nc2n(C)c1=O",
+    "formula": "C21H21N5O2",
+    "mw": 375.4,
+    "clogp": 1.48,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.39,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.89,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)C4)nc2n(C)c1=O",
+    "formula": "C23H19N5O4",
+    "mw": 429.4,
+    "clogp": 1.07,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.04,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.5,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)C4)nc2n(C)c1=O",
+    "formula": "C25H20N6O2",
+    "mw": 436.5,
+    "clogp": 3.15,
+    "tpsa": 90.5,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.2,
+    "mpo_terms": {
+      "ClogP": 0.93,
+      "MW": 0.45,
+      "TPSA": 0.98,
+      "HBD": 0.83
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": false,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NC4)nc2n(C)c1=O",
+    "formula": "C21H18FN5O3",
+    "mw": 407.4,
+    "clogp": 1.31,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.77,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.66,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)Cc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H20N4O4",
+    "mw": 356.4,
+    "clogp": 0.51,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 5,
+    "mpo": 2.83,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 1.0,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CC4)nc2n(C)c1=O",
+    "formula": "C21H20N4O3",
+    "mw": 376.4,
+    "clogp": 2.56,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.29,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.88,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1CC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H20N8O4",
+    "mw": 448.4,
+    "clogp": -0.67,
+    "tpsa": 132.3,
+    "hbd": 1,
+    "hba": 7,
+    "rot": 1,
+    "mpo": 2.2,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.37,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3CO4)nc2n(C)c1=O",
+    "formula": "C19H23N5O3",
+    "mw": 369.4,
+    "clogp": 0.81,
+    "tpsa": 93.9,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.3,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 0.87,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3CO4)nc2n(C)c1=O",
+    "formula": "C25H28N6O3",
+    "mw": 460.5,
+    "clogp": 1.94,
+    "tpsa": 88.4,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 3,
+    "mpo": 3.12,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.28,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCO4)nc2n(C)c1=O",
+    "formula": "C19H23N5O4",
+    "mw": 385.4,
+    "clogp": 0.49,
+    "tpsa": 94.4,
+    "hbd": 1,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 3.51,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.82,
+      "TPSA": 0.85,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNCO4)nc2n(C)c1=O",
+    "formula": "C21H21N5O3",
+    "mw": 391.4,
+    "clogp": 1.41,
+    "tpsa": 93.9,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.14,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.78,
+      "TPSA": 0.87,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)CO4)nc2n(C)c1=O",
+    "formula": "C23H19N5O5",
+    "mw": 445.4,
+    "clogp": 0.65,
+    "tpsa": 128.1,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 1.89,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.39,
+      "TPSA": 0.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)OC4)nc2n(C)c1=O",
+    "formula": "C25H20N6O3",
+    "mw": 452.5,
+    "clogp": 2.73,
+    "tpsa": 99.7,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.85,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.34,
+      "TPSA": 0.68,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NCO4)nc2n(C)c1=O",
+    "formula": "C21H18FN5O4",
+    "mw": 423.4,
+    "clogp": 1.24,
+    "tpsa": 111.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.35,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.55,
+      "TPSA": 0.3,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)COc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H20N4O5",
+    "mw": 372.4,
+    "clogp": 0.35,
+    "tpsa": 119.2,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 6,
+    "mpo": 2.44,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.91,
+      "TPSA": 0.03,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CCO4)nc2n(C)c1=O",
+    "formula": "C21H20N4O4",
+    "mw": 392.4,
+    "clogp": 2.14,
+    "tpsa": 102.1,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.86,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.77,
+      "TPSA": 0.6,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "OCH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1COC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H20N8O5",
+    "mw": 464.4,
+    "clogp": -0.74,
+    "tpsa": 141.5,
+    "hbd": 1,
+    "hba": 8,
+    "rot": 1,
+    "mpo": 2.09,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.25,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3NC4=O)nc2n(C)c1=O",
+    "formula": "C19H22N6O3",
+    "mw": 382.4,
+    "clogp": -0.29,
+    "tpsa": 113.8,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.21,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.84,
+      "TPSA": 0.21,
+      "HBD": 0.17
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3NC4=O)nc2n(C)c1=O",
+    "formula": "C25H27N7O3",
+    "mw": 473.5,
+    "clogp": 1.04,
+    "tpsa": 108.3,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 3,
+    "mpo": 2.08,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.19,
+      "TPSA": 0.39,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CNC4=O)nc2n(C)c1=O",
+    "formula": "C19H22N6O4",
+    "mw": 398.4,
+    "clogp": -0.41,
+    "tpsa": 114.2,
+    "hbd": 2,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 2.42,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.73,
+      "TPSA": 0.19,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNNC4=O)nc2n(C)c1=O",
+    "formula": "C21H20N6O3",
+    "mw": 404.4,
+    "clogp": 0.51,
+    "tpsa": 113.8,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 2.06,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.68,
+      "TPSA": 0.21,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)NC4=O)nc2n(C)c1=O",
+    "formula": "C23H18N6O5",
+    "mw": 458.4,
+    "clogp": -0.25,
+    "tpsa": 147.9,
+    "hbd": 3,
+    "hba": 6,
+    "rot": 1,
+    "mpo": 1.46,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.3,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)C(=O)N4)nc2n(C)c1=O",
+    "formula": "C25H19N7O3",
+    "mw": 465.5,
+    "clogp": 1.83,
+    "tpsa": 119.6,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.76,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.25,
+      "TPSA": 0.01,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NNC4=O)nc2n(C)c1=O",
+    "formula": "C21H17FN6O4",
+    "mw": 436.4,
+    "clogp": 0.34,
+    "tpsa": 130.9,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.62,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.45,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)NC(=O)c1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C18H19N5O5",
+    "mw": 385.4,
+    "clogp": -0.35,
+    "tpsa": 139.1,
+    "hbd": 3,
+    "hba": 6,
+    "rot": 4,
+    "mpo": 1.99,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.82,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CNC4=O)nc2n(C)c1=O",
+    "formula": "C21H19N5O4",
+    "mw": 405.4,
+    "clogp": 0.89,
+    "tpsa": 122.0,
+    "hbd": 3,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.84,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.68,
+      "TPSA": 0.0,
+      "HBD": 0.17
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CONH",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1NC(=O)C(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C21H19N9O5",
+    "mw": 477.4,
+    "clogp": -1.64,
+    "tpsa": 161.4,
+    "hbd": 2,
+    "hba": 8,
+    "rot": 1,
+    "mpo": 1.66,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.16,
+      "TPSA": 0.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "piperidina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCNCCC3CC4)nc2n(C)c1=O",
+    "formula": "C20H25N5O2",
+    "mw": 367.5,
+    "clogp": 1.62,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.45,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.95,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "N-benzilpiperazina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCN(Cc5ccccc5)CCN3CC4)nc2n(C)c1=O",
+    "formula": "C26H30N6O2",
+    "mw": 458.6,
+    "clogp": 2.4,
+    "tpsa": 79.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 3,
+    "mpo": 3.13,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.3,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": true,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "morfolina-CH2",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CCCOCCN3CCC4)nc2n(C)c1=O",
+    "formula": "C20H25N5O3",
+    "mw": 383.5,
+    "clogp": 1.3,
+    "tpsa": 85.2,
+    "hbd": 1,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 3.67,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.83,
+      "TPSA": 1.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 4,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "AChE-benzilamina",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC=CC=C3CNCC4)nc2n(C)c1=O",
+    "formula": "C22H23N5O2",
+    "mw": 389.5,
+    "clogp": 1.87,
+    "tpsa": 84.7,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.29,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.79,
+      "TPSA": 1.0,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "donepezila-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=C5CC(=O)NC5=CC=C3C(=O)CC4)nc2n(C)c1=O",
+    "formula": "C24H21N5O4",
+    "mw": 443.5,
+    "clogp": 1.46,
+    "tpsa": 118.8,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 1,
+    "mpo": 1.94,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.4,
+      "TPSA": 0.04,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "GABA-a5-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=C4C=Cc5nc6ccccc6n5C=CC=C(C=C3)CC4)nc2n(C)c1=O",
+    "formula": "C26H22N6O2",
+    "mw": 450.5,
+    "clogp": 3.54,
+    "tpsa": 90.5,
+    "hbd": 1,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.9,
+    "mpo_terms": {
+      "ClogP": 0.73,
+      "MW": 0.35,
+      "TPSA": 0.98,
+      "HBD": 0.83
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": false,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "PDE4-amida",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(F)=CC=C3C(=O)NCC4)nc2n(C)c1=O",
+    "formula": "C22H20FN5O3",
+    "mw": 421.4,
+    "clogp": 1.7,
+    "tpsa": 101.8,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 2.67,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.56,
+      "TPSA": 0.61,
+      "HBD": 0.5
+    },
+    "rule3_pass": 2,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "cetona-BHB",
+    "valid": true,
+    "smi": "CC(O)CC(=O)CCc1ccc(-c2nc3c([nH]2)c(=O)n(C)c(=O)n3C)cc1",
+    "formula": "C19H22N4O4",
+    "mw": 370.4,
+    "clogp": 0.9,
+    "tpsa": 110.0,
+    "hbd": 2,
+    "hba": 5,
+    "rot": 6,
+    "mpo": 2.76,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.93,
+      "TPSA": 0.33,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "tirosina-frag",
+    "valid": true,
+    "smi": "Cn1c(=O)c2[nH]c(C3=CC=C4C=CC=CC(O)=CC=C3CCC4)nc2n(C)c1=O",
+    "formula": "C22H22N4O3",
+    "mw": 390.4,
+    "clogp": 2.95,
+    "tpsa": 92.9,
+    "hbd": 2,
+    "hba": 4,
+    "rot": 1,
+    "mpo": 3.19,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.78,
+      "TPSA": 0.9,
+      "HBD": 0.5
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": true,
+      "logp": true,
+      "hbd": false,
+      "tpsa": false,
+      "rot": true
+    }
+  },
+  {
+    "core": "teofilina-C8",
+    "linker": "CH2CH2",
+    "head": "cafeina-2a",
+    "valid": true,
+    "smi": "Cn1c2c(c(=O)n(C)c1=O)N=CN1CCC(=CC=C1c1nc3c([nH]1)c(=O)n(C)c(=O)n3C)C=C2",
+    "formula": "C22H22N8O4",
+    "mw": 462.5,
+    "clogp": -0.28,
+    "tpsa": 132.3,
+    "hbd": 1,
+    "hba": 7,
+    "rot": 1,
+    "mpo": 2.1,
+    "mpo_terms": {
+      "ClogP": 1.0,
+      "MW": 0.27,
+      "TPSA": 0.0,
+      "HBD": 0.83
+    },
+    "rule3_pass": 3,
+    "rule3": {
+      "mw": false,
+      "logp": true,
+      "hbd": true,
+      "tpsa": false,
+      "rot": true
+    }
+  }
+]
