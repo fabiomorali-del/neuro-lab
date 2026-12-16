@@ -33,6 +33,7 @@ lab/analyzer.py         analise pareada + poder + selftest (PASSA)
 lab/props.py            gate de propriedades CNS (CNS MPO + regra-de-3)
 lab/library.py          enumeracao de 100 hibridos de xantina
 lab/chembl_fetch.py     baixa Ki medido do ChEMBL (alvo CHEMBL251, A2A humano)
+lab/chembl_cache.py     fetcher unico cacheado, compartilhado por todos os scripts
 lab/gate_test.py        teste do gate contra 1218 ativos reais
 lab/landscape.py        paisagem quimica real do alvo
 lab/novelty.py          geracao de analogos + Tanimoto contra a base real
@@ -58,6 +59,10 @@ results/                saidas JSON e .txt, incluindo as reprovacoes
 .venv/bin/python lab/design.py               # controle do construtor incluso
 .venv/bin/python lab/offmanifold.py          # o null que decide o veredito
 ```
+
+Caches do ChEMBL nao sao versionados (1,9 MB, regeneravel). O primeiro run de
+`matched_n.py` / `scaffold_kill.py` baixa pela rede via `lab/chembl_cache.py` e
+leva ~10 min; os seguintes usam o cache local.
 
 ## O que este repo NAO contem
 
