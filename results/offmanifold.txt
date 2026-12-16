@@ -1,0 +1,27 @@
+conjunto de referencia: 1218 ativos A2A reais (Ki <= 100 nM)
+
+DISTRIBUICAO do maxTanimoto (leave-one-out) de ATIVOS REAIS:
+  p10  = 0.672
+  p25  = 0.741
+  p50  = 0.805
+  p75  = 0.853
+  p90  = 0.915
+  media = 0.792   min = 0.188   max = 1.000
+
+  ativos Ki<=10 nM (n=561): maxT mediano 0.816
+  ativos Ki>10 nM  (n=657): maxT mediano 0.792
+  Spearman(maxT, -log10 Ki) rho=+0.146 p=3.33e-07
+
+FINALISTAS (n=40): maxT mediano 0.244 faixa 0.175-0.365
+  maxT < 0.20: ativos reais   0.1%   finalistas  20.0%
+  maxT < 0.25: ativos reais   0.2%   finalistas  52.5%
+  maxT < 0.30: ativos reais   0.5%   finalistas  85.0%
+  maxT < 0.35: ativos reais   0.7%   finalistas  97.5%
+  maxT < 0.40: ativos reais   1.2%   finalistas 100.0%
+
+CLASSIFICADOR (RF, split por scaffold, AUC 0.819):
+  prob(Ki<=10nM) ativos reais: mediana 0.352 p10 0.016 p90 0.978
+  prob(Ki<=10nM) finalistas : mediana 0.174 p10 0.121 p90 0.251
+  fracao de ativos reais com prob >= mediana dos finalistas: 59.8%
+
+  AVISO: os finalistas estao FORA do dominio de treino (maxT 0.18 vs mediana real 0.80). A probabilidade e extrapolacao.

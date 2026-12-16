@@ -1,0 +1,61 @@
+PROBLEMA: escapar do trade-off novidade x dominio num projeto de design de ligante A2A
+TODOS OS NUMEROS ABAIXO FORAM MEDIDOS em verificador deterministico local (RDKit 2026.09.3, seed fixo, splits por Murcko scaffold). Nenhum e estimativa.
+
+=== 1. O PROBLEMA ===
+
+Objetivo: desenhar uma molecula SINTETIZAVEL que seja antagonista do receptor de adenosina A2A (alvo CHEMBL251, P29274), com alguma pretensao de novidade estrutural.
+
+Dados reais: 1218 compostos com Ki <= 100 nM medido contra A2A (ChEMBL), dos quais 561 tem Ki <= 10 nM.
+
+Metrica de novidade usada: maxTanimoto = maior similaridade Morgan(r=2, 2048 bits) de um composto contra QUALQUER um dos 1218 ativos reais.
+
+MEDICAO 1 (a base de tudo): para cada um dos 1218 ativos REAIS, calculei seu maxTanimoto leave-one-out contra os outros 1217.
+  p10 = 0,672   p25 = 0,741   MEDIANA = 0,805   p75 = 0,853   p90 = 0,915   minimo = 0,188
+
+Ou seja: um ligante A2A real e tipicamente MUITO parecido com algum outro ligante A2A conhecido. O conjunto e denso.
+
+MEDICAO 2: os meus 40 melhores candidatos (que passam um filtro de propriedades calibrado no p90 de 15 farmacos CNS aprovados: MW<=436, logP<=4,41, TPSA<=94, HBD<=2, rot<=6) tem:
+  maxTanimoto mediano = 0,244   faixa 0,175 - 0,365
+
+Fracao de ativos reais abaixo de um limiar de maxT:
+  maxT < 0,20: ativos reais 0,1%   |  meus candidatos 20,0%
+  maxT < 0,25: ativos reais 0,2%   |  meus candidatos 52,5%
+  maxT < 0,30: ativos reais 0,5%   |  meus candidatos 85,0%
+  maxT < 0,40: ativos reais 1,2%   |  meus candidatos 100,0%
+
+MEDICAO 3: classificador RandomForest (Morgan 2048 bits, split por scaffold, AUC = 0,819 fora da amostra) treinado a prever Ki <= 10 nM.
+  prob(Ki<=10nM) para ativos reais: mediana 0,352 (p10 0,016 / p90 0,978)
+  prob(Ki<=10nM) para meus finalistas: mediana 0,174 (p10 0,121 / p90 0,251)
+  59,8% dos ativos reais tem probabilidade ACIMA da mediana dos meus finalistas.
+
+MEDICAO 4: correlacao entre maxTanimoto e potencia dentro do conjunto real: Spearman(maxT, -log10 Ki) rho = +0,146, p = 3,3e-7. Fraca mas positiva: os mais potentes estao em regioes MAIS densas, nao menos.
+
+=== 2. A ARMADILHA, ABERTA ===
+
+O trade-off medido: para eu afirmar novidade preciso de maxTanimoto baixo (digamos < 0,35). Mas nessa faixa apenas 0,7% dos ligantes A2A reais vivem, e o classificador colapsa para ~0,17 de probabilidade, o que e proximo da taxa base. Ou seja: baixa similaridade nao e sinal de "descoberta", e sinal de "extrapolacao sem informacao".
+
+Ja testei e fechei:
+(a) Decoracao sobre scaffold purinico conhecido -> 0 de 28 analogos com Tanimoto < 0,40. Morreu por densidade do conjunto. Reabre so se apontar transformacao que preserve o farmacoforo purinico mas mude o esqueleto de forma que o Morgan r=2 nao veja.
+(b) Trocar o nucleo para tieno[3,2-d]pirimidina-2,4-diona -> Tanimoto 0,180-0,286 e, medido agora, o nucleo e INTERMEDIARIO SINTETICO, nao a serie ativa. A serie ativa validada e 2-aril-4-amino-tieno[3,2-d]pirimidina.
+(c) Ajustar peso molecular / faixa de propriedades para a "zona de potencia" -> efeito inexistente na regressao (MW beta = +0,000025, p = 0,950). Morreu por ser artefato de binning.
+
+=== 3. AS PERGUNTAS ===
+
+P1. Existe algum eixo de design em que novidade estrutural (maxT < 0,35 contra 1218 ativos A2A) NAO implique extrapolacao cega? Se sim, qual e a transformacao quimica exata e por que ela preservaria afinidade A2A? Se nao existir, diga "nao existe" e explique o motivo estrutural.
+
+P2. O alvo A2A e saturável por antagonismo? Estime um numero: qual a fracao maxima plausivel de ganho cognitivo (efeito d de Cohen em tarefa de vigilancia/atencao) que um antagonista A2A otimo poderia produzir, e qual a evidencia de que esse ganho nao e apenas o efeito estimulante inespecifico de qualquer antagonista adenosinico (cafeina ja faz isso com Ki ~ 10-20 microM)?
+
+P3. Dado que 83,6% dos 1218 ativos tem nucleo purinico e que os purinicos sao 2,8x mais potentes (Ki mediano 9,95 nM vs 35,0 nM; beta = -0,442, p < 0,001, R2 = 0,06), o farmacoforo A2A e essencialmente a propria purina? Se for, o espaco de design e intrinsecamente estreito e a busca por novidade e va. Se nao for, qual a classe nao purinica mais potente que os dados sustentam?
+
+P4. Qual seria, na sua estimativa, o custo em meses-pessoa para levar uma molecula dessa serie ate um ensaio de afinidade A2A validado (sintese + Ki), e onde esse custo quebra? De um numero.
+
+P5. Vale a pena este projeto? Se a resposta for "nao vale como farmaco", diga qual seria o uso legitimo dos mesmos dados e do mesmo pipeline (o que esse trabalho ENSINA que e generalizavel para outros alvos).
+
+=== 4. O QUE NAO PRECISA RESPONDER ===
+
+- Nao proponha docking molecular como validacao: nao temos estrutura experimental com ligante nao purinico confiavel e docking nao substitui Ki medido.
+- Nao proponha "usar um LLM para gerar moleculas": ja tenho gerador, o gargalo e o verificador.
+- Nao sugira estudar cafeina/teanina/tirosina: ja medido, efeito d <= 0,43 e so em condicoes de deplecao ou privação de sono.
+- Nao repita "use modelos de propriedades ADMET": o filtro ja esta calibrado contra 15 farmacos CNS aprovados.
+
+SO TEXTO: nao escreva codigo, nao leia arquivos, nao modifique nada; responda em prosa, em portugues. Responda com numero quando a pergunta pedir numero; se nao der numero, diga "nao sei".

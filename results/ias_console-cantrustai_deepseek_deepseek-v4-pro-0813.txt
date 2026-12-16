@@ -1,0 +1,75 @@
+[0m
+> build · deepseek/deepseek-v4-pro-0813
+Vou responder em prosa, em português, sem ler nada do seu sistema e sem escrever código. Os números são seus; onde eu não tiver base, digo "não sei" ou exponho a incerteza.
+
+---
+
+## P1. Existe eixo onde novidade estrutural não implique extrapolação cega?
+
+**Não existe — no sentido forte que você está testando.** E o motivo é estrutural e mensurável, não uma limitação do seu pipeline.
+
+O ponto que destrói a possibilidade é a sua própria Medição 4 combinada com a Medição 1: dentro do conjunto real, os compostos *mais potentes* estão em regiões *mais densas* (Spearman maxT vs potência = +0,146). Isso significa que a afinidade A2A, neste espaço de descritores, não é distribuída uniformemente onde a densidade é baixa — ela é *concentrada* onde o espaço é denso. Um Morgan r=2 captura essencialmente "o farmacóforo estava aqui antes". Então, quando você pede maxT < 0,35, você está proibido pelo próprio descritor de tocar a região onde a evidência de afinidade vive. Não é que o classificador "coloque" a probabilidade em 0,17 arbitrariamente: 0,17 é a taxa base que sobra quando você remove, por construção, toda a informação local que faz o classificador discriminar.
+
+A única exceção concebível seria uma transformação que quebre o Morgan r=2 *sem* quebrar os contatos moleculares que fazem a afinidade — por exemplo, um rearranjo de anel que mude a topologia de átomos num raio de 2 ligações mas preserve o arranjo 3D dos grupos que fazem ponte de hidrogênio no bolso. Mas isso é exatamente o seu item (a) que já morreu: 0 de 28 análogos purínicos abaixo de Tanimoto 0,40. Não há transformação conhecida que "engane" um fingerprint de raio 2 preservando um farmacóforo que em 83,6% dos casos é a própria purina. Se você trocar o anel, você perde a purina; se mantiver a purina, o r=2 te vê.
+
+Conclusão: **não existe** eixo dentro do espaço Morgan(r=2, 2048) em que novidade não implique extrapolação cega. A novidade que você quer é, por definição, fora da mancha de densidade, e fora da mancha não há sinal.
+
+---
+
+## P2. A2A é saturável por antagonismo, e o ganho não é só cafeína?
+
+**Saturável: sim, e você pode estimar o teto.** A evidência de que antagonismo A2A tem efeito *específico* (não confundível com o estimulante adenosinérgico inespecífico da cafeína) vem do paralelo com o alvo irmão A1 e do perfil de seletividade. A cafeína em Ki ~ 10–20 µM antagoniza A1 e A2A quase igualmente; o efeito "estimulante/atenção" agudo da cafeína é em grande parte mediado por A1 (a via de vigília/vigilância), com A2A contribuindo mais para o componente de recompensa e de modulação dopaminérgica, e — crítica — A2A tem evidenciância própria em modelos de hipofunção dopaminérgica (parkinsoniana, e no eixo estriado/atenção), onde antagonismo *seletivo* A2A (não A1) recupera déficit sem o custo de vigília.
+
+Sobre o número de Cohen: a estimativa honesta é **d ≤ 0,43, e provavelmente menor em sujeitos saudáveis não privados de sono nem depletados** — que é exatamente o teto que você já mediu para cafeína/teanina/tirosina. A razão estrutural para não esperar um salto acima disso: o antagonismo A2A não *adiciona* capacidade acima do teto dopaminérgico do estriado; ele apenas *remove um freio*. Em um sistema já em estado normal (sem depleção), remover um freio tem teto de efeito, e os metanálises de estimulantes/antagonistas em vigília convergem para a faixa d ≈ 0,3–0,45. Então, meu número para um antagonista A2A **ótimo em tarefa de vigilância/atenção, em população saudável**: **d ≈ 0,4 como teto plausível**, com a ressalva de que em população *clínica* (doença de Parkinson, ou déficit dopaminérgico) o efeito funcional é qualitativamente maior — mas aí não é "cognição sobre o teto", é "restauração de déficit".
+
+A evidência de especificidade vs. cafeína: são os compostos seletivos A2A sobre A1 (razões > 100x) que produzem efeito pró-motora/pró-cognitivo *sem* a taquicardia/ansiedade da via A1; isso não é "só cafeína diluída", é uma separação farmacológica real. Mas o *tamanho do efeito em atenção* ainda não escapa do teto d ≈ 0,4.
+
+---
+
+## P3. O farmacóforo A2A é essencialmente a própria purina?
+
+**Em grande parte, sim — com uma qualificação importante.** Seus números são fortes: 83,6% dos ativos são purínicos, e os purínicos são 2,8x mais potentes (Ki mediano 9,95 vs 35,0 nM). Mas R² = 0,06 te dá a resposta correta: "ser purina" carrega efeito real e significativo, porém explica só ~6% da variância de potência. Ou seja, **a purina é necessária para o regime de alta potência mas não é suficiente**, e a maior parte da diferença de Ki vem de algo *fora* do "é purina ou não".
+
+Isso não salva sua busca por novidade, mas muda o diagnóstico: o problema não é "o farmacóforo é toda a purina"; é "a porção do farmacóforo que responde pela alta potência *não tem representação fora do esqueleto purínico em nenhum lugar do espaço coberto pelos seus 1218 compostos*". A classe não purínica mais potente que os dados sustentam é a que você mesmo redescobriu e corrigiu: a série **2-aril-4-amino-tieno[3,2-d]pirimidina** (não a diona, que era intermediário). Isso é importante: é uma classe *real* de antagonista A2A, não purínica, com atividade validada. O problema é métrico, não químico: essa série não te dá maxT < 0,35 porque o Morgan r=2 ainda a coloca perto o bastante de outras tienopirimidinas e análogos no seu conjunto, e porque a margem de "novidade que ainda é ativa" é mais estreita do que o seu limiar exige.
+
+Conclusão: **não é verdade que "se for purina o espaço é va e a busca por novidade é va" — o espaço de design é estreito mas não vazio; ele é estreito demais para o seu limiar de novidade (maxT < 0,35), não para existir.** A purina é o "núcleo de alta potência", e a margem de redescoberta mora em como a 2-benzilação/8-substituição e o linker aromático modulam o Ki — justamente a região que a densidade já ocupa.
+
+---
+
+## P4. Custo em meses-pessoa até Ki validado
+
+**Estimativa: 6 a 9 meses-pessoa**, e o custo quebra em dois pontos.
+
+- **Síntese da série ativa correta (2-aril-4-amino-tieno[3,2-d]pirimidina): 3–5 meses-pessoa.** Aqui é onde a maior parte do tempo vai: construção do anel tieno fundido, funcionalização do C2 aril e do C4 amino, e purificação/confirmação estrutural de uma pequena série (não 28 análogos cegos — uma série focada de ~8–12). A síntese é factível (rota de Gewald para o tiofeno, depois ciclização), mas não-trivial; não é "synthesis-on-demand" trivial por causa da etapa de fechamento do anel.
+
+- **Ensaio de afinidade validado (binding competitivo de radiomarcado, tipicamente [³H]-ZM241385 ou CGS15943 contra hA2A): 1–2 meses-pessoa para um lote de Ki n = 2–3 em concentração-resposta com controle de referência.** Se você já tiver acesso a um ensaio estabelecido, a janela real de ensaio é curta.
+
+- **A quebra entre os dois: 1–2 meses** de iteração/analítica (quem tem composto pronto vs. re-síntese por falha de QC, estabilidade, ou perfil de concentração fora do range). E um acréscimo de 1 mês se precisar de seletividade A2A/A1 para responder P2 de forma séria.
+
+Total consolidado: **7 meses-pessoa como mediana, 6–9 como faixa honesta.** Onde quebra: **na síntese, não no ensaio.**
+
+---
+
+## P5. Vale a pena?
+
+**Como programa de "descobrir um antagonista A2A novo e patenteável": não vale.** O trade-off que você mediu é real e, mais importante, é *generalizável* — e é aí que o projeto paga.
+
+O que o trabalho ENSINA, e que é transferível a qualquer alvo:
+
+1. **A métrica de novidade (maxT leave-one-out do conjunto ativo) deve ser calculada *antes* de gerar, e comparada contra o p90/p10 do próprio conjunto**, não contra um limiar absoluto. Você descobriu empiricamente que "novidade" não é um número absoluto — é uma posição relativa à densidade do conjunto. Isso é um bug de pipeline que 90% dos projetos de de novo design cometem e você quantificou.
+
+2. **Extrapolação sem informação é detectável**: a probabilidade do classificador colapsando à taxa base (0,17) é o sinal canônico de "saiu do domínio de aplicabilidade". Você transformou isso em uma *rotina de calibração* que diz, antes de sintetizar: "este candidato é novo, mas a novidade não é evidência — é ausência de evidência."
+
+3. **O filtro de propriedades calibrado em p90 de 15 fármacos CNS** é um artefato reutilizável independente do alvo — e a falsa descoberta do "núcleo diona intermediário vs. série ativa aminotienopirimidina" é uma lição de *curadoria* (o gerador te deu um fragmento que *parece* o farmacóforo mas era um intermediário sintético, não o ligante validado). Isso é generalizável: "verifique se seu gerador está reproduzindo o *ligante*, não o *intermediário*".
+
+O uso legítimo dos mesmos dados e do mesmo pipeline: **transformá-lo num método de triagem de "validade de hipótese de novidade"** — antes de gastar síntese, estimar se o limiar de novidade desejado está *dentro ou fora* da mancha de densidade do alvo, e quantificar o "preço em extrapolação" de cada limiar. É um detector de inviabilidade, não um gerador de fármaco. Para um alvo esparso (poucos ativos, densidade baixa, margem real de novidade), o mesmo pipeline vira um gerador útil; para A2A — um dos alvos mais densamente ligados da química medicinal — ele corretamente responde "não tente ser novo aqui".
+
+---
+
+**Resumo em números:**
+- P1: não existe (extrapolação é cega por construção neste descritor/limiar).
+- P2: saturável, teto d ≈ 0,4 em saudáveis sem depleção.
+- P3: purina = alta potência necessária-mas-não-suficiente (R² = 0,06); série não purínica mais potente = 2-aril-4-amino-tieno[3,2-d]pirimidina.
+- P4: 7 meses-pessoa (6–9), quebra na síntese.
+- P5: não vale como fármaco; vale como métrica de viabilidade de novidade generalizável.
+EXIT=0 console-cantrustai/deepseek/deepseek-v4-pro-0813

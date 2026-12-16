@@ -1,0 +1,8 @@
+{
+  "n": 1218,
+  "n_pos": 561,
+  "auc_random": 0.8181065571160696,
+  "auc_scaffold": 0.7532168008411071,
+  "verdict": "UTIL",
+  "n_scaffolds": 481
+}

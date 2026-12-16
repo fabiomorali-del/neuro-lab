@@ -1,0 +1,38 @@
+CONTROLE do construtor: OK -> c1cc(-c2nc(N3CCOCC3)c3ccsc3n2)co1
+CONTROLE formula: C14H13N3O2S MW 287.3
+
+gerados: 78   falhas de montagem: 0
+passam o gate calibrado: 78
+gate + sem flag de seguranca: 40
+
+eixo C2 (C4=morfolina); referencia da literatura = furan
+  C2                    MW   logP   TPSA   maxT  Ki viz  flags
+  furan-2-il         287.3   2.79   51.4  0.242    30.0  furan: labilidade metabolica (ref.1)
+  tiazol-2-il        304.4   2.65   51.1  0.219    31.0  -
+  tiazol-5-il        303.4   3.26   38.2  0.232     2.9  -
+  oxazol-2-il        288.3   2.18   64.3  0.247     0.3  -
+  isoxazol-5-il      288.3   2.18   64.3  0.217     1.7  -
+  1,2,4-oxadiazol    289.3   1.58   77.2  0.211     2.9  -
+  tiofen-2-il        303.4   3.26   38.2  0.232     2.9  tiofeno: oxidacao possivel
+  fenil              297.4   3.19   38.2  0.317     2.9  -
+  2-piridil          298.4   2.59   51.1  0.322    26.0  -
+  3-piridil          298.4   2.59   51.1  0.257     2.9  -
+  4-F-fenil          315.4   3.33   38.2  0.276     2.0  -
+  4-CN-fenil         322.4   3.07   62.0  0.365     5.4  -
+  4-SO2Me-fenil      375.5   2.60   72.4  0.288     2.9  sulfona: logP baixo
+
+FINALISTAS (gate + sem flag), por menor similaridade:
+  C2=1,2,4-oxadiazol C4=3-Me-morfolina    C13H13N5O2S    MW  303.3 logP  1.27 TPSA  86.0 maxT 0.175
+     c1nc(-c2nc(CC3COCCN3)c3ccsc3n2)no1
+  C2=isoxazol-5-il   C4=3-oxa-8-azabici   C13H12N4O2S    MW  288.3 logP  2.01 TPSA  73.1 maxT 0.176
+     c1cc(-c2nc(C3COCCN3)c3ccsc3n2)on1
+  C2=1,2,4-oxadiazol C4=3-oxa-8-azabici   C12H11N5O2S    MW  289.3 logP  1.40 TPSA  86.0 maxT 0.176
+     c1nc(-c2nc(C3COCCN3)c3ccsc3n2)no1
+  C2=tiazol-2-il     C4=3-oxa-8-azabici   C13H12N4OS2    MW  304.4 logP  2.48 TPSA  59.9 maxT 0.190
+     c1ncc(-c2nc(C3COCCN3)c3ccsc3n2)s1
+  C2=tiazol-5-il     C4=3-Me-morfolina    C15H15N3OS2    MW  317.4 logP  2.95 TPSA  47.0 maxT 0.192
+     c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)cs1
+  C2=isoxazol-5-il   C4=3-Me-morfolina    C14H14N4O2S    MW  302.4 logP  1.88 TPSA  73.1 maxT 0.193
+     c1cc(-c2nc(CC3COCCN3)c3ccsc3n2)on1
+
+-> results/validated_series.json
