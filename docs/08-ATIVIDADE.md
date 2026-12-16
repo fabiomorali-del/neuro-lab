@@ -563,7 +563,7 @@ out, 12,8x top/bottom), maxT nao e' novidade (redescoberta), a cauda e' deserto
 
 ---
 
-## T5 e T6 — a suite nao testava "novo", e a faixa da serie e' extrapolacao
+## T5 e T6 — a suite nao testava "novo" (e T6 virou T6b)
 
 T3 media retencao entre analogos: metade dos ativos vira referencia, a outra metade
 vira query. Mas a ferramenta afirma "denso **+ substituicao nova**". Se os ativos de
@@ -610,14 +610,43 @@ de 0,55**. Quantos ativos reais vivem la'? Medido em 16 alvos (14.057 ativos):
 e' ~9%; o melhor caso e' Trombina 1,69% e o pior D3 19,5% (o mesmo alvo cuja cauda
 era 9,06%, nao por acaso: quimica fragmentada).
 
-**O que isso derruba:** a frase "densidade 0,28 -> P(ativo) 6,7%" e' **extrapolacao**.
-A curva de P(ativo|maxT) foi medida onde ha' ativos (acima de 0,55, ~92% deles); os
-bins de 0,20-0,40 tem n=22 a 150 na A2A, misturando ativos e inativos de verdade. A
-serie de design inteira mora numa faixa que os ativos reais quase nao frequentam. Dizer
-que um composto ali tem "6,7% de chance" e' ler a curva de medicao em regime que ela
-nao cobriu — a mesma extrapolacao do criterio antigo, com o sinal virado.
+### CORRECAO (T6b): eu disse "extrapolacao" e era medicao
 
-### Estado apos a suite (6 testes)
+O paragrafo acima — que eu escrevi — afirmava que a curva nao cobriu a faixa dos
+78 e que ler 6,7% ali seria extrapolacao. **Falso, e por dois motivos:**
+
+1. **A faixa foi medida.** A2A `.20-.30` tem n=150 e P(ativo)=0,067; `.30-.40` tem
+   n=119 e P=0,12; `.40-.50` n=94 e P=0,29. A1, Mu, Trombina, CA II, AChE idem,
+   todos com 120-180 pontos por bin na faixa baixa. O que e' baixo e' a
+   **prevalencia** (7,92% dos ativos), nao a cobertura. Confundi as duas coisas.
+2. **Dentro da faixa a densidade AINDA ordena.** `lab/design_region_auc.py`
+   (`results/design_region_auc.json`), restrito aos pares ativo/inativo que caem
+   abaixo de 0,55 nas duas classes (14 alvos com n>=15; A1 pulado, n_a=9):
+
+   **mediana AUC dentro da faixa = 0,769** (vs 0,912 global dos mesmos alvos;
+   min M1 0,619; max 5-HT1A 0,811; 14/14 > 0,60).
+
+   Ou seja, ha' gradiente local. O que cai e' a **potencia**: dens 0,28 na A2A
+   tem P(ativo) ~6,7% (proprio bin, n=150), e entre os 78 a densidade varia so'
+   de 0,222 a 0,531. Ordenar por densidade ali e' como ordenar por um sinal de
+   p=0,07 vs 0,29 — tem informacao, mas dentro de uma faixa onde 4 de 5 sao inativos.
+
+### O que T6 realmente deixa de pe'
+
+Tirando a parte errada, sobra o que T6 mediu e se sustenta: a serie de design
+inteira mora numa faixa de prevalencia baixa. Nao e' extrapolacao; e' um regime
+medido, com gradiente real (T6b) e base baixa. A frase honesta:
+
+- densidade 0,28 -> P(ativo) ~6,7% **e' medido** (bin com n=150)
+- a curva ordena nessa faixa (AUC_low 0,769) — o criterio tem sinal local
+- o limite e' a prevalencia: 1 de 78 (o 4-CN-fenil/morfolina) passa de 0,50, e
+  ele e' redescoberta de farmacoforo (docs/08, secao anterior)
+
+O que cai e' priorizar os 78 como se o texto os apresentasse: escolher entre 78
+onde 90%+ sao inativos com p variando de 0,05 a 0,30 e' escolha fraca, nao
+priorizacao decidida. Mas nao e' "extrapolacao".
+
+### Estado apos a suite (7 testes, com T6b)
 
 | # | pergunta | veredito |
 |---|---|---|
@@ -626,10 +655,11 @@ nao cobriu — a mesma extrapolacao do criterio antigo, com o sinal virado.
 | T3 | transfere fora da amostra? | sim, 0,896 held-out, 12,8x top/bot |
 | T4 | o instrumento muda a ordem dos 78? | sim, rho -0,72; 1/78 denso |
 | T5 | sobrevive a scaffold novo? | sim, 0,871, maxT medio 0,683 |
-| T6 | a faixa de design e' medida? | **nao — 7,92% dos ativos vivem <0,55** |
+| T6 | a faixa dos 78 e' medida? | **sim; mas so' 7,92% dos ativos vivem la'** |
+| T6b | densidade ordena DENTRO da faixa? | **sim, 0,769 (14/14 >0,60)** |
 
-**O veredito central fica:** maxT e' preditivo (T1, T3, T5), a cauda e' deserto sem
-rotas (T2), e o criterio antigo invertia a fila (T4). **O que nao fica:** a calibracao
-na faixa em que a serie de design vive (T6). A ferramenta ordena bem onde ha' muito
-ativo; os 78 estao onde quase nao ha'. Priorizar entre os 78 por densidade e' escolher
-entre 78 compostos que, pela propria curva, sao quase todos inativos.
+**O veredito central fica:** maxT e' preditivo (T1, T3, T5, T6b), a cauda e'
+deserto sem rotas (T2), e o criterio antigo invertia a fila (T4). A curva cobre
+a faixa dos 78 e ordena la' — o limite e' que a faixa e' de prevalencia baixa
+(P ~0,07 em 0,28), entao ordenar os 78 produz escolhas fracas, ainda que
+informadas. Nao ha' erro de extrapolacao; ha' teto de base.

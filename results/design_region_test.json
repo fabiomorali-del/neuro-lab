@@ -100,5 +100,5 @@
  "tot_act": 14057,
  "tot_low": 1113,
  "pct_low": 7.91776339190439,
- "verdict": "A FAIXA DA SERIE DE DESIGN QUASE NAO TEM ATIVOS REAIS: 7.92% de 14057 ativos vivem abaixo de 0,55. A curva de P(ativo) foi medida ACIMA disso; aplicada a dens 0,28 e' extrapolacao. Priorizar por densidade naquela faixa nao e' informado pela medicao -- e' o mesmo erro que o criterio antigo, com sinal invertido."
+ "verdict": "FAIXA DE PREVALENCIA BAIXA: 7.92% de 14057 ativos vivem abaixo de maxT 0,55. A faixa E' medida (bins com n=120-180 por alvo; P(ativo)=0,067 em .20-.30 na A2A) e a densidade ainda ordena la' (AUC_low 0,769, ver design_region_auc.py). O limite nao e' cobertura da curva, e' base: P(ativo)~0,07 na faixa toda. Priorizar os 78 ali da' escolhas fracas, mas informadas."
 }

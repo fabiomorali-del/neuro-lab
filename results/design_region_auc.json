@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "name": "A2A",
+   "n_low_a": 100,
+   "n_low_i": 519,
+   "auc_low": 0.7606936416184971,
+   "auc_all": 0.9245348950707662,
+   "base_low": 0.16155088852988692
+  },
+  {
+   "name": "A1",
+   "n_low_a": 9,
+   "n_low_i": 214,
+   "auc_low": null,
+   "auc_all": 0.9842411442122425
+  },
+  {
+   "name": "D2",
+   "n_low_a": 72,
+   "n_low_i": 99,
+   "auc_low": 0.71415544332211,
+   "auc_all": 0.8060028735632184,
+   "base_low": 0.42105263157894735
+  },
+  {
+   "name": "D3",
+   "n_low_a": 67,
+   "n_low_i": 79,
+   "auc_low": 0.7988853202342717,
+   "auc_all": 0.8577842565597668,
+   "base_low": 0.4589041095890411
+  },
+  {
+   "name": "Mu",
+   "n_low_a": 81,
+   "n_low_i": 323,
+   "auc_low": 0.7854412720253794,
+   "auc_all": 0.8977792894935752,
+   "base_low": 0.2004950495049505
+  },
+  {
+   "name": "Trombina",
+   "n_low_a": 25,
+   "n_low_i": 909,
+   "auc_low": 0.771067106710671,
+   "auc_all": 0.9784626952332596,
+   "base_low": 0.02676659528907923
+  },
+  {
+   "name": "VEGFR2",
+   "n_low_a": 64,
+   "n_low_i": 84,
+   "auc_low": 0.7797619047619048,
+   "auc_all": 0.900019722968155,
+   "base_low": 0.43243243243243246
+  },
+  {
+   "name": "AChE",
+   "n_low_a": 40,
+   "n_low_i": 309,
+   "auc_low": 0.7675970873786407,
+   "auc_all": 0.9417261127298302,
+   "base_low": 0.11461318051575932
+  },
+  {
+   "name": "CA II",
+   "n_low_a": 238,
+   "n_low_i": 1217,
+   "auc_low": 0.8037207487760922,
+   "auc_all": 0.9003477777777777,
+   "base_low": 0.16357388316151203
+  },
+  {
+   "name": "Nav1.7",
+   "n_low_a": 15,
+   "n_low_i": 260,
+   "auc_low": 0.6858974358974359,
+   "auc_all": 0.9469187875321704,
+   "base_low": 0.05454545454545454
+  },
+  {
+   "name": "5-HT2A",
+   "n_low_a": 114,
+   "n_low_i": 347,
+   "auc_low": 0.7172379796754134,
+   "auc_all": 0.9241024428684003,
+   "base_low": 0.2472885032537961
+  },
+  {
+   "name": "5-HT1A",
+   "n_low_a": 104,
+   "n_low_i": 238,
+   "auc_low": 0.8105001616031028,
+   "auc_all": 0.9441181286549708,
+   "base_low": 0.30409356725146197
+  },
+  {
+   "name": "H1",
+   "n_low_a": 57,
+   "n_low_i": 237,
+   "auc_low": 0.7969871937227034,
+   "auc_all": 0.9505365254472977,
+   "base_low": 0.19387755102040816
+  },
+  {
+   "name": "Beta-2",
+   "n_low_a": 33,
+   "n_low_i": 125,
+   "auc_low": 0.7442424242424243,
+   "auc_all": 0.879217374465613,
+   "base_low": 0.2088607594936709
+  },
+  {
+   "name": "M1",
+   "n_low_a": 65,
+   "n_low_i": 245,
+   "auc_low": 0.6194662480376766,
+   "auc_all": 0.8996952022196569,
+   "base_low": 0.20967741935483872
+  }
+ ],
+ "median_auc_low": 0.7693320970446559,
+ "median_auc_all": 0.912225110323089,
+ "verdict": "ORDENA DENTRO DA FAIXA: mesmo restrito a maxT<0,55, densidade separa ativo de inativo. Priorizar os 78 por densidade tem gradiente local, ainda que com base baixa (~8% de ativos)."
+}

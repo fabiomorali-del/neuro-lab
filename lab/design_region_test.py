@@ -10,8 +10,10 @@ por alvo? Se quase nenhum, entao:
       em faixa mais alta, nao medicao;
   (c) escolher por densidade nessa faixa nao e' priorizacao informada.
 
-Mede por alvo: n de ativos reais com maxT_Loo < 0,55, e a AUC restrita aos
-pares onde AMBOS (ativo e inativo) caem abaixo de 0,55.
+Mede por alvo: n de ativos reais com maxT_Loo < 0,55 -- ou seja, mede PREVALENCIA
+dos ativos naquela faixa, nao ordenacao. A AUC restrita a faixa e' medida em
+lab/design_region_auc.py (T6b), que foi criado porque a primeira versao deste
+script prometia essa AUC no docstring e nunca a calculava.
 """
 import json, sys
 import numpy as np
@@ -27,17 +29,6 @@ TARGETS=[("CHEMBL251","A2A"),("CHEMBL209","A1"),("CHEMBL273","D2"),("CHEMBL1867"
          ("CHEMBL203","EGFR"),("CHEMBL220","AChE"),("CHEMBL205","CA II"),
          ("CHEMBL1914","Nav1.7"),("CHEMBL224","5-HT2A"),("CHEMBL214","5-HT1A"),
          ("CHEMBL231","H1"),("CHEMBL210","Beta-2"),("CHEMBL216","M1")]
-def auc(sc,lb):
-    sc=np.asarray(sc,float); lb=np.asarray(lb)
-    n1,n0=lb.sum(),(1-lb).sum()
-    if n1==0 or n0==0: return float("nan")
-    o=np.argsort(sc,kind="mergesort"); s=sc[o]; rk=np.empty(len(sc)); i=0
-    while i<len(s):
-        j=i
-        while j+1<len(s) and s[j+1]==s[i]: j+=1
-        rk[i:j+1]=(i+j)/2.0+1; i=j+1
-    rr=np.empty(len(sc)); rr[o]=rk
-    return (rr[lb==1].sum()-n1*(n1+1)/2)/(n1*n0)
 def load(smis):
     out=[]
     for s in smis:
@@ -66,11 +57,12 @@ for tid,name in TARGETS:
 print(f"\n  TOTAL: {tot_low} de {tot_act} ativos reais abaixo de maxT 0,55 = {100*tot_low/tot_act:.2f}%")
 print(f"  fracao da serie de design abaixo de 0,55: 78 de 78 (100%)")
 print(f"  fracao da serie de design abaixo de 0,40: {int(sum(1 for r in [0.222,0.241,0.283,0.332,0.378] if r<0.40))} de 5 referencias de percentil")
-v=("A FAIXA DA SERIE DE DESIGN QUASE NAO TEM ATIVOS REAIS: "
-   f"{100*tot_low/tot_act:.2f}% de {tot_act} ativos vivem abaixo de 0,55. "
-   "A curva de P(ativo) foi medida ACIMA disso; aplicada a dens 0,28 e' extrapolacao. "
-   "Priorizar por densidade naquela faixa nao e' informado pela medicao -- e' o mesmo "
-   "erro que o criterio antigo, com sinal invertido.")
+v=("FAIXA DE PREVALENCIA BAIXA: "
+   f"{100*tot_low/tot_act:.2f}% de {tot_act} ativos vivem abaixo de maxT 0,55. "
+   "A faixa E' medida (bins com n=120-180 por alvo; P(ativo)=0,067 em .20-.30 na A2A) "
+   "e a densidade ainda ordena la' (AUC_low 0,769, ver design_region_auc.py). O limite "
+   "nao e' cobertura da curva, e' base: P(ativo)~0,07 na faixa toda. Priorizar os 78 "
+   "ali da' escolhas fracas, mas informadas.")
 print(f"\n  VEREDITO T6: {v}")
 json.dump({"rows":rows,"tot_act":tot_act,"tot_low":tot_low,
            "pct_low":100*tot_low/tot_act,"verdict":v},

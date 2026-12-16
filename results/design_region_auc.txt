@@ -1,0 +1,23 @@
+  A2A       n_a=100 n_i= 519 base_low=0.162  AUC_faixa(<0,55)=0.761   AUC_global=0.925
+  A1        n_low_a=  9 n_low_i= 214  PULADO (<15)
+  D2        n_a= 72 n_i=  99 base_low=0.421  AUC_faixa(<0,55)=0.714   AUC_global=0.806
+  D3        n_a= 67 n_i=  79 base_low=0.459  AUC_faixa(<0,55)=0.799   AUC_global=0.858
+  Mu        n_a= 81 n_i= 323 base_low=0.200  AUC_faixa(<0,55)=0.785   AUC_global=0.898
+  Trombina  n_a= 25 n_i= 909 base_low=0.027  AUC_faixa(<0,55)=0.771   AUC_global=0.978
+  VEGFR2    n_a= 64 n_i=  84 base_low=0.432  AUC_faixa(<0,55)=0.780   AUC_global=0.900
+  AChE      n_a= 40 n_i= 309 base_low=0.115  AUC_faixa(<0,55)=0.768   AUC_global=0.942
+  CA II     n_a=238 n_i=1217 base_low=0.164  AUC_faixa(<0,55)=0.804   AUC_global=0.900
+  Nav1.7    n_a= 15 n_i= 260 base_low=0.055  AUC_faixa(<0,55)=0.686   AUC_global=0.947
+  5-HT2A    n_a=114 n_i= 347 base_low=0.247  AUC_faixa(<0,55)=0.717   AUC_global=0.924
+  5-HT1A    n_a=104 n_i= 238 base_low=0.304  AUC_faixa(<0,55)=0.811   AUC_global=0.944
+  H1        n_a= 57 n_i= 237 base_low=0.194  AUC_faixa(<0,55)=0.797   AUC_global=0.951
+  Beta-2    n_a= 33 n_i= 125 base_low=0.209  AUC_faixa(<0,55)=0.744   AUC_global=0.879
+  M1        n_a= 65 n_i= 245 base_low=0.210  AUC_faixa(<0,55)=0.619   AUC_global=0.900
+
+  alvos com n>=15 nas duas classes: 14/15
+  mediana AUC DENTRO da faixa (<0,55): 0.769
+  mediana AUC global dos mesmos alvos: 0.912
+  alvos com AUC_low>0,60: 14/14
+  VEREDITO T6b: ORDENA DENTRO DA FAIXA: mesmo restrito a maxT<0,55, densidade separa ativo de inativo. Priorizar os 78 por densidade tem gradiente local, ainda que com base baixa (~8% de ativos).
+
+-> results/design_region_auc.json
