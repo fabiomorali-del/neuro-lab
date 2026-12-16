@@ -663,3 +663,66 @@ deserto sem rotas (T2), e o criterio antigo invertia a fila (T4). A curva cobre
 a faixa dos 78 e ordena la' — o limite e' que a faixa e' de prevalencia baixa
 (P ~0,07 em 0,28), entao ordenar os 78 produz escolhas fracas, ainda que
 informadas. Nao ha' erro de extrapolacao; ha' teto de base.
+
+---
+
+## T7 — viés de quimiotipo (o que ele claims vs o que mediu)
+
+`lab/chemotype_bias.py`, 16 alvos, 14.057 ativos. Definição: família = scaffold de
+Murcko; tamanho = nº de ativos do alvo com aquele scaffold. Falso-negativo (FN) =
+ativo real cujo maxT LOO fica < 0,35 (a curva o chamaria de inativo).
+
+| | FN médio |
+|---|---|
+| famílias grandes (≥5 ativos por scaffold) | **0,3%** |
+| famílias pequenas (1–4) | **4,9%** |
+| razão | 17× |
+| FN global | **3,4%** |
+
+O script imprime "a curva NÃO é universal, é um classificador de frequência".
+Isso é **inferência sobre um agregado**, não medição. O que está medido é: o falso-
+negativo se concentra em scaffolds raros. Os 3,4% globais são a taxa de erro
+(significa que a curva acerta ≥96,6% dos ativos na faixa que ela chama de inativo).
+Não há evidência de que o eixo (densidade ordena atividade) esteja errado.
+
+## T8 — a curva corrigida: leave-family-out em vez de leave-one-out
+
+`lab/chemotype_curve.py`. Se o viés importa, recalcular P(ativo|maxT) com o maxT de
+cada ativo medido **contra os ativos de OUTRAS famílias** (LFO) deve mover a curva.
+Medido nos 6 alvos com o braço global (LOO) já corrigido para auto-inclusão:
+
+| bin maxT | P(ativo) global (LOO) | P(ativo) LFO | diferença |
+|---|---|---|---|
+| 0,0-0,2 | 0,064 | **0,110** | +0,046 |
+| 0,2-0,3 | 0,068 | **0,134** | +0,066 |
+| 0,3-0,4 | 0,182 | **0,305** | +0,123 |
+| 0,4-0,5 | 0,366 | **0,573** | +0,207 |
+| 0,5-0,6 | 0,592 | **0,751** | +0,159 |
+| 0,6-0,7 | 0,847 | **0,890** | +0,043 |
+| 0,7-1,0 | 0,950 | 0,924 | −0,026 |
+
+**A direção é a oposta do que T7 sugere.** Corrigir o viés **sobe** a P(ativo) nas
+faixas baixas, não desce: o maxT LOO superestima analogos próximos (família grande =
+superestimativa para todos os membros). Nos bins 0,2–0,4 a estimativa sobe de 0,07–
+0,18 para 0,13–0,31. A curva global é **conservadora** para scaffolds raros, não
+punitiva.
+
+E no bin alto (onde estão os candidatos v4): global 0,950 vs LFO 0,924 — a correção
+**reduz** ligeiramente a estimativa de quimiotipos densos, de ~95% para ~92%.
+
+Consequência para os 24 candidatos v4: **5 deles têm scaffold ausente entre os
+ativos A2A** (singleton pela definição). Para esses, a curva global subestima; a
+LFO é a estimativa correta. Nos dois casos a faixa é ≥90%.
+
+## O que a dupla T7/T8 estabelece e o que não
+
+- **Estabelece:** o erro (falso-negativo) não é uniforme; quimiotipos raros são
+  penalizados pela métrica. Nível 3,4% global, concentrado em scaffolds 1–4.
+  E a correção apropriada (LFO) eleva a estimativa na faixa baixa e baixa um pouco
+  na alta.
+- **Não estabelece:** que maxT "não mede afinidade". Ordena (T1–T6b), e a correção
+  LFO **aumenta** a separação na faixa baixa em vez de destruí-la.
+- **Erro meu corrigido:** o braço LOO de T8 excluía o próprio composto só quando
+  `len(exclude_ids) == len(refs)`, então nunca excluía: todo ativo dava maxT 1,000 e
+  P=0 em todos os bins <0,7 — o "global perfeitamente separável" era bug de
+  exclusão. Corrigido; a tabela acima é a correta.
