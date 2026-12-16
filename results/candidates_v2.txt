@@ -1,0 +1,52 @@
+  furan-2-il       3,3-diF-pirrol  maxT 1.000 exact=['CHEMBL3222068'] fam=- 
+  furan-2-il       4,4-diF-piper   maxT 1.000 exact=['CHEMBL3222061'] fam=- 
+  3-CN-fenil       morfolina       maxT 1.000 exact=['CHEMBL3222109'] fam=- 
+  3-CN-fenil       4,4-diF-piper   maxT 1.000 exact=['CHEMBL3217864'] fam=- 
+  3-CN-fenil       3,3-diF-pirrol  maxT 0.900 exact=- fam=- 
+  furan-2-il       tiazolidina     maxT 0.878 exact=- fam=- 
+  furan-2-il       pirrolidina     maxT 0.854 exact=['CHEMBL3222051'] fam=- 
+  furan-2-il       azetidina       maxT 0.854 exact=- fam=- 
+  3-CN-fenil       pirrolidina     maxT 0.852 exact=['CHEMBL3217867'] fam=- 
+  3-CN-fenil       azetidina       maxT 0.852 exact=- fam=- 
+  furan-2-il       piperidina      maxT 0.837 exact=- fam=- 
+  3-CN-fenil       piperidina      maxT 0.836 exact=- fam=- 
+  4-CN-fenil       4,4-diF-piper   maxT 0.823 exact=- fam=- 
+  3-CN-fenil       N-Me-piperaz    maxT 0.821 exact=- fam=- 
+  furan-2-il       morfolina       maxT 0.820 exact=['CHEMBL3222055'] fam=- 
+  furan-2-il       N-Me-piperaz    maxT 0.820 exact=- fam=- 
+  4-CN-fenil       morfolina       maxT 0.800 exact=- fam=- 
+  3-CN-fenil       tiazolidina     maxT 0.776 exact=- fam=- 
+  fenil            4,4-diF-piper   maxT 0.770 exact=- fam=- 
+  isoxazol-5-il    4,4-diF-piper   maxT 0.750 exact=- fam=- 
+
+  checados: 20 (maxT>=0,75); candidatos limpos e nao registrados: 13
+
+=== CANDIDATOS (maxT>=0,75, sem flag, nao registrados nem por conectividade) ===
+  C18H15F2N5S    MW  371.4 logP  3.65 TPSA  78.8 maxT 0.900  3-CN-fenil/3,3-diF-pirrol
+     N#Cc1cccc(-c2nc(N)c3cc(CN4CCC(F)(F)C4)sc3n2)c1
+  C14H14N4OS2    MW  318.4 logP  3.04 TPSA  68.2 maxT 0.878  furan-2-il/tiazolidina
+     Nc1nc(-c2ccco2)nc2sc(CN3CCSC3)cc12
+  C14H14N4OS     MW  286.4 logP  2.74 TPSA  68.2 maxT 0.854  furan-2-il/azetidina
+     Nc1nc(-c2ccco2)nc2sc(CN3CCC3)cc12
+  C17H15N5S      MW  321.4 logP  3.02 TPSA  78.8 maxT 0.852  3-CN-fenil/azetidina
+     N#Cc1cccc(-c2nc(N)c3cc(CN4CCC4)sc3n2)c1
+  C16H18N4OS     MW  314.4 logP  3.52 TPSA  68.2 maxT 0.837  furan-2-il/piperidina
+     Nc1nc(-c2ccco2)nc2sc(CN3CCCCC3)cc12
+  C19H19N5S      MW  349.5 logP  3.80 TPSA  78.8 maxT 0.836  3-CN-fenil/piperidina
+     N#Cc1cccc(-c2nc(N)c3cc(CN4CCCCC4)sc3n2)c1
+  C19H17F2N5S    MW  385.4 logP  4.04 TPSA  78.8 maxT 0.823  4-CN-fenil/4,4-diF-piper
+     N#Cc1ccc(-c2nc(N)c3cc(CN4CCCC(F)(F)C4)sc3n2)cc1
+  C19H20N6S      MW  364.5 logP  2.56 TPSA  82.1 maxT 0.821  3-CN-fenil/N-Me-piperaz
+     CN1CCN(Cc2cc3c(N)nc(-c4cccc(C#N)c4)nc3s2)CC1
+  C16H19N5OS     MW  329.4 logP  2.28 TPSA  71.4 maxT 0.820  furan-2-il/N-Me-piperaz
+     CN1CCN(Cc2cc3c(N)nc(-c4ccco4)nc3s2)CC1
+  C18H17N5OS     MW  351.4 logP  2.64 TPSA  88.1 maxT 0.800  4-CN-fenil/morfolina
+     N#Cc1ccc(-c2nc(N)c3cc(CN4CCOCC4)sc3n2)cc1
+  C17H15N5S2     MW  353.5 logP  3.32 TPSA  78.8 maxT 0.776  3-CN-fenil/tiazolidina
+     N#Cc1cccc(-c2nc(N)c3cc(CN4CCSC4)sc3n2)c1
+  C18H18F2N4S    MW  360.4 logP  4.17 TPSA  55.0 maxT 0.770  fenil/4,4-diF-piper
+     Nc1nc(-c2ccccc2)nc2sc(CN3CCCC(F)(F)C3)cc12
+  C15H15F2N5OS   MW  351.4 logP  3.16 TPSA  81.1 maxT 0.750  isoxazol-5-il/4,4-diF-piper
+     Nc1nc(-c2ccno2)nc2sc(CN3CCCC(F)(F)C3)cc12
+
+-> results/candidates_v2.json

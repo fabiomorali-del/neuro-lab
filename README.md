@@ -18,6 +18,15 @@ ativo real mediano. Ver `docs/04-MANIFOLD.md`. Submetido a 6 controles em
 `docs/07-CONTROLES.md` — um deles mostrou que 88,8% da cauda é re-descrição de
 unicidade de scaffold, o que matou a métrica mas não o veredito.
 
+**Terceiro resultado (2026-12-16): o design estava no regioisomero errado.** Dos
+39 ativos A2A reais com o nucleo tieno[3,2-d]pirimidina, **0** usam 4-morfolino
+(o template do projeto), **38** usam 4-NH2 e **0** tem o C6 do tiofeno vazio; dos
+substituintes em C6, 34 sao CH2-aril e 4 sao CH2-N. Corrigido o eixo, a serie
+reconstruida (v4, 196 compostos) tem maxT mediano **0,654** contra **0,248** da
+serie antiga, com 6 moleculas identicas a ativos reais registrados (controle do
+template) e 24 análogos densos sem registro em ChEMBL nem PubChem. Ver
+`docs/09-REGIOISOMERO.md`.
+
 ## Estrutura
 
 ```
@@ -29,11 +38,18 @@ docs/04-MANIFOLD.md     veredito: similaridade baixa ≠ novidade
 docs/05-COMISSAO.md     parecer da comissão de IAS (2 modelos convergiram)
 docs/06-ROTA.md         rota sintética em 4 etapas, blocos com CID verificado
 docs/07-CONTROLES.md    6 controles sobre a cauda + retratações
-docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos + suite de 6 falsificacoes
+docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos + suite de 7 falsificacoes
+docs/09-REGIOISOMERO.md o regioisomero errado: 0 de 39 ativos usam o template antigo
 lab/falsification_suite.py   T1-T4: MW +-10 Da, ilhas, retencao held-out, ordem dos 78
 lab/novel_scaffold_test.py   T5: densidade com scaffold novo (overlap revelou que T3 nao testava)
 lab/design_region_test.py    T6: 7,92% dos ativos reais vivem abaixo de maxT 0,55
 lab/design_region_auc.py     T6b: dentro dessa faixa a densidade ainda ordena (AUC 0,769)
+lab/chemotype_bias.py        T7: vies de quimiotipo (17x mais falso-negativo em familias pequenas)
+lab/design_v2.py             serie 4-NH2 + 6-CH2-N (126; p50 0,645)
+lab/design_v3.py             serie so'-NH2 com tiofeno vazio (23; p50 0,393 -- mostra que C6 nao pode ser H)
+lab/design_v4.py             serie 4-NH2 + 6-CH2-aril (196; p50 0,654) -- a correta
+lab/candidates_v2.py         novidade dos v2 (13, 12 sem registro)
+lab/candidates_v4.py         novidade dos v4 (24 sem registro)
 
 `docs/08-ATIVIDADE.md` e' o desfecho: medido com inativos reais do ChEMBL, P(ativo)
 sobe com maxT em 11 de 11 alvos (AUC 0,915; 10 curvas estritamente monotonicas

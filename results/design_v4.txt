@@ -1,0 +1,41 @@
+CONTROLE: reconstroi o ativo real Nc1nc(-c2ccccc2)nc2sc(Cc3ccccc3)cc12
+CONTROLE: nucleo + 4-NH2 + C6 substituido  OK
+
+referencia: 1500 ativos A2A reais
+
+gerados: 196   falhas: 0
+  destes, ja' presentes entre os 1500 ativos reais: 6 (esperado >0 -- e' o controle de que a serie toca a classe)
+
+=== DISTRIBUICAO ===
+  serie                        n    p10    p50    p90    max
+  v4 4-NH2+6-CH2-aril        196  0.504  0.654  0.814  1.000
+  v2 4-NH2+6-CH2-N           126  0.524  0.645  0.822  1.000
+  v3 tiofeno H                23  0.314  0.393  0.539  0.585
+  v1 4-morfolino              78  0.197  0.248  0.322  0.375
+
+=== faixa calibrada ===
+  [0.00,0.35):    0/196 =   0.0%   P(ativo) ~4%
+  [0.35,0.55):   47/196 =  24.0%   P(ativo) ~15%
+  [0.55,0.70):   67/196 =  34.2%   P(ativo) 55-65%
+  [0.70,0.80):   59/196 =  30.1%   P(ativo) 85-90%
+  [0.80,1.01):   23/196 =  11.7%   P(ativo) >90%
+
+=== top 15 por densidade, com checagem de registro ===
+  C16H12N4OS    MW  308.4 logP  3.52 TPSA  77.8 maxT 1.000 JA REAL                oxazol-5-il/fenil
+  C17H13N5S     MW  319.4 logP  3.32 TPSA  77.6 maxT 1.000 JA REAL                pyrazin-2-il/fenil
+  C19H15N3S     MW  317.4 logP  4.53 TPSA  51.8 maxT 1.000 JA REAL                fenil/fenil
+  C20H14N4S     MW  342.4 logP  4.40 TPSA  75.6 maxT 1.000 JA REAL                3-CN-fenil/fenil
+  C21H16N4OS    MW  372.5 logP  4.41 TPSA  84.8 maxT 1.000 JA REAL                3-CN-fenil/2-OMe-fenil
+  C19H14FN3S    MW  335.4 logP  4.67 TPSA  51.8 maxT 1.000 JA REAL                3-F-fenil/fenil
+  C21H13N5S     MW  367.4 logP  4.27 TPSA  99.4 maxT 0.896 nao registrado         3-CN-fenil/3-CN-fenil
+  C19H13F2N3S   MW  353.4 logP  4.81 TPSA  51.8 maxT 0.889 nao registrado         3-F-fenil/3-F-fenil
+  C20H14N4S     MW  342.4 logP  4.40 TPSA  75.6 maxT 0.878 nao registrado         fenil/3-CN-fenil
+  C21H13N5S     MW  367.4 logP  4.27 TPSA  99.4 maxT 0.878 nao registrado         3-CN-fenil/4-CN-fenil
+  C19H14FN3S    MW  335.4 logP  4.67 TPSA  51.8 maxT 0.870 nao registrado         fenil/3-F-fenil
+  C19H13F2N3S   MW  353.4 logP  4.81 TPSA  51.8 maxT 0.870 nao registrado         3-F-fenil/4-F-fenil
+  C16H12N6S     MW  320.4 logP  2.72 TPSA  90.5 maxT 0.851 nao registrado         pyrazin-2-il/3-piridil
+  C19H14FN3S    MW  335.4 logP  4.67 TPSA  51.8 maxT 0.833 nao registrado         fenil/4-F-fenil
+  C19H14ClN3S   MW  351.9 logP  5.18 TPSA  51.8 maxT 0.833 nao registrado         fenil/4-Cl-fenil
+
+-> results/series_v4.json
+EXIT=0

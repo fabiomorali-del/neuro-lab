@@ -1,0 +1,30 @@
+candidatos (maxT>=0,75, nao-real, logP<=4,5): 25
+  maxT 0.784 C16H11FN4OS   oxazol-5-il   /3-F-fenil      logP 3.66  ChEMBL -  PubChem -
+  maxT 0.796 C16H11FN4OS   oxazol-5-il   /4-F-fenil      logP 3.66  ChEMBL -  PubChem -
+  maxT 0.750 C17H14N4O2S   oxazol-5-il   /4-OMe-fenil    logP 3.53  ChEMBL -  PubChem -
+  maxT 0.750 C17H11N5OS    oxazol-5-il   /4-CN-fenil     logP 3.39  ChEMBL -  PubChem -
+  maxT 0.816 C15H11N5OS    oxazol-5-il   /3-piridil      logP 2.91  ChEMBL -  PubChem -
+  maxT 0.796 C16H11ClN4OS  oxazol-5-il   /4-Cl-fenil     logP 4.17  ChEMBL -  PubChem -
+  maxT 0.784 C17H12FN5S    pyrazin-2-il  /3-F-fenil      logP 3.46  ChEMBL -  PubChem -
+  maxT 0.796 C17H12FN5S    pyrazin-2-il  /4-F-fenil      logP 3.46  ChEMBL -  PubChem -
+  maxT 0.750 C18H15N5OS    pyrazin-2-il  /4-OMe-fenil    logP 3.33  ChEMBL -  PubChem -
+  maxT 0.750 C18H12N6S     pyrazin-2-il  /4-CN-fenil     logP 3.19  ChEMBL -  PubChem -
+  maxT 0.760 C16H12N6S     pyrazin-2-il  /2-piridil      logP 2.72  ChEMBL -  PubChem -
+  maxT 0.851 C16H12N6S     pyrazin-2-il  /3-piridil      logP 2.72  ChEMBL -  PubChem -
+  maxT 0.796 C17H12ClN5S   pyrazin-2-il  /4-Cl-fenil     logP 3.97  ChEMBL -  PubChem -
+  maxT 0.878 C20H14N4S     fenil         /3-CN-fenil     logP 4.40  ChEMBL -  PubChem -
+  maxT 0.800 C20H14N4S     fenil         /4-CN-fenil     logP 4.40  ChEMBL -  PubChem -
+  maxT 0.795 C18H14N4S     fenil         /3-piridil      logP 3.93  ChEMBL -  PubChem -
+  maxT 0.768 C21H16N4OS    3-CN-fenil    /3-OMe-fenil    logP 4.41  ChEMBL -  PubChem -
+  maxT 0.782 C21H16N4OS    3-CN-fenil    /4-OMe-fenil    logP 4.41  ChEMBL -  PubChem -
+  maxT 0.896 C21H13N5S     3-CN-fenil    /3-CN-fenil     logP 4.27  ChEMBL -  PubChem -
+  maxT 0.878 C21H13N5S     3-CN-fenil    /4-CN-fenil     logP 4.27  ChEMBL -  PubChem -
+  maxT 0.796 C19H13N5S     3-CN-fenil    /3-piridil      logP 3.80  ChEMBL -  PubChem [45275074]
+  maxT 0.800 C20H14N4S     4-CN-fenil    /fenil          logP 4.40  ChEMBL -  PubChem -
+  maxT 0.825 C21H16N4OS    4-CN-fenil    /2-OMe-fenil    logP 4.41  ChEMBL -  PubChem -
+  maxT 0.769 C21H13N5S     4-CN-fenil    /3-CN-fenil     logP 4.27  ChEMBL -  PubChem -
+  maxT 0.784 C18H13FN4S    3-F-fenil     /3-piridil      logP 4.07  ChEMBL -  PubChem -
+
+  sem registro em NENHUM dos dois bancos: 24 de 25
+-> results/candidates_v4.json
+EXIT=0

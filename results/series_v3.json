@@ -1,0 +1,246 @@
+[
+ {
+  "aryl": "furan-2-il",
+  "smi": "Nc1nc(-c2ccco2)nc2sccc12",
+  "inchikey": "FWDRTXHVYUARKF-UHFFFAOYSA-N",
+  "formula": "C10H7N3OS",
+  "mw": 217.3,
+  "clogp": 2.53,
+  "tpsa": 64.9,
+  "max_tanimoto": 0.5,
+  "chembl": []
+ },
+ {
+  "aryl": "5-Br-furan-2-il",
+  "smi": "Nc1nc(-c2cc(Br)co2)nc2sccc12",
+  "inchikey": "APMAUFUVYCAIHL-UHFFFAOYSA-N",
+  "formula": "C10H6BrN3OS",
+  "mw": 296.1,
+  "clogp": 3.3,
+  "tpsa": 64.9,
+  "max_tanimoto": 0.356
+ },
+ {
+  "aryl": "5-Cl-furan-2-il",
+  "smi": "Nc1nc(-c2cc(Cl)co2)nc2sccc12",
+  "inchikey": "GZIOZZAXYXVZBE-UHFFFAOYSA-N",
+  "formula": "C10H6ClN3OS",
+  "mw": 251.7,
+  "clogp": 3.19,
+  "tpsa": 64.9,
+  "max_tanimoto": 0.362
+ },
+ {
+  "aryl": "tiazol-2-il",
+  "smi": "Nc1nc(-c2nccs2)nc2sccc12",
+  "inchikey": "ZHYGGTNSJRSOFP-UHFFFAOYSA-N",
+  "formula": "C9H6N4S2",
+  "mw": 234.3,
+  "clogp": 2.4,
+  "tpsa": 64.7,
+  "max_tanimoto": 0.395,
+  "chembl": []
+ },
+ {
+  "aryl": "tiazol-5-il",
+  "smi": "Nc1nc(-c2cscn2)nc2sccc12",
+  "inchikey": "ZRNVFWVAJWJENZ-UHFFFAOYSA-N",
+  "formula": "C9H6N4S2",
+  "mw": 234.3,
+  "clogp": 2.4,
+  "tpsa": 64.7,
+  "max_tanimoto": 0.31
+ },
+ {
+  "aryl": "4-Me-tiazol-5",
+  "smi": "Cc1ncc(-c2nc(N)c3ccsc3n2)s1",
+  "inchikey": "PZBBTUFVEORWDZ-UHFFFAOYSA-N",
+  "formula": "C10H8N4S2",
+  "mw": 248.3,
+  "clogp": 2.71,
+  "tpsa": 64.7,
+  "max_tanimoto": 0.333
+ },
+ {
+  "aryl": "oxazol-2-il",
+  "smi": "Nc1nc(-c2ncco2)nc2sccc12",
+  "inchikey": "IMCPCTPPTUMTBR-UHFFFAOYSA-N",
+  "formula": "C9H6N4OS",
+  "mw": 218.2,
+  "clogp": 1.93,
+  "tpsa": 77.8,
+  "max_tanimoto": 0.349
+ },
+ {
+  "aryl": "isoxazol-5-il",
+  "smi": "Nc1nc(-c2ccno2)nc2sccc12",
+  "inchikey": "MJOUCCDKZSTPBN-UHFFFAOYSA-N",
+  "formula": "C9H6N4OS",
+  "mw": 218.2,
+  "clogp": 1.93,
+  "tpsa": 77.8,
+  "max_tanimoto": 0.328
+ },
+ {
+  "aryl": "1,2,4-oxadiazol-3-il",
+  "smi": "Nc1nc(-c2ncon2)nc2sccc12",
+  "inchikey": "KPLJVYDNVJZGKC-UHFFFAOYSA-N",
+  "formula": "C8H5N5OS",
+  "mw": 219.2,
+  "clogp": 1.32,
+  "tpsa": 90.7,
+  "max_tanimoto": 0.302
+ },
+ {
+  "aryl": "fenil",
+  "smi": "Nc1nc(-c2ccccc2)nc2sccc12",
+  "inchikey": "VQUWVROZMNLFDC-UHFFFAOYSA-N",
+  "formula": "C12H9N3S",
+  "mw": 227.3,
+  "clogp": 2.94,
+  "tpsa": 51.8,
+  "max_tanimoto": 0.512,
+  "chembl": [
+   "CHEMBL2377086"
+  ]
+ },
+ {
+  "aryl": "3-CN-fenil",
+  "smi": "N#Cc1cccc(-c2nc(N)c3ccsc3n2)c1",
+  "inchikey": "GOBLFSIRYAREPP-UHFFFAOYSA-N",
+  "formula": "C13H8N4S",
+  "mw": 252.3,
+  "clogp": 2.81,
+  "tpsa": 75.6,
+  "max_tanimoto": 0.585,
+  "chembl": []
+ },
+ {
+  "aryl": "4-CN-fenil",
+  "smi": "N#Cc1ccc(-c2nc(N)c3ccsc3n2)cc1",
+  "inchikey": "WAKGYXFHEMNANT-UHFFFAOYSA-N",
+  "formula": "C13H8N4S",
+  "mw": 252.3,
+  "clogp": 2.81,
+  "tpsa": 75.6,
+  "max_tanimoto": 0.404,
+  "chembl": []
+ },
+ {
+  "aryl": "pyrazin-2-il",
+  "smi": "Nc1nc(-c2cnccn2)nc2sccc12",
+  "inchikey": "IXUBNKIEFZBECH-UHFFFAOYSA-N",
+  "formula": "C10H7N5S",
+  "mw": 229.3,
+  "clogp": 1.73,
+  "tpsa": 77.6,
+  "max_tanimoto": 0.54,
+  "chembl": []
+ },
+ {
+  "aryl": "oxazol-5-il",
+  "smi": "Nc1nc(-c2cnco2)nc2sccc12",
+  "inchikey": "IUDUAROTEKJXSQ-UHFFFAOYSA-N",
+  "formula": "C9H6N4OS",
+  "mw": 218.2,
+  "clogp": 1.93,
+  "tpsa": 77.8,
+  "max_tanimoto": 0.54,
+  "chembl": []
+ },
+ {
+  "aryl": "3-Me-fenil",
+  "smi": "Cc1cccc(-c2nc(N)c3ccsc3n2)c1",
+  "inchikey": "KQMAHNRWBZINDF-UHFFFAOYSA-N",
+  "formula": "C13H11N3S",
+  "mw": 241.3,
+  "clogp": 3.25,
+  "tpsa": 51.8,
+  "max_tanimoto": 0.393,
+  "chembl": []
+ },
+ {
+  "aryl": "4-Me-fenil",
+  "smi": "Cc1ccc(-c2nc(N)c3ccsc3n2)cc1",
+  "inchikey": "FIWACEDIPOQREC-UHFFFAOYSA-N",
+  "formula": "C13H11N3S",
+  "mw": 241.3,
+  "clogp": 3.25,
+  "tpsa": 51.8,
+  "max_tanimoto": 0.367
+ },
+ {
+  "aryl": "4-F-fenil",
+  "smi": "Nc1nc(-c2ccc(F)cc2)nc2sccc12",
+  "inchikey": "IFMCXUQZLPCVKN-UHFFFAOYSA-N",
+  "formula": "C12H8FN3S",
+  "mw": 245.3,
+  "clogp": 3.08,
+  "tpsa": 51.8,
+  "max_tanimoto": 0.37
+ },
+ {
+  "aryl": "2-OMe-fenil",
+  "smi": "COc1ccccc1-c1nc(N)c2ccsc2n1",
+  "inchikey": "AYTYUXAKGOIORT-UHFFFAOYSA-N",
+  "formula": "C13H11N3OS",
+  "mw": 257.3,
+  "clogp": 2.95,
+  "tpsa": 61.0,
+  "max_tanimoto": 0.41,
+  "chembl": []
+ },
+ {
+  "aryl": "3-OMe-fenil",
+  "smi": "COc1cccc(-c2nc(N)c3ccsc3n2)c1",
+  "inchikey": "PPDQWSYYAPAJNH-UHFFFAOYSA-N",
+  "formula": "C13H11N3OS",
+  "mw": 257.3,
+  "clogp": 2.95,
+  "tpsa": 61.0,
+  "max_tanimoto": 0.537,
+  "chembl": []
+ },
+ {
+  "aryl": "tiofen-2-il",
+  "smi": "Nc1nc(-c2cccs2)nc2sccc12",
+  "inchikey": "KSEGUYSNHULFHF-UHFFFAOYSA-N",
+  "formula": "C10H7N3S2",
+  "mw": 233.3,
+  "clogp": 3.0,
+  "tpsa": 51.8,
+  "max_tanimoto": 0.488,
+  "chembl": []
+ },
+ {
+  "aryl": "1-Me-pirazol-3-il",
+  "smi": "Cn1nccc1-c1nc(N)c2ccsc2n1",
+  "inchikey": "IXEIZJDLDHUWGM-UHFFFAOYSA-N",
+  "formula": "C10H9N5S",
+  "mw": 231.3,
+  "clogp": 1.67,
+  "tpsa": 69.6,
+  "max_tanimoto": 0.291
+ },
+ {
+  "aryl": "5-Me-tiazol-2-il",
+  "smi": "Cc1csc(-c2nc(N)c3ccsc3n2)n1",
+  "inchikey": "LAIMNLUKDVDUFZ-UHFFFAOYSA-N",
+  "formula": "C10H8N4S2",
+  "mw": 248.3,
+  "clogp": 2.71,
+  "tpsa": 64.7,
+  "max_tanimoto": 0.529,
+  "chembl": []
+ },
+ {
+  "aryl": "4-Br-tiazol-2-il",
+  "smi": "Nc1nc(-c2nc(Br)cs2)nc2sccc12",
+  "inchikey": "JNTFRIKGCGYWFG-UHFFFAOYSA-N",
+  "formula": "C9H5BrN4S2",
+  "mw": 313.2,
+  "clogp": 3.16,
+  "tpsa": 64.7,
+  "max_tanimoto": 0.368
+ }
+]

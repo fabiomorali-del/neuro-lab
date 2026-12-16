@@ -1,0 +1,47 @@
+ativos reais com nucleo e SO' NH2 (sem CH2-N): 13
+   COc1ccccc1Cc1cc2c(N)nc(-c3ccc(C)o3)nc2s1
+   COc1ccccc1Cc1cc2c(N)nc(-c3cccc(C#N)c3)nc2s1
+   COc1ccccc1Cc1cc2c(N)nc(-c3nc(C)cs3)nc2s1
+   Cc1ccc(-c2nc(N)c3cc(Cc4ccccc4)sc3n2)o1
+   Cc1csc(-c2nc(N)c3cc(C(C)c4ccccc4)sc3n2)n1
+   Cc1csc(-c2nc(N)c3cc(Cc4ccccc4Cl)sc3n2)n1
+   N#Cc1cccc(-c2nc(N)c3cc(Cc4ccccc4)sc3n2)c1
+   N#Cc1cccc(-c2nc(N)c3cc(Cc4ccccc4)sc3n2)n1
+reconstruindo o primeiro: COc1ccccc1Cc1cc2c(N)nc(-c3ccc(C)o3)nc2s1
+template so-NH2 parse: True Nc1nc(-c2ccco2)nc2sccc12
+built esta entre os ativos reais? False
+built casa o nucleo? True
+
+=== DISTRIBUICAO ===
+  serie                    n    p10    p50    p90    max
+  v3 so'-NH2 (tiofeno H)  23  0.314  0.393  0.539  0.585
+  v2 4-NH2+6-CH2-N       126  0.524  0.645  0.822  1.000
+  v1 4-morfolino errado   78  0.197  0.248  0.322  0.375
+
+=== top 10 v3 (por maxT) ===
+  C13H8N4S     MW  252.3 logP  2.81 TPSA  75.6 maxT 0.585  3-CN-fenil             N#Cc1cccc(-c2nc(N)c3ccsc3n2)c1
+  C10H7N5S     MW  229.3 logP  1.73 TPSA  77.6 maxT 0.540  pyrazin-2-il           Nc1nc(-c2cnccn2)nc2sccc12
+  C9H6N4OS     MW  218.2 logP  1.93 TPSA  77.8 maxT 0.540  oxazol-5-il            Nc1nc(-c2cnco2)nc2sccc12
+  C13H11N3OS   MW  257.3 logP  2.95 TPSA  61.0 maxT 0.537  3-OMe-fenil            COc1cccc(-c2nc(N)c3ccsc3n2)c1
+  C10H8N4S2    MW  248.3 logP  2.71 TPSA  64.7 maxT 0.529  5-Me-tiazol-2-il       Cc1csc(-c2nc(N)c3ccsc3n2)n1
+  C12H9N3S     MW  227.3 logP  2.94 TPSA  51.8 maxT 0.512  fenil                  Nc1nc(-c2ccccc2)nc2sccc12
+  C10H7N3OS    MW  217.3 logP  2.53 TPSA  64.9 maxT 0.500  furan-2-il             Nc1nc(-c2ccco2)nc2sccc12
+  C10H7N3S2    MW  233.3 logP  3.00 TPSA  51.8 maxT 0.488  tiofen-2-il            Nc1nc(-c2cccs2)nc2sccc12
+  C13H11N3OS   MW  257.3 logP  2.95 TPSA  61.0 maxT 0.410  2-OMe-fenil            COc1ccccc1-c1nc(N)c2ccsc2n1
+  C13H8N4S     MW  252.3 logP  2.81 TPSA  75.6 maxT 0.404  4-CN-fenil             N#Cc1ccc(-c2nc(N)c3ccsc3n2)cc1
+
+=== novidade por InChIKey (ChEMBL) ===
+  3-CN-fenil             maxT 0.585  nao registrado
+  pyrazin-2-il           maxT 0.540  nao registrado
+  oxazol-5-il            maxT 0.540  nao registrado
+  3-OMe-fenil            maxT 0.537  nao registrado
+  5-Me-tiazol-2-il       maxT 0.529  nao registrado
+  fenil                  maxT 0.512  ['CHEMBL2377086']
+  furan-2-il             maxT 0.500  nao registrado
+  tiofen-2-il            maxT 0.488  nao registrado
+  2-OMe-fenil            maxT 0.410  nao registrado
+  4-CN-fenil             maxT 0.404  nao registrado
+  tiazol-2-il            maxT 0.395  nao registrado
+  3-Me-fenil             maxT 0.393  nao registrado
+
+-> results/series_v3.json

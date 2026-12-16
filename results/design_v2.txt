@@ -1,0 +1,56 @@
+CONTROLE builder: OK -> reconstroi o ativo real Nc1nc(-c2ccco2)nc2sc(CN3CCOCC3)cc12
+CONTROLE padrao: OK -> 4-NH2 + 6-CH2-N presentes
+
+referencia: 1500 ativos A2A reais
+
+gerados: 126   falhas: 0
+
+=== DISTRIBUICAO ===
+  serie          n    p10    p50    p90    max
+  v2 (correta) 126  0.524  0.645  0.822  1.000
+  v1 (regiois.)  78  0.197  0.248  0.322  0.375
+  ativos reais do MESMO nucleo (LOO): p50 0,745
+
+  maxT [0.00,0.35):   0/126 =   0.0%   (P(ativo) medido na curva: ~4%)
+  maxT [0.35,0.55):  19/126 =  15.1%   (P(ativo) medido na curva: ~15%)
+  maxT [0.55,0.70):  68/126 =  54.0%   (P(ativo) medido na curva: 55-65%)
+  maxT [0.70,0.80):  22/126 =  17.5%   (P(ativo) medido na curva: 85-90%)
+  maxT [0.80,1.01):  17/126 =  13.5%   (P(ativo) medido na curva: >90%)
+
+=== NOVIDADE (InChIKey exato no ChEMBL) ===
+  furan-2-il           3,3-diF-pirrol  maxT 1.000 EXISTE ['CHEMBL3222068']
+  furan-2-il           4,4-diF-piper   maxT 1.000 EXISTE ['CHEMBL3222061']
+  3-CN-fenil           morfolina       maxT 1.000 EXISTE ['CHEMBL3222109']
+  3-CN-fenil           4,4-diF-piper   maxT 1.000 EXISTE ['CHEMBL3217864']
+  3-CN-fenil           3,3-diF-pirrol  maxT 0.900 nao registrado
+  furan-2-il           tiazolidina     maxT 0.878 nao registrado
+  furan-2-il           pirrolidina     maxT 0.854 EXISTE ['CHEMBL3222051']
+  furan-2-il           azetidina       maxT 0.854 nao registrado
+  3-CN-fenil           pirrolidina     maxT 0.852 EXISTE ['CHEMBL3217867']
+  3-CN-fenil           azetidina       maxT 0.852 nao registrado
+  furan-2-il           piperidina      maxT 0.837 nao registrado
+  3-CN-fenil           piperidina      maxT 0.836 nao registrado
+  4-CN-fenil           4,4-diF-piper   maxT 0.823 nao registrado
+  3-CN-fenil           N-Me-piperaz    maxT 0.821 nao registrado
+  furan-2-il           morfolina       maxT 0.820 EXISTE ['CHEMBL3222055']
+  furan-2-il           N-Me-piperaz    maxT 0.820 nao registrado
+  4-CN-fenil           morfolina       maxT 0.800 nao registrado
+  3-CN-fenil           tiazolidina     maxT 0.776 nao registrado
+  fenil                4,4-diF-piper   maxT 0.770 nao registrado
+  isoxazol-5-il        4,4-diF-piper   maxT 0.750 nao registrado
+
+  dos 20 mais densos: 7 ja' registrados no ChEMBL
+
+=== TOP 10 por densidade (maior maxT = menor risco) ===
+  C15H14F2N4OS   MW  336.4 logP  3.37 TPSA  68.2 maxT 1.000  Nc1nc(-c2ccco2)nc2sc(CN3CCC(F)(F)C3)cc12
+  C16H16F2N4OS   MW  350.4 logP  3.76 TPSA  68.2 maxT 1.000  Nc1nc(-c2ccco2)nc2sc(CN3CCCC(F)(F)C3)cc12
+  C18H17N5OS     MW  351.4 logP  2.64 TPSA  88.1 maxT 1.000  N#Cc1cccc(-c2nc(N)c3cc(CN4CCOCC4)sc3n2)c1
+  C19H17F2N5S    MW  385.4 logP  4.04 TPSA  78.8 maxT 1.000  N#Cc1cccc(-c2nc(N)c3cc(CN4CCCC(F)(F)C4)sc3n2)c1
+  C18H15F2N5S    MW  371.4 logP  3.65 TPSA  78.8 maxT 0.900  N#Cc1cccc(-c2nc(N)c3cc(CN4CCC(F)(F)C4)sc3n2)c1
+  C14H14N4OS2    MW  318.4 logP  3.04 TPSA  68.2 maxT 0.878  Nc1nc(-c2ccco2)nc2sc(CN3CCSC3)cc12
+  C15H16N4OS     MW  300.4 logP  3.13 TPSA  68.2 maxT 0.854  Nc1nc(-c2ccco2)nc2sc(CN3CCCC3)cc12
+  C14H14N4OS     MW  286.4 logP  2.74 TPSA  68.2 maxT 0.854  Nc1nc(-c2ccco2)nc2sc(CN3CCC3)cc12
+  C18H17N5S      MW  335.4 logP  3.41 TPSA  78.8 maxT 0.852  N#Cc1cccc(-c2nc(N)c3cc(CN4CCCC4)sc3n2)c1
+  C17H15N5S      MW  321.4 logP  3.02 TPSA  78.8 maxT 0.852  N#Cc1cccc(-c2nc(N)c3cc(CN4CCC4)sc3n2)c1
+
+-> results/series_v2.json
