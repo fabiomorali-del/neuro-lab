@@ -29,6 +29,13 @@ docs/04-MANIFOLD.md     veredito: similaridade baixa ≠ novidade
 docs/05-COMISSAO.md     parecer da comissão de IAS (2 modelos convergiram)
 docs/06-ROTA.md         rota sintética em 4 etapas, blocos com CID verificado
 docs/07-CONTROLES.md    6 controles sobre a cauda + retratações
+docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos
+
+`docs/08-ATIVIDADE.md` e' o desfecho: medido com inativos reais do ChEMBL, P(ativo)
+sobe com maxT em 11 de 11 alvos (AUC 0,915) e a faixa onde os finalistas vivem
+(0,20-0,22) tem 6,7% de ativos contra base 0,500. A dissimilaridade aos ativos
+conhecidos nao e' margem de design — e' o eixo do fracasso.
+
 lab/analyzer.py         analise pareada + poder + selftest (PASSA)
 lab/props.py            gate de propriedades CNS (CNS MPO + regra-de-3)
 lab/library.py          enumeracao de 100 hibridos de xantina
