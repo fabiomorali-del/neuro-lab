@@ -1,3 +1,9 @@
 .venv/
 __pycache__/
 *.pyc
+
+# caches de download (regeneraveis; kicache_* vem de lab/noise_control.py,
+# actives_cache* de lab/viability_multi.py). 1,9 MB de JSON que muda a cada
+# correcao de fetch e nao e' resultado -- foi versionado por engano.
+results/actives_cache*.json
+results/kicache_*.json
