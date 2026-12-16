@@ -432,8 +432,8 @@ a entrada `Homo sapiens`.
 | 5-HT2A (CHEMBL224) | 0,907 | 0,462 | nenhuma |
 | 5-HT1A (CHEMBL214) | 0,924 | 0,481 | nenhuma |
 | H1 (CHEMBL231) | 0,938 | 0,474 | nenhuma |
-| Beta-2 (CHEMBL210) | 0,857 | 0,493 | 2 (bins 0 e 3) |
-| M1 (CHEMBL216) | 0,876 | 0,518 | 1 (bin 0) |
+| Beta-2 (CHEMBL210) | 0,857 | 0,504 | 2 (bins 0 e 3) |
+| M1 (CHEMBL216) | 0,876 | 0,457 | 1 (bin 0) |
 
 **mediana 0,907, min 0,857, 5/5 com AUC>=0,75, rand mediana 0,474.**
 
