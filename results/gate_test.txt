@@ -1,0 +1,43 @@
+antagonistas A2A reais analisados: 1218
+aprovados pelo gate calibrado (p90 de 15 fármacos CNS): 398/1218 (32.7%)
+
+VEREDITO: gate restritivo mas funcional; aceita uma minoria da química real.
+
+distribuição real dos antagonistas A2A (mediana / p90 / max):
+  mw        398.9    505.4    728.8   | gate 436.0
+  clogp       2.9      4.3      6.4   | gate 4.41
+  tpsa       98.3    137.2    238.3   | gate 94.0
+  hbd         1.0      2.0      7.0   | gate 2.0
+  rot         5.0      9.0     14.0   | gate 6.0
+  heavy      29.0     36.0     52.0   | gate -
+  rings       4.0      6.0      7.0   | gate -
+  arom        4.0      5.0      7.0   | gate -
+
+  viola mw     em  388/1218 ( 31.9%)
+  viola clogp  em  109/1218 (  8.9%)
+  viola tpsa   em  730/1218 ( 59.9%)
+  viola hbd    em  121/1218 (  9.9%)
+  viola rot    em  316/1218 ( 25.9%)
+
+mais potentes (Ki <= 20 nM) e se passam no gate:
+  CHEMBL1093479    Ki    0.01 nM  MW  477.3 logP  4.72 TPSA  61.1  reprovado
+  CHEMBL1092271    Ki    0.02 nM  MW  315.4 logP  3.32 TPSA  61.2  PASSA
+  CHEMBL336608     Ki    0.03 nM  MW  597.7 logP  2.20 TPSA 175.1  reprovado
+  CHEMBL1090578    Ki    0.04 nM  MW  385.9 logP  4.77 TPSA  61.1  reprovado
+  CHEMBL136689     Ki    0.05 nM  MW  389.4 logP  2.96 TPSA 109.3  reprovado
+  CHEMBL337080     Ki    0.05 nM  MW  714.7 logP  3.14 TPSA 209.8  reprovado
+  CHEMBL131242     Ki    0.08 nM  MW  728.8 logP  3.36 TPSA 187.0  reprovado
+  CHEMBL113142     Ki    0.10 nM  MW  337.3 logP  1.72 TPSA 127.4  reprovado
+  CHEMBL130830     Ki    0.10 nM  MW  407.4 logP -1.51 TPSA 180.7  reprovado
+  CHEMBL245848     Ki    0.10 nM  MW  459.5 logP  2.15 TPSA 115.8  reprovado
+
+meus candidatos vs distribuição real (percentil de MW e TPSA):
+  C0 tieno-pirimidina-diona (nucleo base)        MW  168.2 (p 0.0)  TPSA  65.7 (p 7.9)
+  C1 + N-metil x2 (mimetiza cafeina)             MW  196.2 (p 0.0)  TPSA  44.0 (p 2.1)
+  C2 + amina peri (3o farmacoforo)               MW  295.4 (p 9.2)  TPSA  56.5 (p 5.2)
+  C3 + amina peri sem ligante longo              MW  281.3 (p 6.2)  TPSA  56.5 (p 5.2)
+  C4 + piperidina peri curta                     MW  279.4 (p 6.0)  TPSA  47.2 (p 2.6)
+  C5 pteridina + morfolina (3o alvo N-hetero)    MW  277.3 (p 5.6)  TPSA  82.2 (p20.0)
+  C6 tieno + aminometil (HBD baixo)              MW  279.4 (p 6.0)  TPSA  56.0 (p 5.2)
+
+-> results/gate_vs_chembl.json

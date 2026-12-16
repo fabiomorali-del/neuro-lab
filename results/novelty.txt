@@ -1,0 +1,13 @@
+referência: 1218 antagonistas A2A reais medidos
+análogos gerados: 33
+na caixa de potência real (MW 300-460, TPSA 70-135): 28 (85%)
+desses, Tanimoto < 0.40 vs TODA a base real: 0 (0%)
+
+Tanimoto máximo por scaffold (quão perto o melhor análogo chega do real):
+  triazolopirimidina     maxT mediano 0.578  menor 0.485
+  pirazolopirimidina     maxT mediano 0.559  menor 0.500
+  purina-diona           maxT mediano 0.357  menor 0.357
+
+candidatos com menor similaridade à química conhecida (mais 'novos'):
+
+-> results/novelty_scan.json

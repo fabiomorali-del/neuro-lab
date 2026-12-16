@@ -1,0 +1,27 @@
+antagonistas A2A com estrutura valida: 1218
+com nucleo purinico (anel 6 com 2 N): 1018 (83.6%)
+  purinicas      Ki med    9.95 nM | Ki<=10nM  51.0% | MW med  406.5 | TPSA med  100.9
+  nao-purinicas  Ki med   35.00 nM | Ki<=10nM  21.0% | MW med  349.4 | TPSA med   89.4
+
+scaffolds mais frequentes na quimica real:
+  n=  36 Ki med    45.2 nM  O=C(COc1ccc(-c2cc3[nH]c(=O)[nH]c(=O)c3[nH]2)cc1)Nc1ccccc
+  n=  33 Ki med     2.3 nM  c1ccc(Cn2nnc3c(-c4ccco4)ncnc32)cc1
+  n=  25 Ki med    50.0 nM  O=C(Nc1ccccc1)Nc1nc2n[nH]cc2c2nc(-c3ccco3)nn12
+  n=  23 Ki med     4.6 nM  c1ccc(CCCn2ncc3c2ncn2nc(-c4ccco4)nc32)cc1
+  n=  22 Ki med    24.0 nM  O=C(NCc1ccccn1)c1cc(-c2ccccc2)ncn1
+  n=  18 Ki med     8.3 nM  c1ccc(Cn2cnc3c(-c4ccco4)ncnc32)cc1
+
+meu nucleo vs o padrao purinico:
+  C0: purine=True scaffold=O=c1[nH]c(=O)c2ccsc2[nH]1
+  C2: purine=False scaffold=O=c1[nH]n(CCN2CCOCC2)c(=O)c2ccsc12
+
+Tanimoto dos meus candidatos contra a quimica real do alvo:
+  C0 tieno-pirimidina-diona (nucleo base)        maxT 0.180 vs CHEMBL1086847 (Ki 0.50 nM)
+  C1 + N-metil x2 (mimetiza cafeina)             maxT 0.245 vs CHEMBL406314 (Ki 14.00 nM)
+  C2 + amina peri (3o farmacoforo)               maxT 0.274 vs CHEMBL520031 (Ki 100.00 nM)
+  C3 + amina peri sem ligante longo              maxT 0.253 vs CHEMBL520031 (Ki 100.00 nM)
+  C4 + piperidina peri curta                     maxT 0.227 vs CHEMBL406048 (Ki 3.60 nM)
+  C5 pteridina + morfolina (3o alvo N-hetero)    maxT 0.286 vs CHEMBL520031 (Ki 100.00 nM)
+  C6 tieno + aminometil (HBD baixo)              maxT 0.235 vs CHEMBL406048 (Ki 3.60 nM)
+
+-> results/chemistry_landscape.json

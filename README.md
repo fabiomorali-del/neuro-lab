@@ -18,7 +18,12 @@ docs/02-ESTUDO.md       protocolo N-of-1 cego para cafeína
 lab/analyzer.py         analise pareada + poder + selftest (PASSA)
 lab/props.py            gate de propriedades CNS (CNS MPO + regra-de-3)
 lab/library.py          enumeracao de 100 hibridos de xantina
-results/                saidas JSON, incluindo as reprovacoes
+lab/chembl_fetch.py     baixa Ki medido do ChEMBL (alvo CHEMBL251, A2A humano)
+lab/gate_test.py        teste do gate contra 1218 ativos reais
+lab/landscape.py        paisagem quimica real do alvo
+lab/novelty.py          geracao de analogos + Tanimoto contra a base real
+lab/bin_vs_corr.py      teste que derrubou minha conclusao por bins
+results/                saidas JSON e .txt, incluindo as reprovacoes
 ```
 
 ## Rodar

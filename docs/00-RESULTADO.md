@@ -36,6 +36,12 @@ seguida de "pesquisa medicamentos de farmácia, suplementos, hibridização, ou 
    (Gillespie et al., 2008, BMCL) e a diona em antagonistas de GnRH (Guo et al., 2004).
    Classificação honesta: `[CONHECIDO EM OUTRA ÁREA]` com substituição sem registro.
 
+   ATUALIZAÇÃO (ver `docs/03-CORRECAO.md`, ler antes deste item): contra os 1218
+   antagonistas A2A reais do ChEMBL, meus candidatos têm Tanimoto 0.18-0.29.
+   Isso significa **região pouco explorada**, não novidade patenteável e não
+   probabilidade de funcionar. A afirmação anterior de que estavam "fora da região
+   de potência" era artefato de binning e foi retratada.
+
 6. **O que fazer com isso:** o único experimento com sinal acima do ruído e acessível
    em farmácia é cafeína vs placebo em N-of-1 cego, ABBA, com desfecho objetivo (PVT).
    Protocolo em `docs/02-ESTUDO.md`. Custo: ~68 sessões para d=0.5.

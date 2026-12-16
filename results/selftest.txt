@@ -1,0 +1,33 @@
+CONTROLE 1 - efeito injetado d=0.5, n=40:
+  dz medido 0.703  IC95 dz [0.384, 1.023]  p_perm 0.00020
+  d=0.5 dentro do IC95 e p<0.05? True
+CONTROLE 2 - nenhum efeito, n=40 (falso positivo):
+  dz -0.059  p_perm 0.7017 (esperado > 0.05)
+CONTROLE 3 - calibracao por taxa, nao por sorteio unico:
+  (um unico teste sintetico pode dar p=0.047 por azar e ensinar nada)
+  d=0.00 n= 40: falso positivo observado 0.050 | esperado 0.050 | OK
+  d=0.15 n= 40: potencia observado 0.144 | esperado 0.152 | OK
+  d=0.15 n=600: potencia observado 0.962 | esperado 0.956 | OK
+  d=0.31 n= 84: potencia observado 0.799 | esperado 0.802 | OK
+CONTROLE 4 - ruido intra-sujeito, 3 medidas/sessao, sem efeito:
+  dz +0.164  p_perm 0.2009 (esperado > 0.05)
+
+PODER - sessoes por braco (t pareado, alpha .05):
+  n=  10 -> menor d detectavel 0.996
+  n=  20 -> menor d detectavel 0.660
+  n=  50 -> menor d detectavel 0.404
+  n= 100 -> menor d detectavel 0.283
+  n= 200 -> menor d detectavel 0.199
+  n= 600 -> menor d detectavel 0.115
+  monotonicidade em n: OK
+
+  d=0.12 ->   547 sessoes/braco (80%) |   732 (90%)
+  d=0.21 ->   180 sessoes/braco (80%) |   241 (90%)
+  d=0.28 ->   103 sessoes/braco (80%) |   136 (90%)
+  d=0.31 ->    84 sessoes/braco (80%) |   112 (90%)
+  d=0.43 ->    45 sessoes/braco (80%) |    59 (90%)
+  d=0.50 ->    34 sessoes/braco (80%) |    44 (90%)
+  d=0.78 ->    15 sessoes/braco (80%) |    20 (90%)
+  d=1.00 ->    10 sessoes/braco (80%) |    13 (90%)
+
+SELFTEST: PASSOU

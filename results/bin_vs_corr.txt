@@ -1,0 +1,33 @@
+n = 1218
+
+TESTE 1 - correlacao formal (a leitura que NAO depende de binning):
+  MW     rho=+0.0012  p=0.9657  NAO significativo
+  TPSA   rho=-0.1137  p=0.0001  SIGNIFICATIVO
+  clogP  rho=+0.1392  p=0.0000  SIGNIFICATIVO
+
+TESTE 2 - o 'efeito' de MW sobrevive a regressao com covariaveis?
+  termo              beta        SE        t         p
+  intercepto     +1.25898   0.12341    10.20    0.0000 ***
+  MW             +0.00002   0.00039     0.06    0.9500 
+  TPSA           -0.00006   0.00124    -0.05    0.9631 
+  clogP          +0.03979   0.02497     1.59    0.1113 
+  purinico       -0.44245   0.05627    -7.86    0.0000 ***
+  R2 = 0.0600
+
+TESTE 3 - Bin de MW extremo e' confundido por classe?
+  <300 Da  n= 128  fracao purinica  67.2%  Ki med  19.98 nM
+  300-450  n= 766  fracao purinica  82.4%  Ki med  11.00 nM
+
+  Se compostos <300 Da sao menos frequentemente purinicos, o 'efeito MW'
+  pode ser efeito de classe quimica, nao de tamanho.
+
+TESTE 4 - dentro da MESMA classe (so purinicas), MW ainda importa?
+  so purinicas (n=1018): rho=+0.0663 p=0.0343
+  so nao-purinicas (n=200): rho=-0.0600 p=0.3991
+
+VEREDITO:
+  A leitura por bins NAO sobrevive. MW nao prediz potencia neste alvo
+  (beta=+0.000025 log10(Ki)/Da, p=0.950).
+  Meus candidatos de 277-295 Da NAO estao 'fora da regiao de potencia'.
+  A afirmacao por bins era artefato de binning.
+  O unico preditor que sobrevive e' classe quimica (purinico: beta=-0.442, p<0.001).
