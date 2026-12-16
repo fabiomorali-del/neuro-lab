@@ -1,0 +1,21 @@
+alvo      AUC_global AUC_dentro   pares scafs AUC_sem_serie
+A2A            0.915        n/a       0     0         0.880
+A1             0.981        n/a       0     0         0.963
+D2             0.815        n/a       0     0         0.795
+D3             0.821        n/a       0     0         0.830
+Mu             0.860      0.655      29     2         0.824
+Trombina       0.953      0.917      72     1         0.935
+VEGFR2         0.855        n/a       0     0         0.771
+EGFR           0.972        n/a       0     0         0.970
+AChE           0.944      0.736      91     1         0.932
+CA II          0.886      0.799    1221     1         0.877
+Nav1.7         0.942        n/a       0     0         0.925
+
+=== AGREGADO (n=11 alvos) ===
+  AUC global (docs/08)      mediana 0.915
+  AUC dentro da serie       mediana 0.768   (4 alvos tinham scaffold com >=3+3)
+  AUC sem a propria serie   mediana 0.880
+
+  VEREDITO: SAR: o maxT ordena ativo acima de inativo mesmo fora da propria serie -> o descritor carrega informacao de atividade, nao so' procedencia.
+
+-> results/within_series.json

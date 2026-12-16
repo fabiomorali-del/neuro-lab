@@ -234,3 +234,53 @@ e' "pouco explorada" — e' quase vazia de ativos.
 Para responder a pergunta de ilhas de verdade seria preciso juntar ativos de
 multiplos alvos e aceitar maxT < 0,40-0,45 (onde ha algumas centenas), ou usar
 descritor 3D. Nao feito.
+
+## Teste adversarial: ciencia ou procedencia de biblioteca?
+
+Diretiva nova (engenheiro do desconhecido): antes de aceitar um numero forte,
+atacar a explicacao mais barata. A explicacao barata do AUC 0,915:
+
+> maxT nao mede atividade, mede "isto veio de uma serie de quimica medicinal".
+> Analogos de serie sao ativos e parecidos; decks de triagem sao inativos e
+> diversos.
+
+Script `lab/within_series.py`, dois testes.
+
+**Teste B (robusto) — referencia sem a propria serie.** maxT calculado contra
+ativos de OUTROS scaffolds (o scaffold da molecula consultada sai da referencia),
+mesma regra para ativo e inativo. Se o AUC cair a ~0,5, o poder original era
+reconhecer a propria serie.
+
+| alvo | AUC global | AUC sem a propria serie |
+|---|---|---|
+| A2A | 0,915 | 0,880 |
+| A1 | 0,981 | 0,963 |
+| D2 | 0,815 | 0,795 |
+| D3 | 0,821 | 0,830 |
+| Mu | 0,860 | 0,824 |
+| Trombina | 0,953 | 0,935 |
+| VEGFR2 | 0,855 | 0,771 |
+| EGFR | 0,972 | 0,970 |
+| AChE | 0,944 | 0,932 |
+| CA II | 0,886 | 0,877 |
+| Nav1.7 | 0,942 | 0,925 |
+
+**mediana 0,880 contra 0,915.** Cai 3,5 pp. A hipotese de procedencia **nao se
+sustenta**: o descritor carrega informacao de atividade, nao so' de origem.
+
+**Teste A (fraco, reportado como fraco) — dentro da serie.** Pares ativo-inativo
+do mesmo scaffold de Murcko, >=3 de cada. Executavel em **4 de 11 alvos**:
+
+| alvo | AUC dentro | pares | scaffolds |
+|---|---|---|---|
+| Mu | 0,655 | 29 | 2 |
+| Trombina | 0,917 | 72 | 1 |
+| AChE | 0,736 | 91 | 1 |
+| CA II | 0,799 | 1221 | 1 |
+
+**Distorcao de amostragem:** CA II fornece 1221 dos 1413 pares (86%); sem CA II
+sobram 3 alvos e mediana 0,736. Os 4 valores sao >0,65, direcao consistente com
+SAR residual, mas **nao tem potencia** para afirmar efeito dentro da serie.
+
+Nao testado: se o AUC global for recalculado contra ativos FORA do alvo (outro
+receptor), deve cair a ~0,5; nao rodei esse controle de especificidade.

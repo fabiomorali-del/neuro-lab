@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "name": "A2A",
+   "n": 400,
+   "auc_global": 0.914621875,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.8802375
+  },
+  {
+   "name": "A1",
+   "n": 260,
+   "auc_global": 0.9812130177514793,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.9630917159763314
+  },
+  {
+   "name": "D2",
+   "n": 232,
+   "auc_global": 0.8148688317479191,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.7945154577883472
+  },
+  {
+   "name": "D3",
+   "n": 100,
+   "auc_global": 0.8206,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.8301
+  },
+  {
+   "name": "Mu",
+   "n": 400,
+   "auc_global": 0.860015625,
+   "auc_within": 0.6551724137931034,
+   "pairs": 29,
+   "n_scafs": 2,
+   "auc_scaf_excluded": 0.824021875
+  },
+  {
+   "name": "Trombina",
+   "n": 400,
+   "auc_global": 0.952825,
+   "auc_within": 0.9166666666666666,
+   "pairs": 72,
+   "n_scafs": 1,
+   "auc_scaf_excluded": 0.93530625
+  },
+  {
+   "name": "VEGFR2",
+   "n": 127,
+   "auc_global": 0.8549817099634199,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.7711575423150846
+  },
+  {
+   "name": "EGFR",
+   "n": 71,
+   "auc_global": 0.9721285459234279,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.9704423725451299
+  },
+  {
+   "name": "AChE",
+   "n": 269,
+   "auc_global": 0.9438509694448667,
+   "auc_within": 0.7362637362637363,
+   "pairs": 91,
+   "n_scafs": 1,
+   "auc_scaf_excluded": 0.931834828153287
+  },
+  {
+   "name": "CA II",
+   "n": 400,
+   "auc_global": 0.8857125,
+   "auc_within": 0.7993447993447993,
+   "pairs": 1221,
+   "n_scafs": 1,
+   "auc_scaf_excluded": 0.876525
+  },
+  {
+   "name": "Nav1.7",
+   "n": 104,
+   "auc_global": 0.9424001479289941,
+   "auc_within": null,
+   "pairs": 0,
+   "n_scafs": 0,
+   "auc_scaf_excluded": 0.9250647189349113
+  }
+ ],
+ "verdict": "SAR: o maxT ordena ativo acima de inativo mesmo fora da propria serie -> o descritor carrega informacao de atividade, nao so' procedencia."
+}
