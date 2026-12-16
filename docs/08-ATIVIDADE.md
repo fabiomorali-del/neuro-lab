@@ -279,11 +279,11 @@ do mesmo scaffold de Murcko, >=3 de cada. Executavel em **4 de 11 alvos**:
 | CA II | 0,799 | 1221 | 1 |
 
 **Distorcao de amostragem:** CA II fornece 1221 dos 1413 pares (86%); sem CA II
-sobram 3 alvos e mediana 0,736. Os 4 valores sao >0,65, direcao consistente com
+sobram 3 alvos e mediana 0,736. Com os 4, a mediana e' **0,768**
+([0,655; 0,736; 0,799; 0,917]). Os 4 valores sao >0,65, direcao consistente com
 SAR residual, mas **nao tem potencia** para afirmar efeito dentro da serie.
 
-Nao testado: se o AUC global for recalculado contra ativos FORA do alvo (outro
-receptor), deve cair a ~0,5; nao rodei esse controle de especificidade.
+**Controle de especificidade:** rodado depois — ver secao seguinte. Cai a 0,523.
 
 ## Controle de especificidade (o ataque mais duro)
 
