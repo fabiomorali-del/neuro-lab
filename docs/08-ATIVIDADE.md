@@ -51,6 +51,15 @@ Resultados: `results/activity_by_tanimoto.json` e `.txt`.
 **AUC_mol mediana 0,915; 11 de 11 alvos acima de 0,55; 0 de 11 abaixo de 0,45.**
 Controle aleatorio mediana 0,513 — a amostragem nao esta enviesada.
 
+Monotonicidade, verificada bin a bin em todos os alvos: **10 de 11 estritamente
+monotonicos**. Excecao: **Nav1.7** inverte 0,9 pp entre os dois bins mais baixos
+(0,098 em `<.20` com n=51 -> 0,089 em `.20-.30` com n=45); acima disso sobe para
+0,987 em `>=.70`. Uma inversao de 0,9 pp em n~50 e' ruido, nao estrutura — mas o
+texto anterior dizia "monotonico em 11/11" e isso era impreciso.
+
+EGFR tem apenas 2 bins com amostra (n=54 em `<.20`, n=38 em `>=.70`): a curva dele
+e' grosseira, nao uma varredura fina.
+
 Curva de A2A (a que interessa para os finalistas):
 
 | maxT | n | P(ativo) |
@@ -132,7 +141,9 @@ sinal; a quimica explica o resto. 10 de 10 alvos acima de 0,55.
 ## Veredito
 
 **A dissimilaridade aos ativos conhecidos nao e' margem de design: e' o eixo do
-fracasso.** A curva P(ativo | maxT) e' monotonica e sobe forte em 11 de 11 alvos,
+fracasso.** A curva P(ativo | maxT) sobe forte em 11 de 11 alvos (10 deles
+estritamente monotonica bin a bin; Nav1.7 inverte 0,9 pp entre os dois bins mais
+baixos, dentro do ruido de n~50),
 6 familias, com controle aleatorio limpo e sobrevive ao pareamento por tamanho.
 
 O unico eixo que este programa tinha ("novidade aparente por baixa similaridade")

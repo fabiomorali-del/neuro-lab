@@ -32,7 +32,8 @@ docs/07-CONTROLES.md    6 controles sobre a cauda + retratações
 docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos
 
 `docs/08-ATIVIDADE.md` e' o desfecho: medido com inativos reais do ChEMBL, P(ativo)
-sobe com maxT em 11 de 11 alvos (AUC 0,915) e a faixa onde os finalistas vivem
+sobe com maxT em 11 de 11 alvos (AUC 0,915; 10 curvas estritamente monotonicas
+bin a bin, Nav1.7 inverte 0,9 pp no ruido) e a faixa onde os finalistas vivem
 (0,20-0,22) tem 6,7% de ativos contra base 0,500. A dissimilaridade aos ativos
 conhecidos nao e' margem de design — e' o eixo do fracasso.
 
