@@ -1,2 +1,9 @@
 [0m
 > build · mimo-v2.6-flash-free
+[0m◈ [0mWeb Search via Tinyfish "A2A receptor antagonist non-purine chemotypes triazolotriazine Ki nanomolar review medicinal chemistry" 
+[0m◈ [0mWeb Search via Tinyfish "caffeine A2A receptor occupancy PET percent occupancy typical dose adenosine" 
+[0m◈ [0mWeb Search via Tinyfish "selective A2A receptor antagonist cognition healthy volunteers clinical trial attention vigilance" 
+> build · mimo-v2.6-flash-free
+received SIGTERM again during shutdown; exiting. Still pending:
+  nothing tracked; the stuck finalizer is outside any LayerNode layer
+EXIT=124 opencode/mimo-v2.6-flash-free

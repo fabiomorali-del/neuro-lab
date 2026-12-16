@@ -1,0 +1,13 @@
+Adenosina A2A      CHEMBL251   n= 1511  maxT mediano 0.843 (p10 0.696 / p90 1.000)
+Adenosina A1       CHEMBL209   n=  645  maxT mediano 0.983 (p10 0.746 / p90 1.000)
+Dopamina D2        CHEMBL273   n= 2405  maxT mediano 0.911 (p10 0.689 / p90 1.000)
+Dopamina D3        CHEMBL1867  n=  443  maxT mediano 0.859 (p10 0.474 / p90 1.000)
+Mu opioide         CHEMBL233   n= 1579  maxT mediano 0.882 (p10 0.712 / p90 1.000)
+Serotonina 5HT2A   CHEMBL282   n=    0  PULADO (null nao estimavel)
+
+DEPENDENCIA DO ALVO: mediana maxT de 0.843 a 0.983, amplitude 0.140
+erro-padrao aproximado da mediana por alvo: 0.0099
+amplitude entre alvos / erro-padrao: 14.2x
+VEREDITO: DETECTOR UTIL
+
+-> results/viability_detector.json

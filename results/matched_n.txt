@@ -1,0 +1,50 @@
+alvos utilizaveis e tamanhos:
+  CHEMBL1914   n=114
+  CHEMBL203    n=170
+  CHEMBL220    n=311
+  CHEMBL1867   n=342
+  CHEMBL251    n=486
+  CHEMBL209    n=519
+  CHEMBL279    n=519
+  CHEMBL204    n=721
+  CHEMBL233    n=925
+  CHEMBL273    n=1019
+  CHEMBL205    n=1180
+
+=== TESTE A: n casado em 114 (o menor), 30 replicas ===
+  CHEMBL251    frac<0,35 =   6.61% (sd 1.79)   mediana 0.719
+  CHEMBL209    frac<0,35 =   5.53% (sd 2.14)   mediana 0.759
+  CHEMBL273    frac<0,35 =   7.19% (sd 2.17)   mediana 0.626
+  CHEMBL1867   frac<0,35 =  18.04% (sd 2.81)   mediana 0.658
+  CHEMBL233    frac<0,35 =   6.49% (sd 1.81)   mediana 0.687
+  CHEMBL204    frac<0,35 =   5.50% (sd 1.84)   mediana 0.690
+  CHEMBL279    frac<0,35 =  12.05% (sd 2.94)   mediana 0.689
+  CHEMBL203    frac<0,35 =   6.37% (sd 1.45)   mediana 0.745
+  CHEMBL220    frac<0,35 =  15.09% (sd 2.40)   mediana 0.677
+  CHEMBL205    frac<0,35 =   6.96% (sd 2.52)   mediana 0.596
+  CHEMBL1914   frac<0,35 =   8.77% (sd 0.00)   mediana 0.782
+
+  ranking por cauda (n casado):
+    1. CHEMBL1867    18.04%
+    2. CHEMBL220     15.09%
+    3. CHEMBL279     12.05%
+    4. CHEMBL1914     8.77%
+    5. CHEMBL273      7.19%
+    6. CHEMBL205      6.96%
+    7. CHEMBL251      6.61%
+    8. CHEMBL233      6.49%
+    9. CHEMBL203      6.37%
+   10. CHEMBL209      5.53%
+   11. CHEMBL204      5.50%
+
+  amplitude entre alvos: 12.54 pontos percentuais
+  desvio-padrao combinado das replicas: 2.13 pp
+  amplitude / ruido = 5.9x
+  VEREDITO TESTE A: CAUDA E SINAL REAL
+
+=== TESTE B: par de mesmo n original (A1 519 vs VEGFR2 519) ===
+  n=100: A1   6.30%  VEGFR2  14.75%  razao 2.3x
+  n=200: A1   2.78%  VEGFR2   9.05%  razao 3.3x
+  n=300: A1   1.73%  VEGFR2   6.92%  razao 4.0x
+
+-> results/matched_n.json

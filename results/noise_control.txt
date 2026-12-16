@@ -1,0 +1,26 @@
+lib 100 nM  vs  Ki<=10 nM (controle de ruido de ensaio)
+
+alvo                       n100  cauda100    n10   cauda10
+Adenosina A2A              1218     0.74%    561     1.25%
+Adenosina A1                519     0.39%    378     1.06%
+Dopamina D2                1887     0.48%    922     0.43%
+Dopamina D3                 343     9.33%    152     9.21%
+Mu opioide                 1343     0.30%    742     0.40%
+Trombina                   1333     0.30%    816     0.25%
+VEGFR2                      519     5.01%    261     3.45%
+EGFR                        218     3.67%     88     5.68%
+AChE                        311     8.68%    150    11.33%
+Anidrase carbonica II      1646     0.85%    758     1.06%
+Nav1.7                      114     8.77%     46     8.70%
+
+correlacao do ranking entre os dois cortes: rho = +0.909 p = 0.0001 (n=11)
+
+com n casado em 46, recalculando (15 replicas)...
+  rho com n casado: +0.882 p = 0.0003
+  amplitude no corte 100 nM: 21.9 pp
+  amplitude no corte  10 nM: 15.4 pp
+
+  VEREDITO: o ranking SOBREVIVE ao corte apertado -> a cauda e'
+  sobre QUIMICA, nao sobre ruido de ensaio.
+
+-> results/noise_control.json

@@ -1,0 +1,20 @@
+Adenosina A2A              GPCR           n=  486  mediana 0.815  p10 0.635  frac<0,35 =  1.03%
+Adenosina A1               GPCR           n=  519  mediana 0.845  p10 0.726  frac<0,35 =  0.39%
+Dopamina D2                GPCR           n= 1019  mediana 0.796  p10 0.640  frac<0,35 =  0.79%
+Dopamina D3                GPCR           n=  342  mediana 0.746  p10 0.371  frac<0,35 =  9.06%
+Mu opioide                 GPCR           n=  925  mediana 0.848  p10 0.695  frac<0,35 =  0.32%
+Trombina                   protease       n=  721  mediana 0.831  p10 0.692  frac<0,35 =  0.42%
+VEGFR2                     quinase        n=  519  mediana 0.796  p10 0.486  frac<0,35 =  5.01%
+EGFR                       quinase        n=  170  mediana 0.766  p10 0.494  frac<0,35 =  4.12%
+COX-2                      enzima         n=    9  PULADO
+AChE                       enzima         n=  311  mediana 0.775  p10 0.412  frac<0,35 =  8.68%
+Anidrase carbonica II      metalbenzima   n= 1180  mediana 0.800  p10 0.619  frac<0,35 =  0.51%
+Canal de sodio Nav1.7      canal ionico   n=  114  mediana 0.782  p10 0.399  frac<0,35 =  8.77%
+
+11 alvos, 6 familias
+mediana maxT entre alvos: 0.746 - 0.848
+fracao de ativos reais abaixo de 0,35: min 0.32%  max 9.06%  media 3.55%
+alvos com mais de 5% dos ativos abaixo de 0,35: 4 de 11
+alvos com mais de 10%: 0 de 11
+
+maior fracao: Dopamina D3 (GPCR) 9.06%

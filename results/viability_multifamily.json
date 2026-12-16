@@ -1,0 +1,101 @@
+[
+  {
+    "target": "CHEMBL251",
+    "label": "Adenosina A2A",
+    "family": "GPCR",
+    "n": 486,
+    "median": 0.8145502645502645,
+    "p10": 0.6352549889135255,
+    "frac_below_035": 0.0102880658436214
+  },
+  {
+    "target": "CHEMBL209",
+    "label": "Adenosina A1",
+    "family": "GPCR",
+    "n": 519,
+    "median": 0.8450704225352113,
+    "p10": 0.726027397260274,
+    "frac_below_035": 0.0038535645472061657
+  },
+  {
+    "target": "CHEMBL273",
+    "label": "Dopamina D2",
+    "family": "GPCR",
+    "n": 1019,
+    "median": 0.7962962962962963,
+    "p10": 0.6398688524590164,
+    "frac_below_035": 0.007850834151128557
+  },
+  {
+    "target": "CHEMBL1867",
+    "label": "Dopamina D3",
+    "family": "GPCR",
+    "n": 342,
+    "median": 0.7455798621516332,
+    "p10": 0.37133333333333335,
+    "frac_below_035": 0.09064327485380116
+  },
+  {
+    "target": "CHEMBL233",
+    "label": "Mu opioide",
+    "family": "GPCR",
+    "n": 925,
+    "median": 0.8481012658227848,
+    "p10": 0.6947314578005115,
+    "frac_below_035": 0.003243243243243243
+  },
+  {
+    "target": "CHEMBL204",
+    "label": "Trombina",
+    "family": "protease",
+    "n": 721,
+    "median": 0.8309859154929577,
+    "p10": 0.6923076923076923,
+    "frac_below_035": 0.004160887656033287
+  },
+  {
+    "target": "CHEMBL279",
+    "label": "VEGFR2",
+    "family": "quinase",
+    "n": 519,
+    "median": 0.7962962962962963,
+    "p10": 0.4861111111111111,
+    "frac_below_035": 0.05009633911368015
+  },
+  {
+    "target": "CHEMBL203",
+    "label": "EGFR",
+    "family": "quinase",
+    "n": 170,
+    "median": 0.7664109121909632,
+    "p10": 0.4936708860759494,
+    "frac_below_035": 0.041176470588235294
+  },
+  {
+    "target": "CHEMBL220",
+    "label": "AChE",
+    "family": "enzima",
+    "n": 311,
+    "median": 0.775,
+    "p10": 0.4117647058823529,
+    "frac_below_035": 0.08681672025723473
+  },
+  {
+    "target": "CHEMBL205",
+    "label": "Anidrase carbonica II",
+    "family": "metalbenzima",
+    "n": 1180,
+    "median": 0.8,
+    "p10": 0.6189075630252101,
+    "frac_below_035": 0.005084745762711864
+  },
+  {
+    "target": "CHEMBL1914",
+    "label": "Canal de sodio Nav1.7",
+    "family": "canal ionico",
+    "n": 114,
+    "median": 0.7818181818181819,
+    "p10": 0.3993333333333334,
+    "frac_below_035": 0.08771929824561403
+  }
+]

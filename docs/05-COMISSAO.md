@@ -1,23 +1,30 @@
 # 05 — Parecer da comissao de IAS
 
-Data: 2026-12-16. Painel: console-cantrustai/deepseek-v4-pro-0813 (respondeu,
-75 linhas). opencode/flint-v1.1-free e opencode/mimo-v2.6-flash-free travaram no
-prompt longo (2 linhas, so o header) — falha conhecida, nao e resposta.
+Data: 2026-12-16. Painel: console-cantrustai/deepseek-v4-pro-0813 (75 linhas) e
+opencode/flint-v1.1-free (respondeu). opencode/mimo-v2.6-flash-free travou
+(2 linhas, so o header) — falha ja documentada na skill, nao e resposta.
 
-Prompt completo: `ias_prompt.txt`. Resposta integral:
-`results/ias_console-cantrustai_deepseek_deepseek-v4-pro-0813.txt`.
+Prompt completo: `ias_prompt.txt`. Respostas integrais em `results/ias_*.txt`.
 
-## Convergencia com a medicao local
+## Convergencia entre dois modelos independentes
 
-O parecer confirma, por argumento independente, o que `lab/offmanifold.py` mediu:
+| Pergunta | deepseek-v4-pro | flint-v1.1-free | Convergem? |
+|---|---|---|---|
+| P1: existe eixo onde novidade nao implica extrapolacao cega? | Nao existe, no sentido forte | Nao existe | SIM |
+| P2: teto de ganho cognitivo | d ~ 0,4 | d ~ 0,5 | SIM (ordem de grandeza) |
+| P3: o farmacoforo e a purina? | Necessaria mas nao suficiente (R2 = 0,06); estreito mas nao vazio | Nao intrinsecamente estreito; R2 = 0,06 mostra que purina explica pouco | SIM |
+| P4: custo ate Ki validado | 7 meses-pessoa (6-9), quebra na sintese | ~9 meses-pessoa (6-12), quebra no ensaio | SIM (faixa 6-12) |
+| P5: vale a pena? | Nao como farmaco; vale como metrica de viabilidade | Nao como farmaco; vale como metodo | SIM |
 
-| Pergunta | Resposta da comissao |
-|---|---|
-| P1: existe eixo onde novidade nao implica extrapolacao cega? | **Nao existe**, no sentido forte. Justificativa: o proprio Morgan r=2 e o que sustenta a discriminacao; forcar maxT<0,35 remove a informacao local que faz o classificador funcionar. O 0,17 e a taxa base sob remocao de informacao, nao um vies. |
-| P2: teto de ganho cognitivo | **d ~ 0,4** em saudaveis sem deplecao — o mesmo teto ja medido para cafeina/teanina/tirosina. Em clinica (Parkinson) o efeito e maior, mas e restauracao de deficit, nao ganho sobre teto. |
-| P3: o farmacoforo e a purina? | **Necessaria mas nao suficiente.** R2 = 0,06: a purina carrega o regime de alta potencia, mas explica 6% da variancia. Espaco estreito, nao vazio — estreito demais para o limiar maxT<0,35, nao para existir. |
-| P4: custo ate Ki validado | **7 meses-pessoa (6-9).** Quebra na sintese (3-5), nao no ensaio (1-2). |
-| P5: vale a pena? | **Nao como farmaco.** Vale como metrica de viabilidade de novidade, generalizavel a outros alvos. |
+Duas convergencias independentes sobre o mesmo ponto e o sinal forte. Ambas
+confirmam, por argumento proprio, o que `lab/offmanifold.py` mediu.
+
+## Imprecisao de flint, registrada
+
+flint afirmou que "a regiao maxT < 0,35 e vazia no conjunto real: nela nao ha
+nenhum dos compostos medidos". **Falso.** O minimo medido e 0,188 e 0,7% dos
+1218 ativos reais estao abaixo de 0,35. A conclusao sobrevive, o numero absoluto
+nao. Regra confirmada: numero de modelo free e hipotese, nunca resultado.
 
 ## O que a comissao acrescentou que eu nao tinha formulado
 

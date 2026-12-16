@@ -1,0 +1,20 @@
+alvo            n  cauda<0,35  scaffolds unicos  singleton cauda & !singleton
+CHEMBL251    1218       0.74%            39.16%     25.53%              0.00%
+CHEMBL209     519       0.39%            28.13%     14.84%              0.00%
+CHEMBL273    1887       0.48%            42.77%     27.72%              0.00%
+CHEMBL1867    343       9.33%            51.90%     38.19%              1.17%
+CHEMBL233    1343       0.30%            43.63%     27.77%              0.00%
+CHEMBL204    1333       0.30%            45.16%     28.88%              0.08%
+CHEMBL279     519       5.01%            50.67%     35.07%              0.00%
+CHEMBL203     218       3.67%            56.88%     44.04%              0.00%
+CHEMBL220     311       8.68%            54.34%     41.48%              2.25%
+CHEMBL205    1646       0.85%            28.92%     17.86%              0.43%
+CHEMBL1914 (sem cache / pequeno)
+
+Spearman(cauda, singleton):   rho = +0.576  p = 0.0816
+Spearman(cauda, scaffolds unicos): rho = +0.576  p = 0.0816
+
+fraacao da cauda que NAO e' singleton de scaffold: 11.3%
+VEREDITO: a cauda carrega sinal alem de singletons. SOBREVIVE.
+
+-> results/scaffold_kill_test.json

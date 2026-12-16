@@ -1,0 +1,25 @@
+alvo                        n_Ki<=100 total_atividades  frac<0,35
+Adenosina A2A                     486            23465      1.03%
+Adenosina A1                      519             2779      0.39%
+Dopamina D2                      1019             8886      0.79%
+Dopamina D3                       342            10014      9.06%
+Mu opioide                        925            31711      0.32%
+Trombina                          721            14159      0.42%
+VEGFR2                            519            29582      5.01%
+EGFR                              170            58847      4.12%
+AChE                              311            20132      8.68%
+Anidrase carbonica II            1180            19691      0.51%
+Canal de sodio Nav1.7             114             8369      8.77%
+
+=== a cauda mede diversidade ou maturidade de exploracao? ===
+  Spearman(frac<0,35 , n (Ki<=100 nM)): rho = -0.720  p = 0.0125  (n=11)
+  Spearman(frac<0,35 , total de atividades ChEMBL): rho = -0.055  p = 0.8734  (n=11)
+
+  leitura: quanto MENOS explorado, MAIOR a cauda
+
+  CONCLUSAO: a cauda e' dominantemente MATURIDADE DE EXPLORACAO, nao
+  diversidade intrinseca. Afirmar 'o espaco quimico deste alvo e' mais
+  diverso' seria erro. A leitura correta: alvo pouco explorado tem mais
+  margem para design de novo; alvo saturado (A1, mu, CA2, D2) nao tem.
+
+-> results/exploration_confound.json  [MATURIDADE]

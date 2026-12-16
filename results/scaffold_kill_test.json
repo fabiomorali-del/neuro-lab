@@ -1,0 +1,96 @@
+{
+  "rows": [
+    {
+      "target": "CHEMBL251",
+      "n": 1218,
+      "tail": 0.007389162561576354,
+      "singleton": 0.25533661740558294,
+      "uniq_scaf": 0.3916256157635468,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL209",
+      "n": 519,
+      "tail": 0.0038535645472061657,
+      "singleton": 0.14836223506743737,
+      "uniq_scaf": 0.2813102119460501,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL273",
+      "n": 1887,
+      "tail": 0.0047694753577106515,
+      "singleton": 0.2771595124536301,
+      "uniq_scaf": 0.4276629570747218,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL1867",
+      "n": 343,
+      "tail": 0.09329446064139942,
+      "singleton": 0.3819241982507289,
+      "uniq_scaf": 0.5189504373177842,
+      "tail_and_not_singleton": 0.011661807580174927
+    },
+    {
+      "target": "CHEMBL233",
+      "n": 1343,
+      "tail": 0.0029784065524944155,
+      "singleton": 0.27773641102010427,
+      "uniq_scaf": 0.43633655994043186,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL204",
+      "n": 1333,
+      "tail": 0.003000750187546887,
+      "singleton": 0.2888222055513878,
+      "uniq_scaf": 0.45161290322580644,
+      "tail_and_not_singleton": 0.0007501875468867217
+    },
+    {
+      "target": "CHEMBL279",
+      "n": 519,
+      "tail": 0.05009633911368015,
+      "singleton": 0.35067437379576105,
+      "uniq_scaf": 0.5067437379576107,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL203",
+      "n": 218,
+      "tail": 0.03669724770642202,
+      "singleton": 0.44036697247706424,
+      "uniq_scaf": 0.5688073394495413,
+      "tail_and_not_singleton": 0.0
+    },
+    {
+      "target": "CHEMBL220",
+      "n": 311,
+      "tail": 0.08681672025723473,
+      "singleton": 0.41479099678456594,
+      "uniq_scaf": 0.5434083601286174,
+      "tail_and_not_singleton": 0.022508038585209004
+    },
+    {
+      "target": "CHEMBL205",
+      "n": 1646,
+      "tail": 0.00850546780072904,
+      "singleton": 0.17861482381530985,
+      "uniq_scaf": 0.2891859052247874,
+      "tail_and_not_singleton": 0.00425273390036452
+    },
+    {
+      "target": "CHEMBL1914",
+      "n": 114,
+      "tail": 0.08771929824561403,
+      "singleton": 0.38596491228070173,
+      "uniq_scaf": 0.5526315789473685,
+      "tail_and_not_singleton": 0.008771929824561403
+    }
+  ],
+  "rho_singleton": 0.6181818181818182,
+  "rho_uniq": 0.6272727272727273,
+  "cover": 0.11220538720538721,
+  "verdict": "COLAPSO-PARCIAL (cauda e' majoritariamente unicidade de scaffold)"
+}

@@ -1,0 +1,38 @@
+{
+  "methyl 3-aminothiophene-2-carboxylate": {
+    "cid": 89652,
+    "formula": "C6H7NO2S",
+    "mw": "157.19",
+    "why": "bloco de partida (Gewald, comercial)"
+  },
+  "thieno[3,2-d]pyrimidine-2,4-dione": {
+    "cid": 7059273,
+    "formula": "C6H4N2O2S",
+    "mw": "168.18",
+    "why": "intermediario etapa 1"
+  },
+  "2,4-dichlorothieno[3,2-d]pyrimidine": {
+    "cid": 12712832,
+    "formula": "C6H2Cl2N2S",
+    "mw": "205.06",
+    "why": "intermediario etapa 2"
+  },
+  "morpholine": {
+    "cid": 8083,
+    "formula": "C4H9NO",
+    "mw": "87.12",
+    "why": "amina C4"
+  },
+  "formamidine acetate": {
+    "cid": 160693,
+    "formula": "C3H8N2O2",
+    "mw": "104.11",
+    "why": "rota alternativa 3 etapas"
+  },
+  "4-(thieno[3,2-d]pyrimidin-4-yl)morpholine": {
+    "cid": null,
+    "formula": "ERRO HTTP Error 404: PUGREST.NotFound",
+    "mw": null,
+    "why": "intermediario etapa 3"
+  }
+}

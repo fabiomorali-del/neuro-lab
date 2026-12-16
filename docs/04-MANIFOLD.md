@@ -128,3 +128,21 @@ Nao medido, e portanto nao afirmado:
 **Nao sintetize nem ingira nenhum composto descrito aqui.** As estruturas tem
 propriedades calculadas e toxicidade desconhecida; nenhuma predicao de atividade
 foi feita.
+
+---
+
+## ATUALIZACAO (mesma sessao): a cadeia de controles
+
+O numero maxTanimoto foi submetido a 6 controles em sequencia. Resumo do que
+sobreviveu, em `07-CONTROLES.md`:
+
+- 11 alvos de 6 familias: mediana maxT dos ativos REAIS e' 0,746-0,848. Nenhum
+  alvo chega perto de 0,35. E' um piso do descritor, nao do alvo.
+- a cauda (<0,35) varia 30x entre alvos e sobrevive a n casado (5,9x o ruido),
+  a corte de Ki<=10 nM (rho=+0,909) e nao correlaciona com exploracao.
+- MAS 88,8% dessa cauda e' re-descricao de "scaffold unico" (rho=+0,618). Nao e'
+  diversidade quimica do alvo.
+
+Resultado: o numero serve como contagem de fragmentacao de scaffold — estatistica
+que ja existe — e nao como metrica de novidade ou de densidade quimica. O veredito
+deste documento (novidade aparente = extrapolacao) permanece intacto.
