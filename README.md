@@ -9,12 +9,26 @@ Energia não é o gargalo do cérebro (folga de ~8 ordens de grandeza sobre o
 limite de Landauer a 310 K). O gargalo é número de elementos e confiabilidade
 de sinal. Droga não cria sinapse; muda ganho e alocação. Ver `docs/00-RESULTADO.md`.
 
+**Segundo resultado (2026-12-16): novidade aparente é extrapolação.** Os 40
+melhores compostos desenhados têm similaridade máxima 0,244 contra os 1218
+ligantes A2A reais — mas um ligante A2A *real* tem similaridade máxima mediana
+0,805 contra os outros. Só 0,2% dos ativos reais vivem onde os meus vivem. Um
+classificador por scaffold (AUC 0,819) colapsa para 0,174 neles, contra 0,352 do
+ativo real mediano. Ver `docs/04-MANIFOLD.md`. Submetido a 6 controles em
+`docs/07-CONTROLES.md` — um deles mostrou que 88,8% da cauda é re-descrição de
+unicidade de scaffold, o que matou a métrica mas não o veredito.
+
 ## Estrutura
 
 ```
 docs/00-RESULTADO.md    veredito, FATOs com fonte, bugs meus, fronteira
 docs/01-FARMACIA.md     substâncias por nível de evidência e disponibilidade BR
 docs/02-ESTUDO.md       protocolo N-of-1 cego para cafeína
+docs/03-CORRECAO.md     retratação: efeito de MW era artefato de binning
+docs/04-MANIFOLD.md     veredito: similaridade baixa ≠ novidade
+docs/05-COMISSAO.md     parecer da comissão de IAS (2 modelos convergiram)
+docs/06-ROTA.md         rota sintética em 4 etapas, blocos com CID verificado
+docs/07-CONTROLES.md    6 controles sobre a cauda + retratações
 lab/analyzer.py         analise pareada + poder + selftest (PASSA)
 lab/props.py            gate de propriedades CNS (CNS MPO + regra-de-3)
 lab/library.py          enumeracao de 100 hibridos de xantina
@@ -23,6 +37,15 @@ lab/gate_test.py        teste do gate contra 1218 ativos reais
 lab/landscape.py        paisagem quimica real do alvo
 lab/novelty.py          geracao de analogos + Tanimoto contra a base real
 lab/bin_vs_corr.py      teste que derrubou minha conclusao por bins
+lab/model_test.py       classificador por scaffold (AUC 0,753 / RF 0,819)
+lab/design.py           78 compostos da serie ativa + controle do construtor
+lab/offmanifold.py      linha de base leave-one-out (o null que faltava)
+lab/viability.py        maxT por alvo (veredito corrigido em 07)
+lab/viability_multi.py  11 alvos, 6 familias proteicas
+lab/matched_n.py        n casado: cauda e sinal real (4,8x o ruido)
+lab/confound.py         exploracao como confundidor (rejeitada)
+lab/noise_control.py    ruido de ensaio: corte Ki<=10 nM (ranking sobrevive)
+lab/scaffold_kill.py    kill test: 88,8% da cauda e singleton de scaffold
 results/                saidas JSON e .txt, incluindo as reprovacoes
 ```
 
@@ -30,10 +53,10 @@ results/                saidas JSON e .txt, incluindo as reprovacoes
 
 ```
 /usr/bin/python3.12 -m venv .venv
-.venv/bin/pip install rdkit numpy scipy
+.venv/bin/pip install rdkit numpy scipy scikit-learn
 .venv/bin/python lab/analyzer.py selftest    # controle: deve PASSAR
-.venv/bin/python lab/props.py
-.venv/bin/python lab/library.py
+.venv/bin/python lab/design.py               # controle do construtor incluso
+.venv/bin/python lab/offmanifold.py          # o null que decide o veredito
 ```
 
 ## O que este repo NAO contem
