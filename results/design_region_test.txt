@@ -1,0 +1,24 @@
+  A2A       ativos=1500  maxT<0,55: 100 ( 6.67%)  maxT<0,40:  23
+  A1        ativos= 519  maxT<0,55:   9 ( 1.73%)  maxT<0,40:   4
+  D2        ativos=1500  maxT<0,55:  72 ( 4.80%)  maxT<0,40:  16
+  D3        ativos= 343  maxT<0,55:  67 (19.53%)  maxT<0,40:  40
+  Mu        ativos=1500  maxT<0,55:  81 ( 5.40%)  maxT<0,40:  22
+  Trombina  ativos=1478  maxT<0,55:  25 ( 1.69%)  maxT<0,40:   6
+  VEGFR2    ativos= 519  maxT<0,55:  64 (12.33%)  maxT<0,40:  37
+  EGFR      ativos= 218  maxT<0,55:  29 (13.30%)  maxT<0,40:  13
+  AChE      ativos= 269  maxT<0,55:  40 (14.87%)  maxT<0,40:  25
+  CA II     ativos=1500  maxT<0,55: 238 (15.87%)  maxT<0,40:  59
+  Nav1.7    ativos= 104  maxT<0,55:  15 (14.42%)  maxT<0,40:  12
+  5-HT2A    ativos=1500  maxT<0,55: 114 ( 7.60%)  maxT<0,40:  46
+  5-HT1A    ativos=1500  maxT<0,55: 104 ( 6.93%)  maxT<0,40:  30
+  H1        ativos= 644  maxT<0,55:  57 ( 8.85%)  maxT<0,40:  25
+  Beta-2    ativos= 359  maxT<0,55:  33 ( 9.19%)  maxT<0,40:  13
+  M1        ativos= 604  maxT<0,55:  65 (10.76%)  maxT<0,40:  30
+
+  TOTAL: 1113 de 14057 ativos reais abaixo de maxT 0,55 = 7.92%
+  fracao da serie de design abaixo de 0,55: 78 de 78 (100%)
+  fracao da serie de design abaixo de 0,40: 5 de 5 referencias de percentil
+
+  VEREDITO T6: A FAIXA DA SERIE DE DESIGN QUASE NAO TEM ATIVOS REAIS: 7.92% de 14057 ativos vivem abaixo de 0,55. A curva de P(ativo) foi medida ACIMA disso; aplicada a dens 0,28 e' extrapolacao. Priorizar por densidade naquela faixa nao e' informado pela medicao -- e' o mesmo erro que o criterio antigo, com sinal invertido.
+
+-> results/design_region_test.json

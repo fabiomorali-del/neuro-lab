@@ -1,0 +1,23 @@
+  A2A       overlap_scaf=0.50  n_novos= 373  AUC(novos vs ina)=0.867  maxT_med_novos=0.657
+  A1        overlap_scaf=0.76  n_novos=  63  AUC(novos vs ina)=0.882  maxT_med_novos=0.689
+  D2        overlap_scaf=0.51  n_novos= 366  AUC(novos vs ina)=0.742  maxT_med_novos=0.690
+  D3        overlap_scaf=0.47  n_novos=  91  AUC(novos vs ina)=0.782  maxT_med_novos=0.513
+  Mu        overlap_scaf=0.46  n_novos= 404  AUC(novos vs ina)=0.839  maxT_med_novos=0.709
+  Trombina  overlap_scaf=0.57  n_novos= 316  AUC(novos vs ina)=0.944  maxT_med_novos=0.762
+  VEGFR2    overlap_scaf=0.52  n_novos= 124  AUC(novos vs ina)=0.757  maxT_med_novos=0.635
+  AChE      overlap_scaf=0.49  n_novos=  69  AUC(novos vs ina)=0.920  maxT_med_novos=0.652
+  CA II     overlap_scaf=0.48  n_novos= 379  AUC(novos vs ina)=0.866  maxT_med_novos=0.561
+  Nav1.7    overlap_scaf=0.50  n_novos=  26  AUC(novos vs ina)=0.871  maxT_med_novos=0.641
+  5-HT2A    overlap_scaf=0.50  n_novos= 375  AUC(novos vs ina)=0.879  maxT_med_novos=0.689
+  5-HT1A    overlap_scaf=0.47  n_novos= 395  AUC(novos vs ina)=0.908  maxT_med_novos=0.683
+  H1        overlap_scaf=0.56  n_novos= 142  AUC(novos vs ina)=0.898  maxT_med_novos=0.702
+  Beta-2    overlap_scaf=0.46  n_novos=  97  AUC(novos vs ina)=0.921  maxT_med_novos=0.753
+  M1        overlap_scaf=0.52  n_novos= 146  AUC(novos vs ina)=0.802  maxT_med_novos=0.674
+
+  alvos: 15
+  overlap de scaffold query/ref (mediana): 0.500
+  AUC com scaffold NOVO (mediana): 0.871
+  maxT mediano dos ativos de scaffold novo: 0.683
+  VEREDITO T5: NOVO SOBREVIVE: mesmo com scaffold ausente da referencia, densidade ordena. 'Denso + novo' esta' demonstrado.
+
+-> results/novel_scaffold_test.json

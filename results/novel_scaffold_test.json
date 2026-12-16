@@ -1,0 +1,112 @@
+{
+ "rows": [
+  {
+   "name": "A2A",
+   "frac_overlap": 0.5026666666666667,
+   "n_nov": 373,
+   "auc_novel": 0.8674335352234858,
+   "mt_nov": 0.6567164179104478
+  },
+  {
+   "name": "A1",
+   "frac_overlap": 0.7576923076923077,
+   "n_nov": 63,
+   "auc_novel": 0.881708238851096,
+   "mt_nov": 0.6891891891891891
+  },
+  {
+   "name": "D2",
+   "frac_overlap": 0.512,
+   "n_nov": 366,
+   "auc_novel": 0.741526521575278,
+   "mt_nov": 0.6895003903200625
+  },
+  {
+   "name": "D3",
+   "frac_overlap": 0.47093023255813954,
+   "n_nov": 91,
+   "auc_novel": 0.7818131868131868,
+   "mt_nov": 0.5128205128205128
+  },
+  {
+   "name": "Mu",
+   "frac_overlap": 0.4613333333333333,
+   "n_nov": 404,
+   "auc_novel": 0.8387300464740352,
+   "mt_nov": 0.7089186176142699
+  },
+  {
+   "name": "Trombina",
+   "frac_overlap": 0.5723951285520974,
+   "n_nov": 316,
+   "auc_novel": 0.9442672448325589,
+   "mt_nov": 0.761634199134199
+  },
+  {
+   "name": "VEGFR2",
+   "frac_overlap": 0.5230769230769231,
+   "n_nov": 124,
+   "auc_novel": 0.7566357632715266,
+   "mt_nov": 0.6345338983050848
+  },
+  {
+   "name": "AChE",
+   "frac_overlap": 0.4888888888888889,
+   "n_nov": 69,
+   "auc_novel": 0.9204998949800463,
+   "mt_nov": 0.6515151515151515
+  },
+  {
+   "name": "CA II",
+   "frac_overlap": 0.48133333333333334,
+   "n_nov": 379,
+   "auc_novel": 0.8662394441698401,
+   "mt_nov": 0.5614035087719298
+  },
+  {
+   "name": "Nav1.7",
+   "frac_overlap": 0.5,
+   "n_nov": 26,
+   "auc_novel": 0.8705621301775148,
+   "mt_nov": 0.6408879341210169
+  },
+  {
+   "name": "5-HT2A",
+   "frac_overlap": 0.5,
+   "n_nov": 375,
+   "auc_novel": 0.8789251379038613,
+   "mt_nov": 0.6891891891891891
+  },
+  {
+   "name": "5-HT1A",
+   "frac_overlap": 0.47333333333333333,
+   "n_nov": 395,
+   "auc_novel": 0.9080968243393294,
+   "mt_nov": 0.6825396825396826
+  },
+  {
+   "name": "H1",
+   "frac_overlap": 0.5590062111801242,
+   "n_nov": 142,
+   "auc_novel": 0.8983865881858314,
+   "mt_nov": 0.7024396929824561
+  },
+  {
+   "name": "Beta-2",
+   "frac_overlap": 0.46111111111111114,
+   "n_nov": 97,
+   "auc_novel": 0.9214124262638513,
+   "mt_nov": 0.7534246575342466
+  },
+  {
+   "name": "M1",
+   "frac_overlap": 0.5165562913907285,
+   "n_nov": 146,
+   "auc_novel": 0.8017217113905047,
+   "mt_nov": 0.6739130434782609
+  }
+ ],
+ "median_auc_novel": 0.8705621301775148,
+ "median_overlap": 0.5,
+ "verdict": "NOVO SOBREVIVE: mesmo com scaffold ausente da referencia, densidade ordena. 'Denso + novo' esta' demonstrado."
+}

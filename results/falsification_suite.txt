@@ -1,0 +1,89 @@
+
+==============================================================
+T1. PAREA MENTO DE MW +-10 Da (declarado 'nao testado')
+==============================================================
+  A2A       n_pares= 615  AUC(+-10 Da)=0.875
+  A1        n_pares= 179  AUC(+-10 Da)=0.964
+  D2        n_pares= 229  AUC(+-10 Da)=0.790
+  D3        n_pares=  97  AUC(+-10 Da)=0.851
+  Mu        n_pares= 416  AUC(+-10 Da)=0.867
+  Trombina  n_pares= 832  AUC(+-10 Da)=0.953
+  VEGFR2    n_pares=  62  AUC(+-10 Da)=0.681
+  EGFR      PULADO (19 pares <=10 Da)
+  AChE      n_pares= 148  AUC(+-10 Da)=0.876
+  CA II     n_pares= 959  AUC(+-10 Da)=0.820
+  Nav1.7    n_pares=  51  AUC(+-10 Da)=0.824
+  5-HT2A    n_pares= 400  AUC(+-10 Da)=0.840
+  5-HT1A    n_pares= 283  AUC(+-10 Da)=0.929
+  H1        n_pares= 222  AUC(+-10 Da)=0.898
+  Beta-2    n_pares= 134  AUC(+-10 Da)=0.859
+  M1        n_pares= 223  AUC(+-10 Da)=0.768
+
+  mediana AUC com +-10 Da: 0.859   (com +-25 Da era 0,841; sem parear 0,915)
+  VEREDITO T1: SOBREVIVE -> quimica, nao tamanho (criterio duro mantem AUC alta).
+
+==============================================================
+T2. ILHAS NA CAUDA COM POTENCIA (antes: n=5, inconclusivo)
+==============================================================
+  pool: 14057 ativos de 16 alvos
+  maxT LOO: p10 0.583  p25 0.702 mediana 0.789
+  cauda (<0,45): 546 moleculas
+  scaffolds distintos: 461; clusters >=3: 8
+  fracao da cauda em clusters >=3: 0.082
+  top tamanhos: [20, 4, 4, 4, 4, 3, 3, 3, 2, 2]
+  controle (densa, mesmo n, 200x): 0.066 +- 0.016
+  z = +1.01   p = 0.1850
+  VEREDITO T2: SEM ILHAS: a cauda nao tem estrutura de cluster diferente da densa. Nao ha' rota por quimiotipo; 'cauda vazia' se sustenta.
+
+==============================================================
+T3. RETENCAO PROSPECTIVA (ativos de query nunca viram referencia)
+==============================================================
+  A2A       n= 600  AUC_heldout=0.926  prec_top20%=0.95  prec_bot20%=0.03  base=0.50
+  A1        n= 520  AUC_heldout=0.965  prec_top20%=1.00  prec_bot20%=0.05  base=0.50
+  D2        n= 532  AUC_heldout=0.781  prec_top20%=0.86  prec_bot20%=0.19  base=0.56
+  D3        n= 272  AUC_heldout=0.840  prec_top20%=0.89  prec_bot20%=0.11  base=0.63
+  Mu        n= 600  AUC_heldout=0.861  prec_top20%=0.89  prec_bot20%=0.08  base=0.50
+  Trombina  n= 600  AUC_heldout=0.961  prec_top20%=0.95  prec_bot20%=0.01  base=0.50
+  VEGFR2    n= 387  AUC_heldout=0.882  prec_top20%=1.00  prec_bot20%=0.08  base=0.67
+  AChE      n= 270  AUC_heldout=0.917  prec_top20%=0.93  prec_bot20%=0.07  base=0.50
+  CA II     n= 600  AUC_heldout=0.881  prec_top20%=0.92  prec_bot20%=0.07  base=0.50
+  Nav1.7    n= 104  AUC_heldout=0.896  prec_top20%=1.00  prec_bot20%=0.15  base=0.50
+  5-HT2A    n= 600  AUC_heldout=0.915  prec_top20%=0.96  prec_bot20%=0.06  base=0.50
+  5-HT1A    n= 585  AUC_heldout=0.934  prec_top20%=0.97  prec_bot20%=0.03  base=0.51
+  H1        n= 568  AUC_heldout=0.946  prec_top20%=0.98  prec_bot20%=0.03  base=0.53
+  Beta-2    n= 360  AUC_heldout=0.854  prec_top20%=0.88  prec_bot20%=0.08  base=0.50
+  M1        n= 600  AUC_heldout=0.880  prec_top20%=0.96  prec_bot20%=0.11  base=0.50
+
+  mediana AUC held-out : 0.896   (com referencia completa: 0,915)
+  mediana prec@top20%  : 0.950
+  mediana prec@bot20%  : 0.074
+  razao top/bot        : 12.8x
+  VEREDITO T3: CONFIRMA: com referencia so' de metade dos ativos, maxT alto ainda recupera ativos. 'Denso + novo' supera 'esparso' em taxa de acerto.
+
+==============================================================
+T4. INSTRUMENTO APLICADO AOS 78 (densidade vs dissimilaridade)
+==============================================================
+    # C2               amina               dens   old
+    1 4-CN-fenil       morfolina          0.531 0.365
+    2 4-CN-fenil       N-Me-piperazina    0.448 0.329
+    3 4-CN-fenil       azetidina          0.439 0.291
+    4 4-CN-fenil       3-oxa-8-azabici    0.423 0.284
+    5 4-CN-fenil       3-Me-morfolina     0.419 0.286
+    6 4-CN-fenil       N-acetilpiperaz    0.392 0.329
+    7 4-F-fenil        N-Me-piperazina    0.387 0.294
+    8 4-F-fenil        morfolina          0.381 0.276
+
+  Spearman entre ordem antiga (dissimilaridade) e nova (densidade): -0.716
+  densidade na serie: max 0.531  mediana 0.283
+  em densidade >=0,50 (P(ativo)>=0,62): 1 de 78
+  VEREDITO T4: INSTRUMENTO MUDA A ORDEM: rho -0.72 entre criterio antigo e novo; 1/78 passam o limiar denso.
+
+==============================================================
+SUMARIO
+==============================================================
+  T1: SOBREVIVE -> quimica, nao tamanho (criterio duro mantem AUC alta).
+  T2: SEM ILHAS: a cauda nao tem estrutura de cluster diferente da densa. Nao ha' rota por quimiotipo; 'cauda vazia' se sustenta.
+  T3: CONFIRMA: com referencia so' de metade dos ativos, maxT alto ainda recupera ativos. 'Denso + novo' supera 'esparso' em taxa de acerto.
+  T4: INSTRUMENTO MUDA A ORDEM: rho -0.72 entre criterio antigo e novo; 1/78 passam o limiar denso.
+
+-> results/falsification_suite.json

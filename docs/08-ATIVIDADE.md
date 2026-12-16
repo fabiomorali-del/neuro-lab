@@ -175,7 +175,9 @@ use dissimilaridade como proxy de novidade.
 - Se maxT alto com **substituicoes novas** nao superar maxT baixo em taxa de
   acerto num conjunto de teste, a leitura "novo + denso" tambem cai.
 - Se o pareamento por MW for refeito com criterio mais duro (+-10 Da) e a AUC
-  colapsar para ~0,5, o sinal e' tamanho, nao quimica. Nao testado ainda.
+  colapsar para ~0,5, o sinal e' tamanho, nao quimica.
+  **TESTADO (T1, suite abaixo): nao colapsou.** mediana 0,859 em 15 alvos
+  (EGFR pulado: so' 19 pares a +-10 Da). Tamanho nao explica o sinal.
 
 ## Nao feito
 
@@ -450,3 +452,184 @@ segue 0,86-0,94. A curva e' transferivel; a monotonicidade bin-a-bin, nao.
 **Conclusao:** o resultado nao e' local aos 11 alvos. 10 de 16 alvos medidos ate
 aqui (11 originais + 5 cegos) tem AUC>=0,85; o pior de todos os 16 e' 0,703 (D2).
 A ferramenta existe — na forma de maxT, nao na forma de "novidade".
+
+---
+
+## Suite de falsificacao — os 4 pendentes, todos rodados
+
+`lab/falsification_suite.py` -> `results/falsification_suite.json`. Quatro blocos,
+cada um com criterio de falha declarado no codigo antes de medir, semente fixa
+(`20261216`), nenhum parametro ajustado depois.
+
+### T1 — pareamento de MW +-10 Da (antes "nao testado")
+
+O pareamento anterior usava +-25 Da e dava 0,841. Criterio mais duro(-10 Da),
+casando cada inativo real (Ki>=10 uM) com um ativo (Ki<=100 nM) de MW dentro de
+10 Da, sem reuso:
+
+| alvo | n pares | AUC | | alvo | n pares | AUC |
+|---|---|---|---|---|---|---|
+| A2A | 615 | 0,875 | | AChE | 148 | 0,876 |
+| A1 | 179 | 0,964 | | CA II | 959 | 0,820 |
+| D2 | 229 | 0,790 | | Nav1.7 | 51 | 0,824 |
+| D3 | 97 | 0,851 | | 5-HT2A | 400 | 0,840 |
+| Mu | 416 | 0,867 | | 5-HT1A | 283 | 0,929 |
+| Trombina | 832 | 0,953 | | H1 | 222 | 0,898 |
+| VEGFR2 | 62 | 0,681 | | Beta-2 | 134 | 0,859 |
+| | | | | M1 | 223 | 0,768 |
+
+EGFR pulado (19 pares <=10 Da, abaixo do minimo 30).
+
+**mediana 0,859** (vs 0,841 a +-25 Da, 0,915 sem parear). **Sobrevive com folga**:
+o sinal nao e' tamanho. Tamanho explica ~6 pp do AUC; o resto e' quimica.
+
+### T2 — ilhas na cauda, agora com potencia
+
+Pool de **14.057 ativos** de 16 alvos, maxT leave-one-out. Cauda `<0,45`: **546
+moleculas**, 461 scaffolds distintos, 8 clusters com >=3 (fracao 0,082). Controle
+de amostra densa de mesmo tamanho (200x): 0,066 +- 0,016. **z = +1,01, p = 0,185.**
+
+Sem significancia. E o sinal que existe e' **uma unica ilha de 20 moleculas**: sem
+ela a fracao da cauda em clusters cai para 0,046, *abaixo* do controle. Ou seja, a
+cauda e' ainda mais dispersa que a densa, tirando o cluster unico.
+
+**Veredito: SEM ILHAS.** Nao ha' arquipelago na cauda; nao ha' rota por quimiotipo.
+O teste anterior (n=5) era inconclusivo por falta de potencia; este nao e'. A
+deplecao de ~20x na cauda se sustenta, e a leitura "cauda vazia de ativos" tambem.
+
+### T3 — retencao prospectiva (a afirmacao central, nunca testada)
+
+A ferramenta afirma "denso + novo supera esparso". Testado com metade dos ativos
+como referencia e a **outra metade + inativos como query** (os ativos de query nunca
+tocaram a referencia). Mede AUC held-out e precision nos 20% de maior maxT vs os 20%
+de menor, base = 0,50 por construcao:
+
+| alvo | n | AUC held-out | prec@top20% | prec@bot20% |
+|---|---|---|---|---|
+| A2A | 600 | 0,926 | 0,950 | 0,025 |
+| A1 | 520 | 0,965 | 1,000 | 0,048 |
+| D2 | 532 | 0,781 | 0,858 | 0,189 |
+| D3 | 272 | 0,840 | 0,889 | 0,111 |
+| Mu | 600 | 0,861 | 0,892 | 0,083 |
+| Trombina | 600 | 0,961 | 0,950 | 0,008 |
+| VEGFR2 | 387 | 0,882 | 1,000 | 0,078 |
+| AChE | 270 | 0,917 | 0,926 | 0,074 |
+| CA II | 600 | 0,881 | 0,917 | 0,067 |
+| Nav1.7 | 104 | 0,896 | 1,000 | 0,150 |
+| 5-HT2A | 600 | 0,915 | 0,958 | 0,058 |
+| 5-HT1A | 585 | 0,934 | 0,966 | 0,026 |
+| H1 | 568 | 0,946 | 0,982 | 0,027 |
+| Beta-2 | 360 | 0,854 | 0,875 | 0,083 |
+| M1 | 600 | 0,880 | 0,958 | 0,108 |
+
+Os 15 alvos medidos, nao so' os 5 do teste cego — a mediana e' sobre todos.
+
+**mediana AUC held-out 0,896** (vs 0,915 com referencia completa: perde 2 pp ao
+tirar metade dos ativos da referencia). **prec@top20% 0,950 vs prec@bot20% 0,074:
+12,8x.** Quem tem maxT alto no topo de 20% e' ativo em 95% das vezes; quem esta no
+bottom 20% e' ativo em 7%. A ferramenta de fato ordena fora da amostra.
+
+### T4 — o instrumento aplicado aos 78 da serie de design
+
+Ranqueando os 78 por densidade (maxT contra 1500 ativos A2A reais):
+
+| # | C2 | amina | dens | maxT antigo (dissimilaridade) |
+|---|---|---|---|---|
+| 1 | 4-CN-fenil | morfolina | 0,531 | 0,365 |
+| 2 | 4-CN-fenil | N-Me-piperazina | 0,448 | 0,329 |
+| 3 | 4-CN-fenil | azetidina | 0,439 | 0,291 |
+| 4 | 4-CN-fenil | 3-oxa-8-azabiciclo | 0,423 | 0,284 |
+| 5 | 4-CN-fenil | 3-Me-morfolina | 0,419 | 0,286 |
+
+**Spearman entre a ordem antiga (dissimilaridade) e a nova (densidade): -0,72.**
+As duas ordens sao quase opostas — o criterio antigo literalmente invertia a fila.
+Em densidade >=0,50 (faixa P(ativo) 0,62): **1 de 78**. Nenhuma repriorizacao
+convence: o topo e' todo 4-CN-fenil (o mesmo farmacoforo que ja' apareceu como
+vizinho mais proximo), e a unica molecula acima de 0,50 e' exatamente a que o
+doc registrou como redescoberta, nao invencao.
+
+### O que a suite nao derruba e o que derruba
+
+- **Derruba:** as ilhas na cauda (sem ilhas -> nao ha' rota por quimiotipo).
+- **Confirma:** o sinal nao e' tamanho (T1), transfere fora da amostra (T3),
+  o instrumento da ordem nova (T4, rho -0,72).
+- **Confirma tambem o custo:** a ferramenta de fato ordena, mas o que ela encontra
+  no topo dos 78 e' redescoberta de farmacoforo (0 registros ChEMBL, nada novo).
+  Ordenar nao e' o mesmo que produzir quimica nova — e' o que falta.
+
+**Segue de pe' o veredito central de docs/08:** maxT e' preditivo (AUC 0,896 held-
+out, 12,8x top/bottom), maxT nao e' novidade (redescoberta), a cauda e' deserto
+(sem ilhas), e o tamanho nao explica o sinal (+-10 Da: 0,859).
+
+---
+
+## T5 e T6 — a suite nao testava "novo", e a faixa da serie e' extrapolacao
+
+T3 media retencao entre analogos: metade dos ativos vira referencia, a outra metade
+vira query. Mas a ferramenta afirma "denso **+ substituicao nova**". Se os ativos de
+query compartilham scaffold com a referencia, T3 nao testou novidade nenhuma.
+
+### T5 — densidade com scaffold AUSENTE da referencia
+
+`results/novel_scaffold_test.json`. Query = so' ativos cujo scaffold Murcko nao
+aparece na referencia; inativos reais como negativos.
+
+- overlap de scaffold query/ref: mediana **0,500** (metade dos ativos de query e'
+  analogo estrutural da referencia — T3 de fato nao testava novidade)
+- **AUC com scaffold novo: mediana 0,871** (15 alvos; min D2 0,742; max Trombina 0,944)
+- mas o maxT mediano desses "novos" e' **0,683** — scaffold novo, farmacoforo velho
+
+Entao "denso + novo" sobrevive, **desde que a novidade seja de scaffold mas nao de
+farmacoforo**. E' um resultado mais estreito do que a frase original sugere.
+
+### T6 — a faixa onde a serie de design vive
+
+Os 78 compostos de design tem densidade mediana 0,283, max 0,531 — **78 de 78 abaixo
+de 0,55**. Quantos ativos reais vivem la'? Medido em 16 alvos (14.057 ativos):
+
+| alvo | n | maxT<0,55 | % | maxT<0,40 |
+|---|---|---|---|---|
+| A2A | 1500 | 100 | 6,67% | 23 |
+| A1 | 519 | 9 | 1,73% | 4 |
+| D2 | 1500 | 72 | 4,80% | 16 |
+| D3 | 343 | 67 | 19,53% | 40 |
+| Mu | 1500 | 81 | 5,40% | 22 |
+| Trombina | 1478 | 25 | 1,69% | 6 |
+| VEGFR2 | 519 | 64 | 12,33% | 37 |
+| EGFR | 218 | 29 | 13,30% | 13 |
+| AChE | 269 | 40 | 14,87% | 25 |
+| CA II | 1500 | 238 | 15,87% | 59 |
+| Nav1.7 | 104 | 15 | 14,42% | 12 |
+| 5-HT2A | 1500 | 114 | 7,60% | 46 |
+| 5-HT1A | 1500 | 104 | 6,93% | 30 |
+| H1 | 644 | 57 | 8,85% | 25 |
+| Beta-2 | 359 | 33 | 9,19% | 13 |
+| M1 | 604 | 65 | 10,76% | 30 |
+
+**1.113 de 14.057 ativos (7,92%) vivem abaixo de maxT 0,55.** A mediana entre alvos
+e' ~9%; o melhor caso e' Trombina 1,69% e o pior D3 19,5% (o mesmo alvo cuja cauda
+era 9,06%, nao por acaso: quimica fragmentada).
+
+**O que isso derruba:** a frase "densidade 0,28 -> P(ativo) 6,7%" e' **extrapolacao**.
+A curva de P(ativo|maxT) foi medida onde ha' ativos (acima de 0,55, ~92% deles); os
+bins de 0,20-0,40 tem n=22 a 150 na A2A, misturando ativos e inativos de verdade. A
+serie de design inteira mora numa faixa que os ativos reais quase nao frequentam. Dizer
+que um composto ali tem "6,7% de chance" e' ler a curva de medicao em regime que ela
+nao cobriu — a mesma extrapolacao do criterio antigo, com o sinal virado.
+
+### Estado apos a suite (6 testes)
+
+| # | pergunta | veredito |
+|---|---|---|
+| T1 | sinal e' tamanho? (+-10 Da) | nao, 0,859 |
+| T2 | ha' ilhas na cauda? | sem ilhas, z=+1,01 p=0,185 |
+| T3 | transfere fora da amostra? | sim, 0,896 held-out, 12,8x top/bot |
+| T4 | o instrumento muda a ordem dos 78? | sim, rho -0,72; 1/78 denso |
+| T5 | sobrevive a scaffold novo? | sim, 0,871, maxT medio 0,683 |
+| T6 | a faixa de design e' medida? | **nao — 7,92% dos ativos vivem <0,55** |
+
+**O veredito central fica:** maxT e' preditivo (T1, T3, T5), a cauda e' deserto sem
+rotas (T2), e o criterio antigo invertia a fila (T4). **O que nao fica:** a calibracao
+na faixa em que a serie de design vive (T6). A ferramenta ordena bem onde ha' muito
+ativo; os 78 estao onde quase nao ha'. Priorizar entre os 78 por densidade e' escolher
+entre 78 compostos que, pela propria curva, sao quase todos inativos.

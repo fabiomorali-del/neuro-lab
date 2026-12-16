@@ -29,7 +29,10 @@ docs/04-MANIFOLD.md     veredito: similaridade baixa ≠ novidade
 docs/05-COMISSAO.md     parecer da comissão de IAS (2 modelos convergiram)
 docs/06-ROTA.md         rota sintética em 4 etapas, blocos com CID verificado
 docs/07-CONTROLES.md    6 controles sobre a cauda + retratações
-docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos
+docs/08-ATIVIDADE.md    P(ativo | maxT): o teste que faltava, 11 alvos + suite de 6 falsificacoes
+lab/falsification_suite.py   T1-T4: MW +-10 Da, ilhas, retencao held-out, ordem dos 78
+lab/novel_scaffold_test.py   T5: densidade com scaffold novo (overlap revelou que T3 nao testava)
+lab/design_region_test.py    T6: 7,92% dos ativos reais vivem abaixo de maxT 0,55
 
 `docs/08-ATIVIDADE.md` e' o desfecho: medido com inativos reais do ChEMBL, P(ativo)
 sobe com maxT em 11 de 11 alvos (AUC 0,915; 10 curvas estritamente monotonicas

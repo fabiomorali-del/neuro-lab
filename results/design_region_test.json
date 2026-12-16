@@ -1,0 +1,104 @@
+{
+ "rows": [
+  {
+   "name": "A2A",
+   "n": 1500,
+   "n_below_055": 100,
+   "pct": 6.666666666666667
+  },
+  {
+   "name": "A1",
+   "n": 519,
+   "n_below_055": 9,
+   "pct": 1.7341040462427746
+  },
+  {
+   "name": "D2",
+   "n": 1500,
+   "n_below_055": 72,
+   "pct": 4.8
+  },
+  {
+   "name": "D3",
+   "n": 343,
+   "n_below_055": 67,
+   "pct": 19.533527696793
+  },
+  {
+   "name": "Mu",
+   "n": 1500,
+   "n_below_055": 81,
+   "pct": 5.4
+  },
+  {
+   "name": "Trombina",
+   "n": 1478,
+   "n_below_055": 25,
+   "pct": 1.6914749661705006
+  },
+  {
+   "name": "VEGFR2",
+   "n": 519,
+   "n_below_055": 64,
+   "pct": 12.33140655105973
+  },
+  {
+   "name": "EGFR",
+   "n": 218,
+   "n_below_055": 29,
+   "pct": 13.302752293577981
+  },
+  {
+   "name": "AChE",
+   "n": 269,
+   "n_below_055": 40,
+   "pct": 14.869888475836431
+  },
+  {
+   "name": "CA II",
+   "n": 1500,
+   "n_below_055": 238,
+   "pct": 15.866666666666667
+  },
+  {
+   "name": "Nav1.7",
+   "n": 104,
+   "n_below_055": 15,
+   "pct": 14.423076923076923
+  },
+  {
+   "name": "5-HT2A",
+   "n": 1500,
+   "n_below_055": 114,
+   "pct": 7.6
+  },
+  {
+   "name": "5-HT1A",
+   "n": 1500,
+   "n_below_055": 104,
+   "pct": 6.933333333333334
+  },
+  {
+   "name": "H1",
+   "n": 644,
+   "n_below_055": 57,
+   "pct": 8.850931677018634
+  },
+  {
+   "name": "Beta-2",
+   "n": 359,
+   "n_below_055": 33,
+   "pct": 9.192200557103064
+  },
+  {
+   "name": "M1",
+   "n": 604,
+   "n_below_055": 65,
+   "pct": 10.76158940397351
+  }
+ ],
+ "tot_act": 14057,
+ "tot_low": 1113,
+ "pct_low": 7.91776339190439,
+ "verdict": "A FAIXA DA SERIE DE DESIGN QUASE NAO TEM ATIVOS REAIS: 7.92% de 14057 ativos vivem abaixo de 0,55. A curva de P(ativo) foi medida ACIMA disso; aplicada a dens 0,28 e' extrapolacao. Priorizar por densidade naquela faixa nao e' informado pela medicao -- e' o mesmo erro que o criterio antigo, com sinal invertido."
+}

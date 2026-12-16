@@ -1,0 +1,252 @@
+{
+ "T1": {
+  "median_auc_10": 0.8594620182668746,
+  "rows": [
+   [
+    "A2A",
+    0.8753506510674863,
+    615
+   ],
+   [
+    "A1",
+    0.9636715458319028,
+    179
+   ],
+   [
+    "D2",
+    0.790259529757251,
+    229
+   ],
+   [
+    "D3",
+    0.8510468700180678,
+    97
+   ],
+   [
+    "Mu",
+    0.8673897466715976,
+    416
+   ],
+   [
+    "Trombina",
+    0.9525680993435651,
+    832
+   ],
+   [
+    "VEGFR2",
+    0.6809313215400624,
+    62
+   ],
+   [
+    "AChE",
+    0.8759130752373996,
+    148
+   ],
+   [
+    "CA II",
+    0.8200490169961107,
+    959
+   ],
+   [
+    "Nav1.7",
+    0.8242983467896963,
+    51
+   ],
+   [
+    "5-HT2A",
+    0.8399625,
+    400
+   ],
+   [
+    "5-HT1A",
+    0.9288916080860044,
+    283
+   ],
+   [
+    "H1",
+    0.8979080431783134,
+    222
+   ],
+   [
+    "Beta-2",
+    0.8594620182668746,
+    134
+   ],
+   [
+    "M1",
+    0.7683444267932192,
+    223
+   ]
+  ],
+  "verdict": "SOBREVIVE -> quimica, nao tamanho (criterio duro mantem AUC alta)."
+ },
+ "T2": {
+  "n_tail": 546,
+  "frac_multi": 0.08241758241758242,
+  "ctrl_mean": 0.06636446886446887,
+  "z": 1.007007215334465,
+  "p": 0.185,
+  "verdict": "SEM ILHAS: a cauda nao tem estrutura de cluster diferente da densa. Nao ha' rota por quimiotipo; 'cauda vazia' se sustenta."
+ },
+ "T3": {
+  "median_auc_heldout": 0.8964497041420119,
+  "prec_top20": 0.95,
+  "prec_bot20": 0.07407407407407407,
+  "rows": [
+   {
+    "name": "A2A",
+    "auc_heldout": 0.9258944444444445,
+    "n": 600,
+    "prec_top20": 0.95,
+    "prec_bot20": 0.025,
+    "base": 0.5
+   },
+   {
+    "name": "A1",
+    "auc_heldout": 0.9652440828402367,
+    "n": 520,
+    "prec_top20": 1.0,
+    "prec_bot20": 0.04807692307692308,
+    "base": 0.5
+   },
+   {
+    "name": "D2",
+    "auc_heldout": 0.7813146551724138,
+    "n": 532,
+    "prec_top20": 0.8584905660377359,
+    "prec_bot20": 0.18867924528301888,
+    "base": 0.5639097744360902
+   },
+   {
+    "name": "D3",
+    "auc_heldout": 0.8398255813953488,
+    "n": 272,
+    "prec_top20": 0.8888888888888888,
+    "prec_bot20": 0.1111111111111111,
+    "base": 0.6323529411764706
+   },
+   {
+    "name": "Mu",
+    "auc_heldout": 0.8607222222222223,
+    "n": 600,
+    "prec_top20": 0.8916666666666667,
+    "prec_bot20": 0.08333333333333333,
+    "base": 0.5
+   },
+   {
+    "name": "Trombina",
+    "auc_heldout": 0.9606,
+    "n": 600,
+    "prec_top20": 0.95,
+    "prec_bot20": 0.008333333333333333,
+    "base": 0.5
+   },
+   {
+    "name": "VEGFR2",
+    "auc_heldout": 0.8822228952150212,
+    "n": 387,
+    "prec_top20": 1.0,
+    "prec_bot20": 0.07792207792207792,
+    "base": 0.6718346253229974
+   },
+   {
+    "name": "AChE",
+    "auc_heldout": 0.9169821673525377,
+    "n": 270,
+    "prec_top20": 0.9259259259259259,
+    "prec_bot20": 0.07407407407407407,
+    "base": 0.5
+   },
+   {
+    "name": "CA II",
+    "auc_heldout": 0.8812833333333333,
+    "n": 600,
+    "prec_top20": 0.9166666666666666,
+    "prec_bot20": 0.06666666666666667,
+    "base": 0.5
+   },
+   {
+    "name": "Nav1.7",
+    "auc_heldout": 0.8964497041420119,
+    "n": 104,
+    "prec_top20": 1.0,
+    "prec_bot20": 0.15,
+    "base": 0.5
+   },
+   {
+    "name": "5-HT2A",
+    "auc_heldout": 0.9153055555555556,
+    "n": 600,
+    "prec_top20": 0.9583333333333334,
+    "prec_bot20": 0.058333333333333334,
+    "base": 0.5
+   },
+   {
+    "name": "5-HT1A",
+    "auc_heldout": 0.9342631578947368,
+    "n": 585,
+    "prec_top20": 0.9658119658119658,
+    "prec_bot20": 0.02564102564102564,
+    "base": 0.5128205128205128
+   },
+   {
+    "name": "H1",
+    "auc_heldout": 0.9463370646766169,
+    "n": 568,
+    "prec_top20": 0.9823008849557522,
+    "prec_bot20": 0.02654867256637168,
+    "base": 0.528169014084507
+   },
+   {
+    "name": "Beta-2",
+    "auc_heldout": 0.8541975308641976,
+    "n": 360,
+    "prec_top20": 0.875,
+    "prec_bot20": 0.08333333333333333,
+    "base": 0.5
+   },
+   {
+    "name": "M1",
+    "auc_heldout": 0.8798277777777778,
+    "n": 600,
+    "prec_top20": 0.9583333333333334,
+    "prec_bot20": 0.10833333333333334,
+    "base": 0.5
+   }
+  ],
+  "verdict": "CONFIRMA: com referencia so' de metade dos ativos, maxT alto ainda recupera ativos. 'Denso + novo' supera 'esparso' em taxa de acerto."
+ },
+ "T4": {
+  "rho_old_vs_new": -0.716030158812849,
+  "n_dense": 1,
+  "n": 78,
+  "top": [
+   {
+    "c2": "4-CN-fenil",
+    "amine": "morfolina",
+    "dens": 0.53125
+   },
+   {
+    "c2": "4-CN-fenil",
+    "amine": "N-Me-piperazina",
+    "dens": 0.44776119402985076
+   },
+   {
+    "c2": "4-CN-fenil",
+    "amine": "azetidina",
+    "dens": 0.4393939393939394
+   },
+   {
+    "c2": "4-CN-fenil",
+    "amine": "3-oxa-8-azabici",
+    "dens": 0.4225352112676056
+   },
+   {
+    "c2": "4-CN-fenil",
+    "amine": "3-Me-morfolina",
+    "dens": 0.4189189189189189
+   }
+  ],
+  "verdict": "INSTRUMENTO MUDA A ORDEM: rho -0.72 entre criterio antigo e novo; 1/78 passam o limiar denso."
+ }
+}
