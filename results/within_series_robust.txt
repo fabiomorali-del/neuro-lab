@@ -1,0 +1,29 @@
+scaffolds: 84
+concordancia media por scaffold (cada scaffold = 1): 0.6853 +- 0.0326
+  mediana 0.7500  min 0.000  max 1.000
+
+5 scaffolds com mais pares:
+  CA II     na=128 ni=133 pares= 17024 frac=0.835
+  Trombina  na= 17 ni= 37 pares=   629 frac=0.821
+  Trombina  na= 10 ni= 43 pares=   430 frac=0.935
+  CA II     na=  4 ni= 71 pares=   284 frac=0.729
+  D2        na= 16 ni=  7 pares=   112 frac=0.902
+3 scaffolds com menos pares (piso):
+  A1        na=  2 ni=  2 pares=     4 frac=0.000
+  D2        na=  2 ni=  2 pares=     4 frac=0.000
+  D2        na=  2 ni=  2 pares=     4 frac=0.750
+
+leave-one-target-out (media por scaffold):
+  sem A1       : 0.6900  (alvo tinha  2 scaffolds, contribuicao  2.4%)
+  sem A2A      : 0.6722  (alvo tinha  9 scaffolds, contribuicao 10.7%)
+  sem AChE     : 0.6833  (alvo tinha  2 scaffolds, contribuicao  2.4%)
+  sem CA II    : 0.6475  (alvo tinha 38 scaffolds, contribuicao 45.2%)
+  sem D2       : 0.6972  (alvo tinha 14 scaffolds, contribuicao 16.7%)
+  sem D3       : 0.6920  (alvo tinha  4 scaffolds, contribuicao  4.8%)
+  sem Mu       : 0.6915  (alvo tinha  7 scaffolds, contribuicao  8.3%)
+  sem Nav1.7   : 0.6890  (alvo tinha  1 scaffolds, contribuicao  1.2%)
+  sem Trombina : 0.6902  (alvo tinha  7 scaffolds, contribuicao  8.3%)
+
+bootstrap 2000x, 95% CI:
+  por pares (pooled)  : 0.8056  [0.7146, 0.8340]
+  por scaffold        : 0.6858  [0.6188, 0.7514]

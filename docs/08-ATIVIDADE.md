@@ -358,3 +358,48 @@ teste principal (between-series, AUC 0,915, especifico do alvo 0,523):
 
 Os dois juntos sao a assinatura de um descritor com informacao de atividade real,
 nao de procedencia nem de tamanho.
+
+### Correcao 7: o pooled 0,828 e' 85% UM scaffold
+
+Recebi o detalhamento por alvo: CA II contribui **38 dos 84 scaffolds (45%)**.
+Checando dentro: **um unico scaffold de CA II (128 ativos x 133 inativos) gera
+17.024 dos 20.026 pares = 85,0%**. O "pooled" esta mais perto de "um scaffold de
+CA II" do que de um estudo multi-alvo.
+
+Duas reformulacoes tiram a ponderacao por pares (`within_series_robust.py`):
+
+| metrica | valor |
+|---|---|
+| media POR SCAFFOLD (cada scaffold = 1) | **0,6853 +- 0,0326** |
+| mediana por scaffold | 0,7500 |
+
+Leave-one-target-out (media por scaffold, sem o alvo):
+
+| sem | valor |
+|---|---|
+| CA II (38 scaffolds, 45%) | **0,6475** |
+| D2 (14 scaffolds, 17%) | 0,6972 |
+| A2A (9 scaffolds, 11%) | 0,6722 |
+| todos os outros | 0,672-0,692 |
+
+Bootstrap 2000x, 95% CI:
+
+| forma | media | IC 95% |
+|---|---|---|
+| por pares (pooled) | 0,8056 | [0,7146, 0,8340] |
+| por scaffold | **0,6858** | [0,6188, 0,7514] |
+
+**Leitura corrigida:** o efeito dentro-da-serie nao e' "0,828". Cada scaffold
+conta 1 -> **0,685** [0,619; 0,751], e sem CA II inteiro 0,648. A direcao e' a
+mesma (acima do acaso 0,5, provavelmente acima do controle de tamanho 0,728? *ver
+nota*) mas a magnitude real e' ~0,69, nao 0,83.
+
+Nota de coerencia: o controle de MW deu 0,728, que e' *acima* do 0,685 por
+scaffold. Sao metricas diferentes (o controle de MW pareia por par, o 0,685 media
+fracoes por scaffold) — nao comparaveis diretamente; nao ha' contradicao, mas
+tambem nao ha' "aumento" para celebrar.
+
+Parametro de palavra: "SAR residual existe" continua => dentro da serie, maxT
+ordena ativo acima de inativo, alem do tamanho, com IC 95% acima de 0,5 e sem
+depender de um unico alvo. O que **nao** se sustenta e' o numero 0,828 como
+"forca do efeito" — ele e' 85% um scaffold.
