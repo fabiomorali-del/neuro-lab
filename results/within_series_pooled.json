@@ -1,0 +1,23 @@
+{
+ "n_groups": 84,
+ "n_pairs": 20026,
+ "obs": 0.8284480175771497,
+ "null_mean": 0.49997628083491463,
+ "null_sd": 0.02904663507789411,
+ "z": 11.308426461838875,
+ "p": 0.0,
+ "per_target": {
+  "A2A": 9,
+  "A1": 2,
+  "D2": 14,
+  "D3": 4,
+  "Mu": 7,
+  "Trombina": 7,
+  "VEGFR2": 0,
+  "EGFR": 0,
+  "AChE": 2,
+  "CA II": 38,
+  "Nav1.7": 1
+ },
+ "verdict": "SAR RESIDUAL: dentro da serie, maxT ordena ativo acima de inativo alem do acaso. Ha' sinal de estrutura-atividade, nao so' pertencimento."
+}

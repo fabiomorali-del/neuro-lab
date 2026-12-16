@@ -2,3 +2,20 @@
   A1        scaffolds com >=2+2: 2
   D2        scaffolds com >=2+2: 14
   D3        scaffolds com >=2+2: 4
+  Mu        scaffolds com >=2+2: 7
+  Trombina  scaffolds com >=2+2: 7
+  VEGFR2    scaffolds com >=2+2: 0
+  EGFR      scaffolds com >=2+2: 0
+  AChE      scaffolds com >=2+2: 2
+  CA II     scaffolds com >=2+2: 38
+  Nav1.7    scaffolds com >=2+2: 1
+
+=== 84 scaffolds, 20026 pares ativo-inativo ===
+  fracao concordante observada : 0.8284
+  nulo de permutacao (200x)  : 0.5000 +- 0.0290
+  z = +11.31
+  p (permutacao, unilateral)   : 0.0000
+
+  VEREDITO: SAR RESIDUAL: dentro da serie, maxT ordena ativo acima de inativo alem do acaso. Ha' sinal de estrutura-atividade, nao so' pertencimento.
+
+-> results/within_series_pooled.json

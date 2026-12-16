@@ -312,3 +312,49 @@ Os tres testes adversariais, juntos:
 
 O resultado de P(ativo | maxT) **sobrevive aos quatro ataques**. E' o artefato mais
 testado desta sessao inteira — e o unico que sobreviveu a todos.
+
+## Teste A com potencia real (pooled entre alvos) — e o controle de tamanho
+
+O teste A de 4 alvos do `within_series.py` era fraco: `within_series_pooled.py`
+agrega todos os scaffolds com >=2 ativos E >=2 inativos dos 11 alvos, com a
+referencia (ativos do alvo) EXCLUINDO o proprio scaffold nos dois lados — sem
+isso o ativo ve os companheiros de serie e o teste vira circular.
+
+**84 scaffolds, 20.026 pares ativo-inativo.**
+
+| | fracao concordante |
+|---|---|
+| observada | **0,8284** |
+| nulo de permutacao (200x) | 0,5000 +- 0,0290 |
+| z | **+11,31** |
+
+Dentro da serie, maxT ordena ativo acima de inativo muito alem do acaso.
+
+**Mas os ativos sao +20 Da maiores** dentro do mesmo scaffold (mediana, 85
+scaffolds; 55/85 = 65% com ativo maior). Maior molecula -> mais bits -> Tanimoto
+maior. Entao o 0,828 pode ser tamanho de novo, em forma mais sutil que o
+confundidor de MW global.
+
+Controle `within_series_mw.py`: parear cada ativo com o inativo de MW mais proximo
+(+-15 Da) dentro do scaffold, sem reuso, e permutar rotulos dentro de cada par.
+
+| | valor |
+|---|---|
+| pares casados por MW | 219 |
+| fracao concordante | **0,7283** |
+| nulo (troca no par, 300x) | 0,4986 +- 0,0329 |
+| z | **+6,98**, p<0,001 |
+
+**Cai 10 pp mas nao colapsa**: 0,828 -> 0,728 contra nulo 0,499. Parte do sinal
+era tamanho; o resto e' SAR residual genuino acima do tamanho.
+
+Ou seja, dentro da mesma serie quimica: composto parecido com os ativos do alvo
+tem mais chance de ser ativo, e isto **nao** e' so' ser grande. Juntando com o
+teste principal (between-series, AUC 0,915, especifico do alvo 0,523):
+
+- **entre series**: maxT e' especifico do alvo (0,523 cross contra 0,862 self);
+- **dentro da serie**: maxT ordena ativo acima de inativo alem do tamanho
+  (0,728 vs 0,499 nulo).
+
+Os dois juntos sao a assinatura de um descritor com informacao de atividade real,
+nao de procedencia nem de tamanho.

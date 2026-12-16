@@ -1,0 +1,9 @@
+pares ativo-inativo casados por MW +-15 Da dentro do scaffold: 219
+scaffolds com >=2+2: 84
+fracao concordante observada : 0.7283
+nulo (troca dentro do par, 300x): 0.4986 +- 0.0329
+z = +6.98   p = 0.0000
+comparacao: versao SEM casar MW (pooled) = 0.8284
+
+VEREDITO: com MW casado ainda ha' ordenacao (p<0.05). SAR residual
+existe ACIMA do tamanho — o teste pooled nao era so' MW.
